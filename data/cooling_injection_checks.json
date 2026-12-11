@@ -1,0 +1,6 @@
+{
+  "cooled_snowplow_counterexample_margin": 1.4375,
+  "moving_cutoff_counterexample_margin": -0.1875,
+  "SN1979C_p_if_alpha_063_is_cooled": 1.26,
+  "max_k_for_downward_break_when_m_le_1": 1.3333333333333333
+}

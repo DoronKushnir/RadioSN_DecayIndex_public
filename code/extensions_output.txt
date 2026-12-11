@@ -1,0 +1,99 @@
+====================================================================================================
+PHASE 7: the discriminant applied to TDE/FBOT steep decliners
+  floor = -1.5(1+alpha); margin = b - floor; negative = violation
+  => violation proves finite/impulsive dynamics, zero parameters
+====================================================================================================
+
+CSS161010              FBOT  [fit]  99-357 d, 8 GHz   (Coppejans+2020 ApJL 895 L23)
+   b = -5.10+/-0.30   alpha = 1.31+/-0.03   floor = -3.46   margin = -1.63 +/- 0.30
+   VIOLATES (5.4 sigma)   note: simultaneous alpha at 99 d (p=3.6); mildly relativistic (>=0.55c).
+
+AT2018lug (Koala)      FBOT  [fit]  ~340-400 d, 6 GHz   (Ho+2020 ApJ 895 49)
+   b = -6.80+/-0.90   alpha = 1.00 (assumed)   floor = -3.00   margin = -3.80 +/- 0.90
+   VIOLATES (4.2 sigma)   note: alpha never measured thin -- ASSUMED 1.0 (their nu^-1); even alpha=2 leaves a -2.3 margin, compliance needs alpha>=3.5 (p=8). 10 GHz: -3.2+/-1.4. Few epochs.
+
+AT2020vwl flare 2      TDE   [fit]  ~900-1160 d, 5.5 GHz   (Goodwin+2025 ApJ 981 122)
+   b = -5.40+/-1.40   alpha = 0.95+/-0.13   floor = -2.92   margin = -2.48 +/- 1.41
+   VIOLATES (1.8 sigma)   note: broken-power-law fit, 67% CI (+1.5/-1.2 symmetrized); 11 GHz -6.6+/-2, 2.75 GHz -5.4+/-2.4 agree; alpha from p=2.90+/-0.26; v~0.05-0.1c (non-relativistic); delayed second flare.
+
+AT2020xnd              FBOT  [slope]  75-148 d, cm (implied)   (Bright+2022 ApJ 926 112 (+Ho+2022 ApJ 932 116))
+   b = -4.30+/-0.50   alpha = 1.00 (assumed)   floor = -3.00   margin = -1.30 +/- 0.50
+   VIOLATES (2.6 sigma)   note: derived from their F_pk~t^-2.2+/-0.2, nu_pk~t^-2.1+/-0.4 with their FIXED beta2=-1 (alpha=1); Ho+22 quote a descriptive t^-4. mm alpha at 46 d is 2.0+/-0.23 (thermal-e interpretation).
+
+ASASSN-15oi flare 2    TDE   [slope]  2660-2970 d, ~7.5 GHz   (Hajela+2025 ApJ 983 29 (+Anumarlapudi+2024: t^-3 at 887 MHz))
+   b = -7.00   alpha = 0.48+/-0.16   floor = -2.22   margin = -4.78 (no error published)
+   VIOLATES (unquantified)   note: two-epoch slope, no published error; alpha_thin 0.64+/-0.03 (2129 d) to 0.32 (2970 d) -- floor evaluated at the mean; non-relativistic delayed flare.
+
+AT2024tvd flare 2      TDE   [slope]  ~194+ d, mm (ALMA/SMA)   (Sfaradi+2025 ApJL (arXiv:2508.03807))
+   b = -12.00   alpha = 0.55+/-0.10   floor = -2.33   margin = -9.68 (no error published)
+   VIOLATES (unquantified)   note: descriptive slope, no error; p=2.14 at 151-154 d; rise t^+18 -- impulsive by inspection; mm cooling caveat.
+
+AT2018cow (sub-GHz)    FBOT  [fit]  ~100-570 d, 0.4-1.25 GHz   (Nayana & Chandra 2021 ApJL 912 L9)
+   b = -2.07+/-0.19   alpha = 0.80+/-0.50   floor = -2.70   margin = +0.63 +/- 0.77
+   passes   note: inhomogeneous-SSA model fit; p=2.33+/-0.33. The one FBOT segment with a formally fitted thin decline that PASSES.
+
+AT2020mrf              FBOT  [slope]  261-417 d, ~6 GHz   (Yao+2022 ApJ 934 104)
+   b = -2.80+/-0.20   alpha = 1.00+/-0.10   floor = -3.00   margin = +0.20 +/- 0.25
+   passes   note: two-epoch slope (only two radio epochs exist); alpha at 261 d.
+
+AT2019azh              TDE   [slope]  ~300+ d, model   (Burn+2025 (arXiv:2509.17525): Sedov-Taylor model, p=2.95, k=0.24)
+   b = -2.30   alpha = 0.98+/-0.02   floor = -2.97   margin = +0.67 (no error published)
+   passes   note: implied thin decline of their explicit Sedov fit -- the control case: the gamma_min>1 Sedov branch b = -3(1+a)/(5-k) + 2(p-2)[2/(5-k)-1] at their (k,p) gives -2.35, matching; still above the floor, as S4 of the theory guarantees for p<3.8.
+
+AT2024wpp (mm)         FBOT  [fit]  44-113 d, 97.5 GHz   (Perley+2026 MNRAS accepted (arXiv:2601.03337))
+   b = -2.44+/-0.11   alpha = 1.21+/-0.09   floor = -3.31   margin = +0.88 +/- 0.17
+   passes   note: 3-point weighted fit to ALMA 97.5 GHz (43.6, 71.6, 113.5 d); alpha from 97.5-203 GHz at 44 d (1.04+/-0.29 at 72 d); v/c ~ 0.14-0.4 (mildly relativistic).
+
+AT2024wpp (cm, late)   FBOT  [slope]  112-193 d, 15 GHz   (Perley+2026 MNRAS accepted (arXiv:2601.03337))
+   b = -3.52+/-0.21   alpha = 1.01+/-0.13   floor = -3.01   margin = -0.51 +/- 0.29
+   VIOLATES (1.8 sigma)   note: two-epoch VLA 15 GHz slope; alpha = 1.01+/-0.13 is the 15-33 GHz index at 112 d; the 10-15 GHz index at 193 d is 1.60+/-0.32, for which the floor is -3.9 and the decline passes: AT THE FLOOR, alpha-dependent. 10 GHz 193-299 d: b < -4.06 (3 sigma), alpha unmeasured.
+
+SN 2020eyj             Ia-CSM [fit]  842-1302 d, 6 GHz   (Liu Z.-W.+2026 (arXiv:2611.20669); Kool+2023 Nature)
+   b = -2.46+/-0.24   alpha = 0.84+/-0.12   floor = -2.76   margin = +0.30 +/- 0.30
+   passes   note: days since discovery; 6 GHz flat over 623-841 d, then declining; authors favour a shell whose interaction ends at ~910 d; v ~ 0.08c.
+
+====================================================================================================
+robustness of the alpha-free cases (how large must alpha be to comply?)
+====================================================================================================
+   AT2018lug              b =  -6.8 -> compliance needs alpha >= 3.53 (p >= 8.1)
+   ASASSN-15oi flare 2    b =  -7.0 -> compliance needs alpha >= 3.67 (p >= 8.3)
+   AT2024tvd flare 2      b = -12.0 -> compliance needs alpha >= 7.00 (p >= 15.0)
+   AT2020xnd              b =  -4.3 -> compliance needs alpha >= 1.87 (p >= 4.7)
+
+====================================================================================================
+the control case: AT2019azh against the exact Sedov line
+====================================================================================================
+   Burn+2025 fit Sedov with k = 0.24, p = 2.95 (alpha = 0.98):
+   exact Sedov line (gamma_min=1):  b = -3(1+alpha)/(5-k) = -1.25
+   their regime is gamma_min>1 (relativistic injection), which adds
+   2(p-2)(m-1) = -1.10  =>  b = -2.35 -- matching their implied -2.3.
+   Still above the floor -2.97, as S4 of the theory guarantees (p<3.8):
+   the one steeply-declining TDE with an explicit blast-wave model is
+   exactly reproduced by the formula and obeys the bound; the violators
+   sit 1.3-9.7 units below their floors.
+
+====================================================================================================
+GRB Sedov-phase afterglows against the two k=0 Sedov lines
+  fixed cutoff (deep Newtonian): b = -(3/5)(1+alpha)
+  moving cutoff (gamma_min>1):   b = (21-15p)/10 = 3/5 - 3 alpha
+====================================================================================================
+   GRB 970508: b = -1.14+/-0.06, alpha = 0.50+/-0.06
+      fixed-cutoff line  -0.900 -> b - line = -0.24 +/- 0.07 (3.4 sigma)
+      moving-cutoff line -0.900 +/- 0.18 (radio alpha) -> b - line = -0.24 +/- 0.19 (1.3 sigma)
+      moving-cutoff line at broadband p = 2.20: -1.20
+      margin over the floor: +1.11
+   GRB 030329: b = -1.08+/-0.03, alpha = 0.54+/-0.02
+      fixed-cutoff line  -0.924 -> b - line = -0.16 +/- 0.03 (4.8 sigma)
+      moving-cutoff line -1.020 +/- 0.06 (radio alpha) -> b - line = -0.06 +/- 0.07 (0.9 sigma)
+      moving-cutoff line at broadband p = 2.12: -1.08
+      margin over the floor: +1.23
+
+====================================================================================================
+SN candidates considered in review round 10 (not in the census)
+  literature/candidate_objects_sweep_2026-12-10.md
+====================================================================================================
+   SN 1987A prompt (843 MHz): b = -1.17 -> passes for any alpha > -0.22
+   AT2024wpp late 15 GHz at the 193 d index alpha = 1.60+/-0.32: margin +0.38 +/- 0.52
+   AT2024wpp 10 GHz 193-299 d: b < -4.06 (3 sigma) -> compliance needs alpha > 1.71
+
+wrote ../data/transient_results.json

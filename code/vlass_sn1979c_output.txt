@@ -1,0 +1,65 @@
+SN 1979C forced photometry in VLASS (3 GHz)
+Target (VLBI, J2000): RA 185.744450 deg, Dec 15.797769 deg
+Explosion epoch: JD 2443967.5 (1979 April 4.0); age in Julian years
+All fluxes in mJy (per beam). peak = max pixel within BMAJ of target; pk-bkg = peak - median(8-20" annulus);
+forced = beam-shaped Gaussian at fixed VLBI position (+const, r<=6"); rms_ann = 1.4826*MAD in 10-40" annulus;
+sig_frc = 1.4826*MAD of identical forced fits at off-source positions in that annulus; rms_map = pipeline rms image at target;
+S/N = forced/sig_frc; S/N_rms = forced/rms_ann; free/dRA/dDec/off = free-position beam-shaped fit, offset from VLBI position.
+
+== Quick Look images ==
+  epoch prod date-obs(UTC)        age[yr]  beam["]        PA    peak  pk-bkg forced  rms_ann sig_frc rms_map  S/N  S/N_rms free   dRA    dDec   off["]
+  1.2   QL   2019-04-17T06:13:53   40.036  2.88x1.79    39.5   0.747  0.767  0.673   0.148   0.148  0.148   4.5    4.6   0.703 +0.24  +0.02   0.24
+  2.2   QL   2021-10-01T18:17:40   42.496  2.36x2.03    24.2   0.564  0.566  0.676   0.162   0.189  0.159   3.6    4.2   0.702 -0.38  -0.15   0.41
+  3.2   QL   2024-06-10T04:51:44   45.186  3.14x2.16    48.0   0.492  0.473  0.421   0.136   0.144  0.131   2.9    3.1   0.419 -0.28  +0.15   0.32
+
+== Single Epoch (self-calibrated) images: cross-check, same visibilities as QL ==
+  epoch prod date-obs(UTC)        age[yr]  beam["]        PA    peak  pk-bkg forced  rms_ann sig_frc rms_map  S/N  S/N_rms free   dRA    dDec   off["]
+  1.2   SE   2019-04-17T06:13:53   40.036  2.26x2.04    10.2   0.775  0.794  0.755   0.128   0.144  0.127   5.2    5.9   0.819 +0.35  -0.14   0.38
+  2.2   SE   2021-10-01T18:11:25   42.496  2.32x2.06    11.5   0.684  0.690  0.689   0.140   0.156  0.140   4.4    4.9   0.699 -0.29  +0.01   0.29
+  3.2   SE   2024-06-10T04:51:44   45.186  3.13x2.15    48.2   0.576  0.564  0.440   0.133   0.143  0.130   3.1    3.3   0.449 -0.28  +0.32   0.42
+
+== Decline index b (F ~ t^b), weighted least squares in log space, forced flux +/- sig_frc ==
+  Quick Look: N=3, ln(t_max/t_min)=0.121
+    statistical errors only     : b = -3.34 +/- 3.26   (chi2=0.47, dof=1)
+    + 10% flux scale per epoch  : b = -3.41 +/- 3.48   (chi2=0.42)
+    vs b=-2.32 (continued interaction ): -0.31 sigma (stat), -0.31 sigma (stat+sys)
+    vs b=-3.10 (fossil fading         ): -0.07 sigma (stat), -0.09 sigma (stat+sys)
+    vs b=-1.20 (shallow               ): -0.66 sigma (stat), -0.63 sigma (stat+sys)
+  Single Epoch: N=3, ln(t_max/t_min)=0.121
+    statistical errors only     : b = -3.91 +/- 2.96   (chi2=0.35, dof=1)
+    + 10% flux scale per epoch  : b = -3.99 +/- 3.21   (chi2=0.30)
+    vs b=-2.32 (continued interaction ): -0.54 sigma (stat), -0.52 sigma (stat+sys)
+    vs b=-3.10 (fossil fading         ): -0.27 sigma (stat), -0.28 sigma (stat+sys)
+    vs b=-1.20 (shallow               ): -0.91 sigma (stat), -0.87 sigma (stat+sys)
+  (no flux-scale correction applied; all epochs here are post-1.1, for which the QL peak-flux deficit is the same nominal ~8%)
+
+== Comparison compact sources in wide QL cutouts (free elliptical-Gaussian fits) ==
+  src  RA(deg)    Dec(deg)  sep(')  | per epoch: peak / integrated [mJy], (dRA, dDec) [arcsec] relative to epoch-1.2 pixel peak
+  C1  185.86710  15.65519   11.1
+        VLASS1.2: peak   23.40  int   24.43   (-0.24, +0.23)   size 2.9x1.9"
+        VLASS2.2: peak   22.09  int   23.08   (-0.34, +0.16)   size 2.4x2.1"
+        VLASS3.2: peak   22.82  int   23.68   (-0.38, -0.01)   size 3.2x2.2"
+  C2  185.57073  15.81717   10.1
+        VLASS1.2: peak   10.62  int   11.25   (-0.11, -0.08)   size 3.0x1.8"
+        VLASS2.2: peak    9.44  int   10.56   (-0.28, -0.19)   size 2.5x2.1"
+        VLASS3.2: peak    8.24  int    8.30   (-0.25, -0.24)   size 3.2x2.1"
+  C3  185.76756  15.61358   11.1
+        VLASS1.2: peak    6.80  int   11.39   (+0.30, -0.53)   size 4.1x2.1"
+        VLASS2.2: peak    6.37  int   15.49   (+0.15, -0.82)   size 4.9x2.4"
+        VLASS3.2: peak    7.44  int   11.91   (+0.19, -0.78)   size 4.1x2.6"
+  C4  185.64092  15.70969    8.0
+        VLASS1.2: peak    6.55  int    7.01   (+0.33, +0.04)   size 2.9x1.9"
+        VLASS2.2: peak    6.40  int    6.60   (+0.26, -0.09)   size 2.4x2.1"
+        VLASS3.2: peak    8.80  int    8.85   (+0.22, -0.19)   size 3.2x2.1"
+  C5  185.87913  15.87907    9.2
+        VLASS1.2: peak    5.72  int    5.88   (+0.53, +0.39)   size 2.7x1.9"
+        VLASS2.2: peak    4.41  int    5.20   (+0.35, +0.26)   size 2.6x2.2"
+        VLASS3.2: peak    4.60  int    4.96   (+0.33, +0.31)   size 3.3x2.2"
+  C6  185.54503  15.82826   11.7
+        VLASS1.2: peak    4.24  int    6.35   (+0.63, +0.05)   size 3.5x2.2"
+        VLASS2.2: peak    4.00  int    7.62   (+0.36, -0.00)   size 3.3x2.7"
+        VLASS3.2: peak    5.37  int    7.34   (+0.34, -0.05)   size 4.0x2.3"
+  flux ratios relative to VLASS1.2 (median over sources; peak / integrated), and median position shift:
+    VLASS2.2/VLASS1.2: peak 0.940 (range 0.77-0.98), int 0.943 (range 0.88-1.36); shift dRA -0.16" dDec -0.12"
+    VLASS3.2/VLASS1.2: peak 1.035 (range 0.78-1.34), int 1.008 (range 0.74-1.26); shift dRA -0.15" dDec -0.19"
+JSON written: ../data/vlass_sn1979c.json

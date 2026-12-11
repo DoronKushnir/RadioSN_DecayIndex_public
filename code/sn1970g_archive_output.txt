@@ -1,0 +1,49 @@
+SN 1970G forced photometry in public archive images
+Target (J2000): RA 210.753667 deg, Dec 54.242528 deg; explosion 1970 July 30.0; ages in Julian years
+All fluxes in mJy/beam. forced: beam at SN + const, r<=3.5"; forced2: + beam at H II peak, r<=8.0";
+sig_frc: MAD scatter of 'forced' at off-source positions 15-50" away and >15" from the H II peak; 3sigUL = max(forced,0)+3*sig_frc.
+No QL flux-scale correction applied (QL peak fluxes are low by ~15% in epoch 1.1 and ~8% later; Lacy et al. 2020,
+VLASS Memo 13) - irrelevant at the depth reached here.
+
+== VLASS Quick Look (3 GHz) ==
+  ep  prod date        age[yr] beam["]    PA   pixval  forced forced2 sig_frc rms_ann rms_map  S/N  3sigUL | HII peak  dE   dN  | off-src median (N)
+  1.1 QL   2017-12-01   47.34 2.52x2.15   -33  -0.005  -0.053  -0.009   0.134   0.128   0.129  -0.4   0.401 |  0.966  +2.9  -4.2 | -0.000 (780)
+  2.1 QL   2020-09-01   50.09 2.76x2.49   -49  -0.035  -0.018  -0.093   0.148   0.142   0.143  -0.1   0.444 |  0.964  +2.8  -4.2 | -0.006 (781)
+  3.1 QL   2023-02-10   52.54 2.52x2.18    54  -0.111  -0.133  -0.141   0.116   0.113   0.115  -1.1   0.349 |  0.768  +2.1  -4.2 | -0.000 (779)
+  4.1 QL   2025-09-10   55.12 3.16x2.52   -85   0.035   0.004  -0.076   0.145   0.138   0.136   0.0   0.440 |  1.131  +2.8  -4.2 | -0.000 (782)
+
+== VLASS Single Epoch (3 GHz; same visibilities as QL of the same epoch) ==
+  ep  prod date        age[yr] beam["]    PA   pixval  forced forced2 sig_frc rms_ann rms_map  S/N  3sigUL | HII peak  dE   dN  | off-src median (N)
+  2.1 SE   2020-09-01   50.09 2.76x2.50   -51  -0.024  -0.109  -0.177   0.135   0.125   0.126  -0.8   0.404 |  0.850  +2.8  -3.8 | -0.003 (781)
+  3.1 SE   2023-02-10   52.54 2.53x2.18    51  -0.067  -0.144  -0.121   0.121   0.111   0.112  -1.2   0.364 |  0.934  +2.5  -3.8 | -0.000 (1215)
+
+== Stacks (inverse-variance weighted mean of 'forced') ==
+  QL epochs 1.1+2.1+3.1+4.1: N=4, weighted mean forced flux = -0.060 +/- 0.067 mJy  (S/N -0.9; chi2=0.7 for 3 dof; weighted mean age 51.3 yr)
+    3-sigma upper limit (max(F,0)+3 sigma): 201 uJy at 3 GHz
+  SE where available (2.1, 3.1) + QL otherwise: N=4, weighted mean forced flux = -0.082 +/- 0.066 mJy  (S/N -1.2; chi2=0.7 for 3 dof; weighted mean age 51.2 yr)
+    3-sigma upper limit (max(F,0)+3 sigma): 199 uJy at 3 GHz
+  adopted (more conservative) 3-sigma limit: 201 uJy
+
+== Comparison with the two 5 GHz predictions for 2026.9 ==
+  (predictions scaled from 5 to 3 GHz as F ~ nu^alpha; the VLASS limit scaled from 3 to 5 GHz the same way)
+  alpha = -0.24: 3 GHz / 5 GHz = 1.130
+     VLASS 3-sigma limit 201 uJy @3 GHz -> 178 uJy @5 GHz
+     steep fossil (t^-4.2) : 9 uJy @5 GHz -> 10.2 uJy @3 GHz; limit / prediction = 20x
+     shallow (t^-1.5)      : 22 uJy @5 GHz -> 24.9 uJy @3 GHz; limit / prediction = 8x
+  alpha = -0.60: 3 GHz / 5 GHz = 1.359  <- adopted
+     VLASS 3-sigma limit 201 uJy @3 GHz -> 148 uJy @5 GHz
+     steep fossil (t^-4.2) : 9 uJy @5 GHz -> 12.2 uJy @3 GHz; limit / prediction = 16x
+     shallow (t^-1.5)      : 22 uJy @5 GHz -> 29.9 uJy @3 GHz; limit / prediction = 7x
+  alpha = -0.80: 3 GHz / 5 GHz = 1.505
+     VLASS 3-sigma limit 201 uJy @3 GHz -> 134 uJy @5 GHz
+     steep fossil (t^-4.2) : 9 uJy @5 GHz -> 13.5 uJy @3 GHz; limit / prediction = 15x
+     shallow (t^-1.5)      : 22 uJy @5 GHz -> 33.1 uJy @3 GHz; limit / prediction = 6x
+  The two predictions were made for 2026.9; at the VLASS epochs (2017.9-2025.7) both models are brighter,
+  but by < x2 for the shallow law and still far below the limit for either (Dittmann+14: 35 uJy at 5 GHz in 2011).
+
+== LoTSS DR2 (144 MHz, 6" beam) - confusion check ==
+  file lotss_dr2_cut.fits: shape (120, 120), pixel 1.50", beam 6.0", BUNIT JY/BEAM
+  pixel value at SN position      : 0.91 mJy/beam
+  brightest pixel within 15"       : 1.67 mJy/beam at dE=+3.1" dN=-6.2" (6.9" from the SN)
+  1.4826*MAD of pixels > 60" away  : 0.081 mJy/beam (includes M101 disc emission)
+  -> the SN lies about one 6" beam from the H II region peak, on its wing (mJy level); no SN flux or useful limit can be extracted.

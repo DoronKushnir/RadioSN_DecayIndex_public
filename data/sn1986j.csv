@@ -1,0 +1,248 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,component,instrument,reference,notes
+1984-05-01,1.13,5.0,25.0,,0,total,WSRT,Weiler+1990 T5,"pre-discovery; no err quoted; orig refs 1,2"
+1984-08-29,1.46,1.465,7.5,2.2,0,total,VLA,Weiler+1990 T5,orig ref 3 (Sukumar 1986)
+1984-08-29,1.46,4.885,37.2,0.5,0,total,VLA,Weiler+1990 T5,orig ref 3
+1984-09-08,1.49,1.515,10.0,,1,total,VLA-D,Weiler+1990 T5,"upper limit <10; orig refs 1,4,5"
+1984-09-08,1.49,4.885,60.0,,0,total,VLA-D,Weiler+1990 T5,"no err quoted; orig refs 1,4,5"
+1984-09-23,1.53,1.415,9.7,0.1,0,total,WSRT,Weiler+1990 T5,orig ref 6
+1984-10-21,1.61,1.515,3.0,,1,total,VLA-D,Weiler+1990 T5,"upper limit <3; orig refs 1,7"
+1984-10-25,1.62,1.415,10.3,0.1,0,total,WSRT,Weiler+1990 T5,orig ref 6
+1984-12-04,1.73,1.415,11.6,0.1,0,total,WSRT,Weiler+1990 T5,orig ref 6
+1984-12-06,1.73,4.885,65.0,,0,total,VLA-A,Weiler+1990 T5,"no err quoted; orig refs 1,8"
+1985-01-06,1.82,1.415,11.7,0.1,0,total,WSRT,Weiler+1990 T5,orig ref 6
+1985-06-07,2.23,14.9,58.0,,0,total,VLA-B,Weiler+1990 T5,"no err quoted; orig refs 1,8"
+1986-05-01,3.13,4.885,128.0,,0,total,VLA-A,Weiler+1990 T5,"no err quoted; orig refs 1,8"
+1986-05-01,3.13,4.86,128.4,6.6,0,total,VLA-A,Weiler+1990 T5,WPS90 own reduction
+1986-08-21,3.44,1.418,64.0,2.0,0,total,VLA-B,Weiler+1990 T5,orig ref 1 (Rupen+1987)
+1986-08-25,3.45,1.515,80.0,1.0,0,total,VLA-B,Weiler+1990 T5,orig ref 1
+1986-08-25,3.45,4.835,124.0,1.0,0,total,VLA-B,Weiler+1990 T5,orig ref 1
+1986-08-25,3.45,14.915,52.0,2.0,0,total,VLA-B,Weiler+1990 T5,orig ref 1
+1986-08-25,3.45,1.515,82.7,4.2,0,total,VLA-B,Weiler+1990 T5,WPS90 own reduction
+1986-08-25,3.45,4.885,126.1,6.4,0,total,VLA-B,Weiler+1990 T5,WPS90 own reduction
+1986-08-25,3.45,14.915,55.7,2.9,0,total,VLA-B,Weiler+1990 T5,WPS90 own reduction
+1986-09-03,3.47,1.49,74.3,3.8,0,total,VLA-B,Weiler+1990 T5,
+1986-09-03,3.47,4.86,117.2,6.0,0,total,VLA-B,Weiler+1990 T5,
+1986-09-03,3.47,14.94,58.1,3.0,0,total,VLA-B,Weiler+1990 T5,
+1986-09-03,3.47,22.46,31.4,3.7,0,total,VLA-B,Weiler+1990 T5,
+1986-09-11,3.5,0.33,30.0,,1,total,VLA-B,Weiler+1990 T5,orig ref 9 (van Gorkom priv.comm.)
+1986-09-11,3.5,1.49,76.0,,0,total,VLA-B,Weiler+1990 T5,no err; orig ref 9
+1986-09-11,3.5,4.86,108.0,,0,total,VLA-B,Weiler+1990 T5,no err; orig ref 9
+1986-09-15,3.51,5.0,110.0,,0,total,WSRT,Weiler+1990 T5,"no err; orig refs 1,2"
+1986-09-22,3.53,1.365,69.0,3.0,0,total,VLA-B/C,Weiler+1990 T5,orig ref 1
+1986-09-22,3.53,1.465,77.0,3.0,0,total,VLA-B/C,Weiler+1990 T5,orig ref 1
+1986-09-22,3.53,1.565,83.0,3.0,0,total,VLA-B/C,Weiler+1990 T5,orig ref 1
+1986-09-22,3.53,4.885,124.0,5.0,0,total,VLA-B/C,Weiler+1990 T5,orig ref 1
+1986-09-22,3.53,14.965,50.0,2.0,0,total,VLA-B/C,Weiler+1990 T5,orig ref 1
+1986-10-12,3.58,1.49,80.4,4.1,0,total,VLA-B/C,Weiler+1990 T5,
+1986-10-12,3.58,4.86,126.7,6.3,0,total,VLA-B/C,Weiler+1990 T5,
+1986-10-12,3.58,14.94,57.1,3.0,0,total,VLA-B/C,Weiler+1990 T5,
+1986-11-27,3.71,1.49,94.4,5.7,0,total,VLA-C,Weiler+1990 T5,
+1986-11-27,3.71,4.86,121.2,6.0,0,total,VLA-C,Weiler+1990 T5,
+1986-11-27,3.71,14.94,54.6,2.8,0,total,VLA-C,Weiler+1990 T5,
+1987-01-02,3.81,4.86,119.6,6.0,0,total,VLA-C,Weiler+1990 T5,
+1987-04-30,4.13,1.49,91.6,9.0,0,total,VLA-D,Weiler+1990 T5,
+1987-04-30,4.13,4.86,113.1,5.7,0,total,VLA-D,Weiler+1990 T5,
+1987-04-30,4.13,14.94,62.8,3.3,0,total,VLA-D,Weiler+1990 T5,
+1987-05-30,4.21,4.985,98.0,5.0,0,total,VLBI,Weiler+1990 T5,orig ref 10 (Bartel 1988 priv.comm.)
+1987-05-30,4.21,4.985,110.0,2.0,0,total,VLA-D,Weiler+1990 T5,orig ref 10
+1987-09-05,4.48,1.49,97.0,4.9,0,total,VLA-A,Weiler+1990 T5,
+1987-09-05,4.48,4.86,95.0,4.8,0,total,VLA-A,Weiler+1990 T5,
+1987-09-05,4.48,14.94,48.5,2.8,0,total,VLA-A,Weiler+1990 T5,
+1987-09-13,4.5,0.328,8.7,0.3,0,total,WSRT,Weiler+1990 T5,orig ref 6
+1987-10-12,4.58,1.49,108.0,5.5,0,total,VLA-A,Weiler+1990 T5,
+1987-10-12,4.58,4.86,91.8,4.7,0,total,VLA-A,Weiler+1990 T5,
+1987-10-12,4.58,14.94,39.6,2.0,0,total,VLA-A,Weiler+1990 T5,
+1987-11-24,4.7,0.33,11.4,0.5,0,total,VLA-B,Weiler+1990 T5,orig ref 11 (Allen+1988)
+1988-01-12,4.83,1.49,117.5,5.9,0,total,VLA-B,Weiler+1990 T5,
+1988-01-12,4.83,4.86,92.2,4.6,0,total,VLA-B,Weiler+1990 T5,
+1988-01-23,4.86,0.33,12.0,0.8,0,total,VLA-B,Weiler+1990 T5,orig ref 11
+1988-02-25,4.95,1.49,127.6,6.4,0,total,VLA-B,Weiler+1990 T5,
+1988-02-25,4.95,4.86,89.5,4.7,0,total,VLA-B,Weiler+1990 T5,
+1988-03-12,5.0,0.33,14.3,0.9,0,total,VLA-C,Weiler+1990 T5,orig ref 11
+1988-03-24,5.03,1.49,125.6,7.0,0,total,VLA-C,Weiler+1990 T5,
+1988-03-24,5.03,4.86,84.2,4.2,0,total,VLA-C,Weiler+1990 T5,
+1988-04-10,5.08,1.49,106.1,5.8,0,total,VLA-C,Weiler+1990 T5,
+1988-04-10,5.08,4.86,82.9,4.2,0,total,VLA-C,Weiler+1990 T5,
+1988-04-10,5.08,14.94,44.7,2.3,0,total,VLA-C,Weiler+1990 T5,
+1988-05-15,5.17,1.49,110.1,6.2,0,total,VLA-C,Weiler+1990 T5,
+1988-05-15,5.17,4.86,83.5,4.2,0,total,VLA-C,Weiler+1990 T5,
+1988-05-15,5.17,14.94,40.2,2.1,0,total,VLA-C,Weiler+1990 T5,
+1988-06-14,5.25,1.49,103.1,8.4,0,total,VLA-C/D,Weiler+1990 T5,disk-emission corrected
+1988-06-14,5.25,4.86,80.2,4.1,0,total,VLA-C/D,Weiler+1990 T5,
+1988-06-14,5.25,14.94,36.0,1.9,0,total,VLA-C/D,Weiler+1990 T5,
+1988-06-14,5.25,22.46,32.6,5.0,0,total,VLA-C/D,Weiler+1990 T5,
+1988-07-23,5.36,1.49,95.6,9.1,0,total,VLA-D,Weiler+1990 T5,
+1988-07-23,5.36,4.86,81.1,4.1,0,total,VLA-D,Weiler+1990 T5,
+1988-07-23,5.36,14.94,36.8,2.0,0,total,VLA-D,Weiler+1990 T5,
+1988-07-23,5.36,22.46,39.5,3.9,0,total,VLA-D,Weiler+1990 T5,
+1988-08-22,5.44,1.49,89.6,10.7,0,total,VLA-D,Weiler+1990 T5,
+1988-08-22,5.44,4.86,83.5,4.2,0,total,VLA-D,Weiler+1990 T5,
+1988-08-22,5.44,14.94,41.9,2.2,0,total,VLA-D,Weiler+1990 T5,
+1988-08-22,5.44,22.46,40.2,6.9,0,total,VLA-D,Weiler+1990 T5,
+1988-09-16,5.51,1.49,92.3,10.8,0,total,VLA-D,Weiler+1990 T5,
+1988-09-16,5.51,4.86,78.0,3.9,0,total,VLA-D,Weiler+1990 T5,
+1988-09-16,5.51,14.94,30.4,1.6,0,total,VLA-D,Weiler+1990 T5,
+1988-09-16,5.51,22.46,29.4,3.0,0,total,VLA-D,Weiler+1990 T5,
+1988-11-19,5.69,0.33,5.1,6.0,0,total,VLA-A,Weiler+1990 T5,consistent with 0; see WPS90 90cm discussion
+1988-11-19,5.69,1.49,96.4,4.9,0,total,VLA-A,Weiler+1990 T5,
+1988-11-19,5.69,4.86,66.4,3.4,0,total,VLA-A,Weiler+1990 T5,
+1988-11-19,5.69,14.94,31.7,1.6,0,total,VLA-A,Weiler+1990 T5,
+1988-11-19,5.69,22.46,28.5,3.2,0,total,VLA-A,Weiler+1990 T5,
+1988-12-28,5.79,0.33,3.0,1.7,0,total,VLA-A,Weiler+1990 T5,
+1988-12-28,5.79,1.49,94.6,4.8,0,total,VLA-A,Weiler+1990 T5,
+1988-12-28,5.79,4.86,64.4,3.3,0,total,VLA-A,Weiler+1990 T5,
+1988-12-28,5.79,14.94,30.5,1.6,0,total,VLA-A,Weiler+1990 T5,
+1988-12-28,5.79,22.46,24.7,2.6,0,total,VLA-A,Weiler+1990 T5,
+1986-09-15,3.51,90.0,36.3,12.4,0,total,IRAM 30m,Weiler+1990 T6,date approx (~1986 Sep 15); Tuffs Chini Kreysa 1989
+1986-09-15,3.51,250.0,45.2,7.7,0,total,IRAM 30m,Weiler+1990 T6,date approx; Tuffs Chini Kreysa 1989
+1986-09-30,3.55,1.67,92.0,3.0,0,total,VLBI,Weiler+1990 T6,Bartel 1989 priv.comm.
+1987-02-23,3.95,10.67,48.0,5.0,0,total,VLBI,Weiler+1990 T6,Bartel 1989 priv.comm.
+1987-09-15,4.51,250.0,7.5,1.8,0,total,IRAM 30m,Weiler+1990 T6,date approx (~1987 Sep 15); Tuffs Chini Kreysa 1989
+1998-06-05,15.23,1.67,13.7,0.9,0,total,VLA,Bietenholz+2002 T3,also in BBR2010 T2 (as 1.7 GHz)
+1998-06-05,15.23,4.99,8.5,0.5,0,total,VLA,Bietenholz+2002 T3,also in BBR2010 T2
+1998-06-05,15.23,8.41,7.2,0.4,0,total,VLA,Bietenholz+2002 T3,also in BBR2010 T2
+1999-02-22,15.95,1.51,15.0,5.0,0,total,VLA,Bietenholz+2002 T3,
+1999-02-22,15.95,4.99,7.3,0.5,0,total,VLA,Bietenholz+2002 T3,cf. BBR2010 '1999 Feb 2' 4.9 GHz 7.3+-1.5
+1999-02-22,15.95,8.49,6.1,0.4,0,total,VLA,Bietenholz+2002 T3,
+1999-02-22,15.95,15.01,8.1,1.2,0,total,VLA,Bietenholz+2002 T3,cf. BBR2010 '1999 Feb 2' 14.9 GHz 6.1+-0.1; discrepant
+1999-02-22,15.95,22.54,9.5,1.0,0,total,VLA,Bietenholz+2002 T3,
+2002-05-25,19.2,15.01,7.1,0.7,0,total,VLA,Bietenholz+2002 T3,DISCREPANT with BBR2010 T2 same date 14.9 GHz 4.70+-0.50; 2010 value likely supersedes
+1995-06-22,12.27,1.43,25.6,1.3,0,total,VLA archive,Bietenholz+2010 T2,
+1995-06-22,12.27,4.9,14.2,0.8,0,total,VLA archive,Bietenholz+2010 T2,
+1995-06-22,12.27,14.9,9.1,0.7,0,total,VLA archive,Bietenholz+2010 T2,
+1995-06-22,12.27,22,8.0,0.8,0,total,VLA archive,Bietenholz+2010 T2,
+1996-10-25,13.62,4.9,11.0,0.6,0,total,VLA archive,Bietenholz+2010 T2,
+1996-10-25,13.62,8.4,8.7,0.5,0,total,VLA archive,Bietenholz+2010 T2,
+1997-01-31,13.89,8.4,8.2,0.5,0,total,VLA archive,Bietenholz+2010 T2,
+1998-02-09,14.91,14.9,5.65,0.69,0,total,VLA archive,Bietenholz+2010 T2,
+1998-02-09,14.91,22,9.3,1.5,0,total,VLA archive,Bietenholz+2010 T2,
+1998-06-05,15.23,1.7,13.7,0.9,0,total,VLA,Bietenholz+2010 T2,1.7 GHz not 1.43 (table note f)
+1998-06-05,15.23,4.9,8.5,0.5,0,total,VLA,Bietenholz+2010 T2,
+1998-06-05,15.23,8.4,7.2,0.4,0,total,VLA,Bietenholz+2010 T2,
+1999-02-02,15.89,4.9,7.3,1.5,0,total,VLA,Bietenholz+2010 T2,
+1999-02-02,15.89,8.4,6.1,0.4,0,total,VLA,Bietenholz+2010 T2,
+1999-02-02,15.89,14.9,6.1,0.1,0,total,VLA,Bietenholz+2010 T2,
+1999-02-02,15.89,22,9.5,1.0,0,total,VLA,Bietenholz+2010 T2,
+1999-06-13,16.25,1.43,11.69,0.62,0,total,VLA archive,Bietenholz+2010 T2,
+1999-06-13,16.25,8.4,5.68,0.3,0,total,VLA archive,Bietenholz+2010 T2,
+1999-06-13,16.25,14.9,4.92,0.52,0,total,VLA archive,Bietenholz+2010 T2,
+2000-10-19,17.6,1.43,8.97,0.47,0,total,VLA archive,Bietenholz+2010 T2,
+2000-10-19,17.6,4.9,5.43,0.29,0,total,VLA archive,Bietenholz+2010 T2,
+2000-10-19,17.6,8.4,4.76,0.26,0,total,VLA archive,Bietenholz+2010 T2,
+2000-10-19,17.6,14.9,5.88,0.42,0,total,VLA archive,Bietenholz+2010 T2,
+2000-10-19,17.6,22,5.67,0.65,0,total,VLA archive,Bietenholz+2010 T2,
+2001-01-25,17.87,1.43,9.02,0.22,0,total,VLA archive,Bietenholz+2010 T2,
+2001-01-25,17.87,8.4,4.75,0.36,0,total,VLA archive,Bietenholz+2010 T2,
+2002-01-27,18.87,1.43,7.68,0.46,0,total,VLA archive,Bietenholz+2010 T2,
+2002-01-27,18.87,4.9,4.15,0.26,0,total,VLA archive,Bietenholz+2010 T2,
+2002-01-27,18.87,8.4,4.13,0.28,0,total,VLA archive,Bietenholz+2010 T2,
+2002-01-27,18.87,14.9,5.02,0.54,0,total,VLA archive,Bietenholz+2010 T2,
+2002-01-27,18.87,22,4.22,0.44,0,total,VLA archive,Bietenholz+2010 T2,
+2002-05-25,19.2,1.43,7.1,0.7,0,total,VLA,Bietenholz+2010 T2,
+2002-05-25,19.2,4.9,4.2,0.3,0,total,VLA,Bietenholz+2010 T2,
+2002-05-25,19.2,8.4,3.8,0.3,0,total,VLA,Bietenholz+2010 T2,
+2002-05-25,19.2,14.9,4.7,0.5,0,total,VLA,Bietenholz+2010 T2,
+2002-05-25,19.2,22,5.0,0.6,0,total,VLA,Bietenholz+2010 T2,
+2002-05-25,19.2,43.3,3.9,2.1,0,total,VLA,Bietenholz+2010 T2,asymmetric err +2.1/-0.9
+2002-11-11,19.66,4.9,3.86,0.28,0,total,VLA,Bietenholz+2010 T2,
+2002-11-11,19.66,8.4,4.16,0.25,0,total,VLA,Bietenholz+2010 T2,
+2002-11-11,19.66,22,5.37,0.5,0,total,VLA,Bietenholz+2010 T2,
+2003-01-08,19.82,4.9,3.75,0.45,0,total,VLA,Bietenholz+2010 T2,
+2003-01-08,19.82,8.4,3.75,0.3,0,total,VLA,Bietenholz+2010 T2,
+2003-01-08,19.82,14.9,4.25,0.44,0,total,VLA,Bietenholz+2010 T2,
+2003-01-08,19.82,22,4.41,0.48,0,total,VLA,Bietenholz+2010 T2,
+2003-01-08,19.82,43.3,3.9,0.5,0,total,VLA,Bietenholz+2010 T2,
+2003-06-22,20.27,1.43,6.63,0.57,0,total,VLA,Bietenholz+2010 T2,
+2003-06-22,20.27,4.9,3.5,0.25,0,total,VLA,Bietenholz+2010 T2,
+2003-06-22,20.27,8.4,3.88,0.2,0,total,VLA,Bietenholz+2010 T2,
+2003-06-22,20.27,14.9,4.57,0.7,0,total,VLA,Bietenholz+2010 T2,
+2004-01-31,20.88,14.9,4.72,0.29,0,total,VLA archive,Bietenholz+2010 T2,
+2004-01-31,20.88,22,4.74,0.27,0,total,VLA archive,Bietenholz+2010 T2,
+2004-09-23,21.53,1.43,4.55,0.33,0,total,VLA,Bietenholz+2010 T2,
+2004-09-23,21.53,4.9,3.07,0.2,0,total,VLA,Bietenholz+2010 T2,
+2004-09-23,21.53,8.4,3.45,0.2,0,total,VLA,Bietenholz+2010 T2,
+2004-09-23,21.53,14.9,4.44,0.26,0,total,VLA,Bietenholz+2010 T2,
+2004-09-23,21.53,22,4.79,0.49,0,total,VLA,Bietenholz+2010 T2,
+2004-09-23,21.53,43.3,3.59,0.4,0,total,VLA,Bietenholz+2010 T2,
+2005-01-08,21.82,1.43,4.49,0.33,0,total,VLA,Bietenholz+2010 T2,
+2005-01-08,21.82,4.9,2.91,0.16,0,total,VLA,Bietenholz+2010 T2,
+2005-01-08,21.82,8.4,3.21,0.19,0,total,VLA,Bietenholz+2010 T2,
+2005-01-08,21.82,14.9,4.01,0.27,0,total,VLA,Bietenholz+2010 T2,
+2005-01-08,21.82,22,4.11,0.23,0,total,VLA,Bietenholz+2010 T2,
+2005-01-08,21.82,43.3,3.18,0.38,0,total,VLA,Bietenholz+2010 T2,
+2005-04-26,22.12,4.9,2.58,0.43,0,total,VLA,Bietenholz+2010 T2,
+2005-04-26,22.12,8.4,2.92,0.17,0,total,VLA,Bietenholz+2010 T2,
+2005-04-26,22.12,14.9,3.14,1.12,0,total,VLA,Bietenholz+2010 T2,
+2005-04-26,22.12,22,3.73,0.28,0,total,VLA,Bietenholz+2010 T2,
+2005-06-13,22.25,4.9,2.45,0.17,0,total,VLA archive,Bietenholz+2010 T2,
+2005-06-13,22.25,8.4,3.11,0.19,0,total,VLA archive,Bietenholz+2010 T2,
+2005-06-13,22.25,14.9,4.01,0.34,0,total,VLA archive,Bietenholz+2010 T2,
+2005-06-13,22.25,22,3.75,0.59,0,total,VLA archive,Bietenholz+2010 T2,
+2005-10-10,22.58,22,4.25,0.55,0,total,VLA,Bietenholz+2010 T2,
+2006-03-06,22.98,1.43,3.99,0.26,0,total,VLA,Bietenholz+2010 T2,
+2006-03-06,22.98,4.9,2.62,0.17,0,total,VLA,Bietenholz+2010 T2,
+2006-03-06,22.98,8.4,3.2,0.16,0,total,VLA,Bietenholz+2010 T2,
+2006-03-06,22.98,14.9,3.92,0.26,0,total,VLA,Bietenholz+2010 T2,
+2006-03-06,22.98,22,3.93,0.2,0,total,VLA,Bietenholz+2010 T2,
+2006-03-06,22.98,43.3,2.91,0.35,0,total,VLA,Bietenholz+2010 T2,
+2006-06-06,23.23,4.9,2.45,0.15,0,total,VLA,Bietenholz+2010 T2,
+2006-06-06,23.23,8.4,3.2,0.17,0,total,VLA,Bietenholz+2010 T2,
+2006-06-06,23.23,14.9,4.16,0.35,0,total,VLA,Bietenholz+2010 T2,
+2006-06-06,23.23,22,3.61,0.21,0,total,VLA,Bietenholz+2010 T2,
+2006-06-06,23.23,43.3,2.32,0.34,0,total,VLA,Bietenholz+2010 T2,
+2006-08-30,23.46,4.9,2.12,0.13,0,total,VLA archive,Bietenholz+2010 T2,
+2006-08-30,23.46,22,3.24,0.43,0,total,VLA archive,Bietenholz+2010 T2,
+2006-12-04,23.73,8.4,3.13,0.31,0,total,VLA,Bietenholz+2010 T2,
+2006-12-11,23.75,22,4.54,0.91,0,total,VLA,Bietenholz+2010 T2,
+2007-04-23,24.11,14.9,3.69,0.29,0,total,VLA,Bietenholz+2010 T2,
+2007-04-23,24.11,22,3.57,0.2,0,total,VLA,Bietenholz+2010 T2,
+2007-04-23,24.11,43.3,2.07,0.29,0,total,VLA,Bietenholz+2010 T2,
+2007-07-31,24.38,4.9,2.06,0.15,0,total,VLA,Bietenholz+2010 T2,
+2007-07-31,24.38,14.9,3.77,0.32,0,total,VLA,Bietenholz+2010 T2,
+2007-08-19,24.43,0.32,8.9,1.8,0,total,VLA,Bietenholz+2010 T2,avg of 2007 Jul 31 + Sep 6 runs
+2007-08-19,24.43,1.43,3.07,0.13,0,total,VLA,Bietenholz+2010 T2,avg of 2007 Jul 31 + Sep 6 runs
+2007-08-19,24.43,8.4,2.97,0.12,0,total,VLA,Bietenholz+2010 T2,avg of 2007 Jul 31 + Sep 6 runs
+2007-08-23,24.44,22,3.12,0.19,0,total,VLA,Bietenholz+2010 T2,avg of 2007 Jul 31 + Sep 15 runs
+2007-08-23,24.44,43.3,2.13,0.23,0,total,VLA,Bietenholz+2010 T2,avg of 2007 Jul 31 + Sep 15 runs
+2008-10-26,25.62,4.9,2.27,0.12,0,total,VLA,Bietenholz+2010 T2,
+2011-06-09,28.24,4.89,1.76,0.14,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-09,28.24,7.8,2.49,0.13,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-09,28.24,22.46,2.27,0.12,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-09,28.24,33.44,1.99,0.21,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-09,28.24,43.28,1.66,0.2,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-18,28.26,1.45,1.93,0.14,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-18,28.26,1.82,1.66,0.12,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-18,28.26,3.15,1.49,0.09,0,total,VLA,Bietenholz&Bartel2017 T1,
+2011-06-18,28.26,4.89,1.79,0.1,0,total,VLA,Bietenholz&Bartel2017 T1,
+2012-04-10,29.08,1.1,1.61,0.1,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,1.4,1.34,0.08,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,1.65,1.37,0.08,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,1.87,1.21,0.07,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,2.38,1.23,0.07,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,3.03,1.3,0.07,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,3.69,1.43,0.07,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,4.99,1.82,0.09,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,5.96,2.11,0.11,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,8.74,2.56,0.13,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,9.56,2.63,0.13,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,13.37,2.98,0.15,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,14.63,2.97,0.15,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,20.7,2.5,0.17,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,21.7,2.27,0.19,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,32.0,2.02,0.11,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2012-04-10,29.08,41.0,1.37,0.14,0,total,VLA,Bietenholz&Bartel2017 T1,paper T1 lists age 29.6 yr; corrected to 29.1 (Lundqvist+2026 note a)
+2014-10-22,31.61,5.0,1.62,0.16,0,total,VLBI,Bietenholz&Bartel2017 T1,flux from VLBI image (Paper III obs)
+1999-02-22,15.95,5.0,1.3,,0,shell-hotspot(NE),VLBI,Bietenholz&Bartel2017 PaperIII T3,point-src fit + zero level; flux in mJy; err not tabulated
+2002-11-11,19.66,5.0,0.38,,0,shell-hotspot(NE),VLBI,Bietenholz&Bartel2017 PaperIII T3,
+2002-11-11,19.66,5.0,,,0,central,VLBI,Bietenholz&Bartel2017 PaperIII T3,central comp not discernible; upper limit ~50% of local surf.brightness (Fig in Paper II at age 19.7 yr)
+2005-10-25,22.62,5.0,0.177,,0,central,VLBI,Bietenholz&Bartel2017 PaperIII T3,~7% of total flux
+2005-10-25,22.62,5.0,0.29,,0,shell-hotspot(NE),VLBI,Bietenholz&Bartel2017 PaperIII T3,
+2008-10-26,25.62,5.0,0.282,,0,central,VLBI,Bietenholz&Bartel2017 PaperIII T3,supersedes 0.390 mJy peak-brightness value in Paper II (2010)
+2008-10-26,25.62,5.0,0.12,,0,shell-hotspot(NE),VLBI,Bietenholz&Bartel2017 PaperIII T3,
+2014-10-23,31.61,5.0,0.511,0.005,0,central,VLBI,Bietenholz&Bartel2017 PaperIII T3,32% of total; slightly resolved so total may be higher
+1999-02-21,15.94,5.0,7.2,,0,total,VLA,Perez-Torres+2002,"~7.2 mJy, no formal err; independent reduction, same run as Bietenholz+2002 1999 Feb 22"
+2012-11-15,29.68,0.146,8.8,,0,total,LOFAR,Mulcahy+2014 via BB17 footnote,"date approx 'late 2012'; 25arcsec beam, galaxy blending likely; no err quoted"
+2013-03-31,30.05,0.146,5.5,0.2,0,total,LOFAR,Mulcahy+2018 via Lundqvist+2026,background-subtracted estimate; Lundqvist+2026 caution on reliability
+2018-10-08,35.57,0.146,9.66,0.4,0,total,LOFAR LoTSS 6arcsec,Lundqvist+2026 T3,contaminated by galaxy; Lundqvist+2026 deem it 'too high to be of any value'
+2018-10-08,35.57,0.146,6.77,0.2,0,total,LOFAR ILT 0.5arcsec,Lundqvist+2026 T3,preferred 146 MHz flux; diffuse galaxy emission filtered out
+2019-04-15,36.09,3.0,1.3,0.2,0,total,VLASS,Stroh+2021 via Lundqvist+2026,VLASS quick-look

@@ -1,0 +1,70 @@
+========================================================================================
+PHASE 4: over-determined (b, alpha, m) test, 200000 MC draws per object
+========================================================================================
+
+   VLBI m: Marti-Vidal+2011a A&A 526 A142 (5-22 GHz, both groups homogenized) (1.1-12.6 yr (day 390-4600))
+   note: post-day-4000 sizes fall BELOW the power law -> true late m < 0.796: using 0.796 is conservative (higher m = lower floor). Variant: m = 0.87+/-0.02 at 1.7 GHz.
+SN 1993J (post-break)  [post-break, 8.6-13.6 yr, 1.2-23 GHz]
+   inputs: b = -3.43 +/- 0.24, alpha = 0.74 +/- 0.04, m = 0.80 +/- 0.01
+   inversion: k = 3.39 (+0.17/-0.17)   n = 1.5 (+0.7/-0.7)
+   m-informed floor -1.5 m (1+alpha) = -2.08 ; margin -1.35 (+0.25/-0.25)
+   P(violate universal) = 0.9995   P(violate m-floor) = 1.0000   P(violate momentum) = 1.0000
+   P(physical (k<3, n>5) solution exists) = 0.0000
+
+   VLBI m: Bietenholz, Bartel & Rupen 2010 ApJ 712 1057 (5.5-25.6 yr (compatible through 31.6 yr))
+   note: theta_90% of shell; window matches the flux fit well.
+SN 1986J shell  [same, BB17 fit window 14-29.1 yr]
+   inputs: b = -3.61 +/- 0.08, alpha = 0.65 +/- 0.12, m = 0.69 +/- 0.03
+   inversion: k = 3.62 (+0.17/-0.16)   n = 1.6 (+0.4/-0.5)
+   m-informed floor -1.5 m (1+alpha) = -1.70 ; margin -1.91 (+0.17/-0.17)
+   P(violate universal) = 1.0000   P(violate m-floor) = 1.0000   P(violate momentum) = 1.0000
+   P(physical (k<3, n>5) solution exists) = 0.0000
+
+   VLBI m: Bietenholz+2023 MNRAS 521 2239 (11.8-24.5 yr (LBA, 3 epochs))
+   note: m applies only after the dense-shell interaction (~11.8 yr); excellent window match to the flux fit.
+SN 1996cr  [post-turnover, 15.5-26.5 yr, 1.2-40 GHz (ATCA/MeerKAT)]
+   inputs: b = -3.17 +/- 0.08, alpha = 0.58 +/- 0.02, m = 0.61 +/- 0.14
+   inversion: k = 3.30 (+0.10/-0.14)   n = 2.5 (+0.3/-0.6)
+   m-informed floor -1.5 m (1+alpha) = -1.44 ; margin -1.73 (+0.34/-0.34)
+   P(violate universal) = 1.0000   P(violate m-floor) = 1.0000   P(violate momentum) = 1.0000
+   P(physical (k<3, n>5) solution exists) = 0.0000
+
+   VLBI m: Marcaide+2009 A&A 503 869 (3.7-25.9 yr)
+   note: VLBI ends at 25.9 yr; flux window extends to 42 yr -- extrapolation. Variant below: broken fit m = 0.74+/-0.17 past ~17 yr (Bartel & Bietenholz 2003 ApJ 591 301).
+SN 1979C (late)  [late decline, 21.5-42 yr, >=1.2 GHz]
+   inputs: b = -2.32 +/- 0.19, alpha = 0.63 +/- 0.07, m = 0.91 +/- 0.09
+   inversion: k = 2.86 (+0.14/-0.15)   n = 4.3 (+4.8/-1.3)
+   m-informed floor -1.5 m (1+alpha) = -2.22 ; margin -0.11 (+0.27/-0.29)
+   P(violate universal) = 0.2884   P(violate m-floor) = 0.6552   P(violate momentum) = 0.3955
+   P(physical (k<3, n>5) solution exists) = 0.3448
+
+   VLBI m: Bartel & Bietenholz 2003 ApJ 591 301 (broken-fit branch) (17-22 yr (marginal deceleration))
+   note: variant of the above; single-power-law m = 0.95+/-0.03.
+SN 1979C (late, broken-fit m)  [late decline, 21.5-42 yr, >=1.2 GHz]
+   inputs: b = -2.32 +/- 0.19, alpha = 0.63 +/- 0.07, m = 0.74 +/- 0.17
+   inversion: k = 2.68 (+0.22/-0.33)   n = 3.9 (+0.8/-0.4)
+   m-informed floor -1.5 m (1+alpha) = -1.80 ; margin -0.52 (+0.45/-0.46)
+   P(violate universal) = 0.2894   P(violate m-floor) = 0.8792   P(violate momentum) = 0.5854
+   P(physical (k<3, n>5) solution exists) = 0.1208
+
+   VLBI m: Kimani+2016 A&A 593 A18 (0.2-3.8 yr (day 73-1400))
+   note: cleanest m of the sample; window matches the flux fit.
+SN 2008iz  [clean decline, 1.1-4.0 yr, >=4.5 GHz]
+   inputs: b = -1.03 +/- 0.08, alpha = 0.87 +/- 0.06, m = 0.86 +/- 0.02
+   inversion: k = 1.84 (+0.07/-0.07)   n = 10.1 (+1.2/-0.9)
+   m-informed floor -1.5 m (1+alpha) = -2.42 ; margin +1.39 (+0.13/-0.13)
+   P(violate universal) = 0.0000   P(violate m-floor) = 0.0000   P(violate momentum) = 0.0000
+   P(physical (k<3, n>5) solution exists) = 1.0000
+   physical-branch solution: k = 1.84 (+0.07/-0.07), n = 10.1 (+1.2/-0.9)
+
+   VLBI m: Bietenholz+2012 ApJ 751 125 (+de Witt+2016 m=0.97+/-0.01 stat) (0.01-1.2 yr (day 4-453))
+   note: hybrid VLBI+SSA fit, model-dependent; VLBI-only pair gives m ~ 1.0 +/- 0.35. Covers only the first third of the flux window.
+SN 2011dh  [decline, 0.15-3.5 yr, >=4.4 GHz]
+   inputs: b = -0.77 +/- 0.02, alpha = 1.06 +/- 0.05, m = 0.92 +/- 0.10
+   inversion: k = 1.71 (+0.13/-0.22)   n = 17.8 (+1113.7/-7.9)
+   m-informed floor -1.5 m (1+alpha) = -2.84 ; margin +2.08 (+0.23/-0.32)
+   P(violate universal) = 0.0000   P(violate m-floor) = 0.0000   P(violate momentum) = 0.0000
+   P(physical (k<3, n>5) solution exists) = 1.0000
+   physical-branch solution: k = 1.71 (+0.13/-0.22), n = 17.8 (+1113.7/-7.9)
+
+wrote ../data/vlbi_results.json

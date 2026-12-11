@@ -1,0 +1,13 @@
+{
+  "name": "SN 1986J shell",
+  "source": "same, BB17 fit window 14-29.1 yr",
+  "b": -3.6087409880458736,
+  "alpha": 0.6452294184969272,
+  "p": 2.2904588369938543,
+  "magnetic_weight": 0.8226147092484636,
+  "minimum_combined_decay": 1.140896860300483,
+  "aB_min_if_ae_zero": 1.386915219815119,
+  "ae_min_if_aB_zero": 1.140896860300483,
+  "magnetic_drop_over_window": 2.758754471335056,
+  "combined_drop_over_window": 2.304289482305651
+}

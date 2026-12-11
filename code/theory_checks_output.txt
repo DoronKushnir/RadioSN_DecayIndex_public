@@ -29,10 +29,10 @@
       blast; violation requires m < 1/(4-k), i.e. the shocked shell LOSES
       momentum -- impossible without external forces.
    adiabatic inversion:  b <= -3(1+alpha)/(5-k)  =>  k >= 5 + 3(1+alpha)/b
-      SN 1979C        b=-2.32 alpha=0.60  ->  k_min = 2.93
-      SN 1986J shell  b=-3.61 alpha=0.65  ->  k_min = 3.63  (>3: no power-law CSM works at all)
-      SN 1957D        b=-3.69 alpha=0.38  ->  k_min = 3.88  (>3: no power-law CSM works at all)
-      SN 1970G        b=-4.20 alpha=0.24  ->  k_min = 4.11  (>3: no power-law CSM works at all)
+      SN 1979C        b=-2.32 alpha=0.63  ->  k_min = 2.90
+      SN 1986J shell  b=-3.62 alpha=0.63  ->  k_min = 3.65  (>3: no power-law CSM works at all)
+      SN 1957D        b=-3.59 alpha=0.39  ->  k_min = 3.84  (>3: no power-law CSM works at all)
+      SN 1970G        b=-4.20 alpha=0.24  ->  k_min = 4.12  (>3: no power-law CSM works at all)
 
 ========================================================================================
 4. gamma_min > 1 branch:  N_0 gains (V^2)^{p-2}  =>  b -> b + 2(p-2)(m-1)
@@ -61,8 +61,8 @@
 6. Evolving microphysics: eps_B ~ t^-aB, eps_rel ~ t^-ae
 ========================================================================================
    Delta b = -ae - aB (p+1)/4.  Required (ae, aB) to explain each violator:
-      SN 1986J shell  margin -1.14: eps_B alone ~ t^-1.39  or  eps_rel alone ~ t^-1.14
-      SN 1957D        margin -1.61: eps_B alone ~ t^-2.32  or  eps_rel alone ~ t^-1.61
+      SN 1986J shell  margin -1.17: eps_B alone ~ t^-1.44  or  eps_rel alone ~ t^-1.17
+      SN 1957D        margin -1.50: eps_B alone ~ t^-2.16  or  eps_rel alone ~ t^-1.50
       SN 1970G        margin -2.35: eps_B alone ~ t^-3.79  or  eps_rel alone ~ t^-2.35
 
 ========================================================================================

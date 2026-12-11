@@ -10,6 +10,16 @@ Dynamics: R ~ t^m into rho_csm ~ r^-k  =>  P ~ t^{(2-k)m-2}
 import numpy as np
 import sympy as sp
 
+# illustrative objects: the headline census fits (data/census_results.json)
+import json as _json
+from pathlib import Path as _Path
+_C = _json.loads((_Path(__file__).resolve().parents[1] / 'data/census_results.json').read_text())
+_H = {disp: next(x for x in _C if x['name'] == nm and sub in x['label'])
+      for disp, nm, sub in [('SN 1979C', 'sn1979c', 'late decline, 21.5'),
+                            ('SN 1986J shell', 'sn1986j', 'BB17 fit window'),
+                            ('SN 1957D', 'sn1957d', '1990-2011 (CRB94'),
+                            ('SN 1970G', 'sn1970g', 'cliff only')]}
+
 m, n, k, p, a = sp.symbols('m n k p alpha', positive=True)
 q = (p + 5) / sp.Integer(4)
 b_mk = 3*m + ((2 - k)*m - 2)*q
@@ -79,8 +89,7 @@ print('      blast; violation requires m < 1/(4-k), i.e. the shocked shell LOSES
 print('      momentum -- impossible without external forces.')
 # (d) the k-limit inversion
 print('   adiabatic inversion:  b <= -3(1+alpha)/(5-k)  =>  k >= 5 + 3(1+alpha)/b')
-for name, bb, aa in [('SN 1979C', -2.32, 0.60), ('SN 1986J shell', -3.61, 0.65),
-                     ('SN 1957D', -3.69, 0.38), ('SN 1970G', -4.20, 0.24)]:
+for name, bb, aa in [(n, _H[n]['b'], _H[n]['alpha']) for n in _H]:
     print('      %-15s b=%+.2f alpha=%.2f  ->  k_min = %.2f%s'
           % (name, bb, aa, 5 + 3*(1 + aa)/bb,
              '  (>3: no power-law CSM works at all)' if 5 + 3*(1+aa)/bb > 3 else ''))
@@ -143,8 +152,7 @@ print('='*88)
 print('6. Evolving microphysics: eps_B ~ t^-aB, eps_rel ~ t^-ae')
 print('='*88)
 print('   Delta b = -ae - aB (p+1)/4.  Required (ae, aB) to explain each violator:')
-for name, dd, pp in [('SN 1986J shell', -1.14, 2.29), ('SN 1957D', -1.61, 1.77),
-                     ('SN 1970G', -2.35, 1.48)]:
+for name, dd, pp in [(n, _H[n]['delta'], 2*_H[n]['alpha'] + 1) for n in _H if n != 'SN 1979C']:
     print('      %-15s margin %+0.2f: eps_B alone ~ t^-%.2f  or  eps_rel alone ~ t^-%.2f'
           % (name, dd, -dd/((pp + 1)/4), -dd))
 

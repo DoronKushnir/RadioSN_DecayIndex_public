@@ -41,6 +41,9 @@ HEADLINE = [
     ('sn2011dh', 'decline, 0.15-3.5 yr, >=4.4 GHz'),
 ]
 
+from cases_extension import EXT_HEADLINE  # noqa: E402
+HEADLINE += list(EXT_HEADLINE.items())   # objects of the census extension
+
 # The TDE/FBOT/GRB points are named in fig_transients.py; here they would
 # crowd the map (review round 10).
 LABEL_TRANSIENTS = False
@@ -137,16 +140,16 @@ def slope_deg(m):
 # a faint k-line crosses the text, a translucent mask keeps it readable
 # (the masked lines stay visible up to the frame for the outside k-labels)
 MASK = dict(facecolor='white', alpha=0.78, edgecolor='none', pad=1.2)
-ax.text(1.50, -1.46,
+ax.text(0.20, -0.6*(1 + 0.20) - 0.05,
         bsym('ST', 0)[:-1] + r'=\mathbf{-\frac{3}{5}(1+}\mathbfit{\alpha}\mathbf{)}$',
         fontsize=8, rotation=slope_deg(-0.6), transform_rotates_text=True,
-        rotation_mode='anchor', ha='right', va='bottom', fontweight='bold',
+        rotation_mode='anchor', ha='left', va='top', fontweight='bold',
         zorder=7, bbox=MASK)
 ax.text(1.52, -0.675*(1 + 1.52), 'decelerating blast allowed', fontsize=8,
         rotation=slope_deg(-0.675), transform_rotates_text=True,
-        rotation_mode='anchor', ha='right', va='center', color='#91b4d2',
+        rotation_mode='anchor', ha='right', va='center', color='#4f86b5',
         fontweight='bold')
-ax.text(1.46, -2.66,
+ax.text(1.535, -1.5 - 0.75*1.535 - 0.11,
         bsym('sp', 0)[:-1] + r'=\mathbf{-\frac{3}{2}-\frac{3}{4}}\mathbfit{\alpha}$',
         fontsize=8, rotation=slope_deg(-0.75), transform_rotates_text=True,
         rotation_mode='anchor', ha='right', va='top', color='0.2',
@@ -158,7 +161,7 @@ ax.text(1.52, -1.5*(1 + 1.52) + 0.06,
         rotation_mode='anchor', ha='right', va='bottom', color='k',
         fontweight='bold')
 ax.text(0.32, -5.55, r'no shock in a $\mathbfit{k}<\mathbf{3}$ power law',
-        fontsize=9, ha='center', color='0.65', fontweight='bold')
+        fontsize=9, ha='center', color='0.42', fontweight='bold')
 ax.text(1.435, -7.05, r'fossil band ($\mathbfit{m}=\mathbf{1}$)', fontsize=8,
         rotation=slope_deg(-3.5), transform_rotates_text=True,
         rotation_mode='anchor', ha='center', color='0.30', fontweight='bold')

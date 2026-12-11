@@ -2,18 +2,22 @@
 sn1957d
 ========================================================================================
   table: 24 detections
-  6cm+9GHz, 1990-2011 (CRB94/Stockdale06/Long12): N=5 pts, 3 epochs, chi2/dof=3.9/2  [errors inflated x1.39]
-     b     = -3.688 +/- 0.165 (boot 0.000 [too few epochs; do not quote])
-     alpha = +0.383 +/- 0.187 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
-     floor = -2.074;  b - floor = -1.614 +/- 0.418  -> VIOLATED by 1.61  (3.9 sigma)
-  6cm+9GHz, 1984-2011 (adds the 1984 CRB94 point): N=6 pts, 4 epochs, chi2/dof=100.8/3  [errors inflated x5.80]
-     b     = -2.864 +/- 0.486 (boot 0.557 [too few epochs; do not quote])
-     alpha = +0.952 +/- 0.704 (boot 2.428 [too few epochs; do not quote])   [S ~ nu^-alpha]
-     floor = -2.928;  b - floor = +0.064 +/- 1.433  -> passes (margin 0.06 +/- 1.43)
-  extended to 2017 with Russell20 peaks (methods mixed - variant): N=7 pts, 5 epochs, chi2/dof=6.4/4  [errors inflated x1.26]
-     b     = -3.563 +/- 0.109 (boot 0.235 [too few epochs; do not quote])
-     alpha = +0.479 +/- 0.150 (boot 0.832 [too few epochs; do not quote])   [S ~ nu^-alpha]
-     floor = -2.219;  b - floor = -1.345 +/- 0.308  -> VIOLATED by 1.34  (4.4 sigma)
+  6cm+9GHz, 1990-2011 (CRB94/Stockdale06/Long12): N=4 pts, 3 epochs, chi2/dof=0.0/1
+     b     = -3.594 +/- 0.128 (boot 0.000 [too few epochs; do not quote])
+     alpha = +0.394 +/- 0.135 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.091;  b - floor = -1.503 +/- 0.306  -> VIOLATED by 1.50  (4.9 sigma)
+  same, with the Stockdale06 reduction of the 1990 observation: N=4 pts, 3 epochs, chi2/dof=0.1/1
+     b     = -3.765 +/- 0.125 (boot 0.000 [too few epochs; do not quote])
+     alpha = +0.377 +/- 0.134 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.066;  b - floor = -1.699 +/- 0.303  -> VIOLATED by 1.70  (5.6 sigma)
+  6cm+9GHz, 1984-2011 (adds the 1984 CRB94 point): N=5 pts, 4 epochs, chi2/dof=51.9/2  [errors inflated x5.10]
+     b     = -2.900 +/- 0.428 (boot 0.345 [too few epochs; do not quote])
+     alpha = +0.767 +/- 0.633 (boot 26.070 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.650;  b - floor = -0.250 +/- 1.280  -> VIOLATED by 0.25  (0.2 sigma)
+  extended to 2017 with Russell20 peaks (methods mixed - variant): N=6 pts, 5 epochs, chi2/dof=2.1/3
+     b     = -3.478 +/- 0.095 (boot 0.105 [too few epochs; do not quote])
+     alpha = +0.480 +/- 0.119 (boot 0.329 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.220;  b - floor = -1.258 +/- 0.247  -> VIOLATED by 1.26  (5.1 sigma)
 
 ========================================================================================
 sn1970g
@@ -34,17 +38,17 @@ sn1986j
 ========================================================================================
   (17 rows without usable flux/err skipped)
   table: 227 detections
-  shell-dominated nu<=2 GHz, 12-29.1 yr: N=21 pts, 15 epochs, chi2/dof=57.0/18  [errors inflated x1.78]
-     b     = -3.462 +/- 0.089 (boot 0.233)
-     alpha = +0.631 +/- 0.162 (boot 0.097)   [S ~ nu^-alpha]
-     floor = -2.446;  b - floor = -1.017 +/- 0.260  -> VIOLATED by 1.02  (3.9 sigma | boot 3.8 sigma)
-  same, BB17 fit window 14-29.1 yr: N=20 pts, 14 epochs, chi2/dof=32.0/17  [errors inflated x1.37]
-     b     = -3.609 +/- 0.079 (boot 0.197)
-     alpha = +0.645 +/- 0.125 (boot 0.089)   [S ~ nu^-alpha]
-     floor = -2.468;  b - floor = -1.141 +/- 0.203  -> VIOLATED by 1.14  (5.6 sigma | boot 3.9 sigma)
+  shell-dominated nu<=2 GHz, 12-29.1 yr: N=20 pts, 15 epochs, chi2/dof=56.9/17  [errors inflated x1.83]
+     b     = -3.459 +/- 0.094 (boot 0.245)
+     alpha = +0.637 +/- 0.171 (boot 0.096)   [S ~ nu^-alpha]
+     floor = -2.456;  b - floor = -1.003 +/- 0.279  -> VIOLATED by 1.00  (3.6 sigma | boot 3.2 sigma)
+  same, BB17 fit window 14-29.1 yr: N=19 pts, 14 epochs, chi2/dof=31.6/16  [errors inflated x1.41]
+     b     = -3.620 +/- 0.085 (boot 0.208)
+     alpha = +0.632 +/- 0.131 (boot 0.096)   [S ~ nu^-alpha]
+     floor = -2.448;  b - floor = -1.172 +/- 0.219  -> VIOLATED by 1.17  (5.3 sigma | boot 3.7 sigma)
   late only, 17-29.1 yr (past any residual curvature): N=16 pts, 11 epochs, chi2/dof=27.4/13  [errors inflated x1.45]
      b     = -3.680 +/- 0.099 (boot 0.234)
-     alpha = +0.606 +/- 0.139 (boot 0.123)   [S ~ nu^-alpha]
+     alpha = +0.606 +/- 0.139 (boot 0.121)   [S ~ nu^-alpha]
      floor = -2.410;  b - floor = -1.271 +/- 0.244  -> VIOLATED by 1.27  (5.2 sigma | boot 3.3 sigma)
 
 ========================================================================================
@@ -58,7 +62,7 @@ sn1993j
      floor = -2.517;  b - floor = +1.657 +/- 0.039  -> passes (margin 1.66 +/- 0.04)
   post-break, 8.6-13.6 yr, 1.2-23 GHz: N=34 pts, 13 epochs, chi2/dof=156.8/31  [errors inflated x2.25]
      b     = -3.428 +/- 0.245 (boot 0.290)
-     alpha = +0.739 +/- 0.039 (boot 0.042)   [S ~ nu^-alpha]
+     alpha = +0.739 +/- 0.039 (boot 0.043)   [S ~ nu^-alpha]
      floor = -2.609;  b - floor = -0.819 +/- 0.254  -> VIOLATED by 0.82  (3.2 sigma | boot 3.0 sigma)
   post-break late half, 10.5-13.6 yr (steepening tail): N=18 pts, 5 epochs, chi2/dof=44.7/15  [errors inflated x1.73]
      b     = -5.019 +/- 0.578 (boot 0.453 [too few epochs; do not quote])
@@ -70,8 +74,8 @@ sn2003l
 ========================================================================================
   table: 109 detections
   decline, 0.55-1.6 yr, >=4.5 GHz: N=34 pts, 18 epochs, chi2/dof=144.9/31  [errors inflated x2.16]
-     b     = -1.087 +/- 0.077 (boot 0.058)
-     alpha = +0.933 +/- 0.057 (boot 0.087)   [S ~ nu^-alpha]
+     b     = -1.087 +/- 0.077 (boot 0.060)
+     alpha = +0.933 +/- 0.057 (boot 0.088)   [S ~ nu^-alpha]
      floor = -2.899;  b - floor = +1.812 +/- 0.120  -> passes (margin 1.81 +/- 0.12)
 
 ========================================================================================
@@ -79,8 +83,8 @@ sn2003bg
 ========================================================================================
   table: 188 detections
   final decline, 1.55-2.7 yr, >=4.8 GHz: N=22 pts, 9 epochs, chi2/dof=159.4/19  [errors inflated x2.90]
-     b     = -0.736 +/- 0.113 (boot 0.228)
-     alpha = +1.026 +/- 0.051 (boot 0.034)   [S ~ nu^-alpha]
+     b     = -0.736 +/- 0.113 (boot 0.236)
+     alpha = +1.026 +/- 0.051 (boot 0.035)   [S ~ nu^-alpha]
      floor = -3.039;  b - floor = +2.303 +/- 0.128  -> passes (margin 2.30 +/- 0.13)
 
 ========================================================================================
@@ -88,8 +92,8 @@ sn2004c
 ========================================================================================
   table: 97 detections
   decline, 2.0-7.7 yr, >=4.8 GHz: N=15 pts, 7 epochs, chi2/dof=49.0/12  [errors inflated x2.02]
-     b     = -1.681 +/- 0.091 (boot 0.154 [too few epochs; do not quote])
-     alpha = +0.963 +/- 0.071 (boot 0.077 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     b     = -1.681 +/- 0.091 (boot 0.155 [too few epochs; do not quote])
+     alpha = +0.963 +/- 0.071 (boot 0.076 [too few epochs; do not quote])   [S ~ nu^-alpha]
      floor = -2.945;  b - floor = +1.264 +/- 0.154  -> passes (margin 1.26 +/- 0.15)
 
 ========================================================================================
@@ -97,8 +101,8 @@ sn2006jd
 ========================================================================================
   table: 37 detections
   late epochs 2.8-5.5 yr, >=4.5 GHz (near peak - weak test): N=9 pts, 7 epochs, chi2/dof=166.8/6  [errors inflated x5.27]
-     b     = -0.129 +/- 0.294 (boot 0.338 [too few epochs; do not quote])
-     alpha = +1.103 +/- 0.231 (boot 0.296 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     b     = -0.129 +/- 0.294 (boot 0.331 [too few epochs; do not quote])
+     alpha = +1.103 +/- 0.231 (boot 0.301 [too few epochs; do not quote])   [S ~ nu^-alpha]
      floor = -3.154;  b - floor = +3.025 +/- 0.532  -> passes (margin 3.02 +/- 0.53)
 
 ========================================================================================
@@ -106,8 +110,8 @@ sn2008iz
 ========================================================================================
   table: 68 detections
   clean decline, 1.1-4.0 yr, >=4.5 GHz: N=34 pts, 13 epochs, chi2/dof=231.4/31  [errors inflated x2.73]
-     b     = -1.027 +/- 0.078 (boot 0.262)
-     alpha = +0.873 +/- 0.063 (boot 0.112)   [S ~ nu^-alpha]
+     b     = -1.027 +/- 0.078 (boot 0.261)
+     alpha = +0.873 +/- 0.063 (boot 0.109)   [S ~ nu^-alpha]
      floor = -2.810;  b - floor = +1.783 +/- 0.098  -> passes (margin 1.78 +/- 0.10)
 
 ========================================================================================
@@ -115,17 +119,17 @@ sn1996cr
 ========================================================================================
   (1 rows without usable flux/err skipped)
   table: 92 detections
-  post-turnover, 15.5-26.5 yr, 1.2-40 GHz (ATCA/MeerKAT): N=13 pts, 6 epochs, chi2/dof=10.3/10  [errors inflated x1.01]
-     b     = -3.171 +/- 0.080 (boot 0.309 [too few epochs; do not quote])
-     alpha = +0.581 +/- 0.019 (boot 0.160 [too few epochs; do not quote])   [S ~ nu^-alpha]
-     floor = -2.372;  b - floor = -0.798 +/- 0.097  -> VIOLATED by 0.80  (8.2 sigma)
-  from the turnover, 14.0-26.5 yr: N=17 pts, 9 epochs, chi2/dof=31.9/14  [errors inflated x1.51]
-     b     = -2.999 +/- 0.103 (boot 0.315)
-     alpha = +0.625 +/- 0.025 (boot 0.102)   [S ~ nu^-alpha]
-     floor = -2.437;  b - floor = -0.562 +/- 0.120  -> VIOLATED by 0.56  (4.7 sigma | boot 2.7 sigma)
+  post-turnover, 15.5-26.5 yr, 1.2-40 GHz (ATCA/MeerKAT): N=11 pts, 4 epochs, chi2/dof=2.4/8
+     b     = -3.186 +/- 0.101 (boot 0.198 [too few epochs; do not quote])
+     alpha = +0.577 +/- 0.023 (boot 0.100 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.365;  b - floor = -0.821 +/- 0.126  -> VIOLATED by 0.82  (6.5 sigma)
+  from the turnover, 14.0-26.5 yr: N=15 pts, 7 epochs, chi2/dof=22.2/12  [errors inflated x1.36]
+     b     = -2.935 +/- 0.110 (boot 0.329 [too few epochs; do not quote])
+     alpha = +0.635 +/- 0.025 (boot 0.098 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.453;  b - floor = -0.482 +/- 0.132  -> VIOLATED by 0.48  (3.7 sigma)
   with RACS survey points (systematics caveat): N=13 pts, 6 epochs, chi2/dof=10.3/10  [errors inflated x1.01]
-     b     = -3.171 +/- 0.080 (boot 0.317 [too few epochs; do not quote])
-     alpha = +0.581 +/- 0.019 (boot 0.152 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     b     = -3.171 +/- 0.080 (boot 0.297 [too few epochs; do not quote])
+     alpha = +0.581 +/- 0.019 (boot 0.155 [too few epochs; do not quote])   [S ~ nu^-alpha]
      floor = -2.372;  b - floor = -0.798 +/- 0.097  -> VIOLATED by 0.80  (8.2 sigma)
 
 ========================================================================================
@@ -133,20 +137,20 @@ sn1979c
 ========================================================================================
   table: 190 detections
   interacting decline, 4.5-11.7 yr, >=1.2 GHz: N=58 pts, 30 epochs, chi2/dof=179.3/55  [errors inflated x1.81]
-     b     = -0.733 +/- 0.045 (boot 0.055)
+     b     = -0.733 +/- 0.045 (boot 0.056)
      alpha = +0.653 +/- 0.023 (boot 0.018)   [S ~ nu^-alpha]
      floor = -2.479;  b - floor = +1.746 +/- 0.059  -> passes (margin 1.75 +/- 0.06)
   flattening phase, 12-19.6 yr (CSM bump - expect b~0): N=35 pts, 17 epochs, chi2/dof=146.3/32  [errors inflated x2.14]
-     b     = +0.280 +/- 0.141 (boot 0.168)
-     alpha = +0.687 +/- 0.028 (boot 0.028)   [S ~ nu^-alpha]
+     b     = +0.280 +/- 0.141 (boot 0.166)
+     alpha = +0.687 +/- 0.028 (boot 0.026)   [S ~ nu^-alpha]
      floor = -2.530;  b - floor = +2.810 +/- 0.145  -> passes (margin 2.81 +/- 0.15)
   late decline, 21.5-42 yr, >=1.2 GHz: N=13 pts, 10 epochs, chi2/dof=157.3/10  [errors inflated x3.97]
-     b     = -2.323 +/- 0.186 (boot 0.359)
+     b     = -2.323 +/- 0.186 (boot 0.362)
      alpha = +0.627 +/- 0.069 (boot 0.101)   [S ~ nu^-alpha]
      floor = -2.441;  b - floor = +0.118 +/- 0.229  -> passes (margin 0.12 +/- 0.23)
   late decline incl. 0.146 GHz (below claimed cooling break): N=15 pts, 12 epochs, chi2/dof=159.5/12  [errors inflated x3.65]
-     b     = -2.301 +/- 0.160 (boot 0.297)
-     alpha = +0.640 +/- 0.050 (boot 0.055)   [S ~ nu^-alpha]
+     b     = -2.301 +/- 0.160 (boot 0.298)
+     alpha = +0.640 +/- 0.050 (boot 0.054)   [S ~ nu^-alpha]
      floor = -2.460;  b - floor = +0.159 +/- 0.176  -> passes (margin 0.16 +/- 0.18)
 
 ========================================================================================
@@ -154,11 +158,11 @@ sn1980k
 ========================================================================================
   table: 115 detections
   pre-drop decline, 0.5-8.8 yr, >=1.2 GHz: N=89 pts, 55 epochs, chi2/dof=277.1/86  [errors inflated x1.80]
-     b     = -0.565 +/- 0.035 (boot 0.033)
-     alpha = +0.498 +/- 0.041 (boot 0.054)   [S ~ nu^-alpha]
+     b     = -0.565 +/- 0.035 (boot 0.034)
+     alpha = +0.498 +/- 0.041 (boot 0.053)   [S ~ nu^-alpha]
      floor = -2.247;  b - floor = +1.682 +/- 0.063  -> passes (margin 1.68 +/- 0.06)
   across the drop, 8.7-16.0 yr (step, not power law - effective b): N=8 pts, 7 epochs, chi2/dof=4.3/5
-     b     = -1.628 +/- 0.409 (boot 0.490 [too few epochs; do not quote])
+     b     = -1.628 +/- 0.409 (boot 0.492 [too few epochs; do not quote])
      alpha = +0.354 +/- 0.130 (boot 0.076 [too few epochs; do not quote])   [S ~ nu^-alpha]
      floor = -2.030;  b - floor = +0.403 +/- 0.373  -> passes (margin 0.40 +/- 0.37)
 
@@ -176,8 +180,8 @@ sn2001gd
 ========================================================================================
   table: 41 detections
   pre-break decline, 0.43-1.5 yr, >=4.5 GHz: N=23 pts, 10 epochs, chi2/dof=109.6/20  [errors inflated x2.34]
-     b     = -0.472 +/- 0.104 (boot 0.124)
-     alpha = +0.769 +/- 0.085 (boot 0.072)   [S ~ nu^-alpha]
+     b     = -0.472 +/- 0.104 (boot 0.123)
+     alpha = +0.769 +/- 0.085 (boot 0.073)   [S ~ nu^-alpha]
      floor = -2.653;  b - floor = +2.181 +/- 0.160  -> passes (margin 2.18 +/- 0.16)
   post-break, 1.55-3.1 yr, all bands (violator candidate): N=9 pts, 4 epochs, chi2/dof=12.2/6  [errors inflated x1.43]
      b     = -2.064 +/- 0.355 (boot 1.075 [too few epochs; do not quote])
@@ -189,8 +193,8 @@ sn2001ig
 ========================================================================================
   table: 132 detections
   decline, 0.75-2.0 yr, all bands: N=36 pts, 9 epochs, chi2/dof=83.7/33  [errors inflated x1.59]
-     b     = -1.526 +/- 0.066 (boot 0.072)
-     alpha = +0.857 +/- 0.039 (boot 0.055)   [S ~ nu^-alpha]
+     b     = -1.526 +/- 0.066 (boot 0.073)
+     alpha = +0.857 +/- 0.039 (boot 0.054)   [S ~ nu^-alpha]
      floor = -2.785;  b - floor = +1.259 +/- 0.090  -> passes (margin 1.26 +/- 0.09)
 
 ========================================================================================
@@ -198,22 +202,22 @@ sn2011dh
 ========================================================================================
   (2 rows without usable flux/err skipped)
   table: 152 detections
-  decline, 0.15-3.5 yr, >=4.4 GHz: N=43 pts, 7 epochs, chi2/dof=563.7/40  [errors inflated x3.75]
-     b     = -0.767 +/- 0.018 (boot 0.062 [too few epochs; do not quote])
-     alpha = +1.063 +/- 0.054 (boot 0.089 [too few epochs; do not quote])   [S ~ nu^-alpha]
-     floor = -3.094;  b - floor = +2.327 +/- 0.082  -> passes (margin 2.33 +/- 0.08)
+  decline, 0.15-3.5 yr, >=4.4 GHz: N=41 pts, 6 epochs, chi2/dof=560.5/38  [errors inflated x3.84]
+     b     = -0.768 +/- 0.018 (boot 0.067 [too few epochs; do not quote])
+     alpha = +1.062 +/- 0.055 (boot 0.091 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.093;  b - floor = +2.326 +/- 0.084  -> passes (margin 2.33 +/- 0.08)
 
 ========================================================================================
 sn1988z
 ========================================================================================
   table: 66 detections
   late decline, 5.4-12.2 yr, all bands: N=26 pts, 12 epochs, chi2/dof=46.2/23  [errors inflated x1.42]
-     b     = -2.596 +/- 0.187 (boot 0.160)
+     b     = -2.596 +/- 0.187 (boot 0.161)
      alpha = +0.428 +/- 0.058 (boot 0.046)   [S ~ nu^-alpha]
      floor = -2.143;  b - floor = -0.453 +/- 0.179  -> VIOLATED by 0.45  (2.5 sigma | boot 2.3 sigma)
   later half, 6.5-12.2 yr: N=17 pts, 9 epochs, chi2/dof=20.2/14  [errors inflated x1.20]
-     b     = -2.236 +/- 0.261 (boot 0.531)
-     alpha = +0.474 +/- 0.072 (boot 0.077)   [S ~ nu^-alpha]
+     b     = -2.236 +/- 0.261 (boot 0.534)
+     alpha = +0.474 +/- 0.072 (boot 0.076)   [S ~ nu^-alpha]
      floor = -2.211;  b - floor = -0.025 +/- 0.262  -> VIOLATED by 0.03  (0.1 sigma | boot 0.0 sigma)
 
 ========================================================================================
@@ -225,8 +229,368 @@ sn1978k
      alpha = +0.671 +/- 0.010 (boot 0.015)   [S ~ nu^-alpha]
      floor = -2.506;  b - floor = +0.880 +/- 0.029  -> passes (margin 0.88 +/- 0.03)
   late half, 25-40 yr: N=26 pts, 8 epochs, chi2/dof=71.7/23  [errors inflated x1.77]
-     b     = -1.459 +/- 0.082 (boot 0.124)
-     alpha = +0.682 +/- 0.020 (boot 0.025)   [S ~ nu^-alpha]
+     b     = -1.459 +/- 0.082 (boot 0.125)
+     alpha = +0.682 +/- 0.020 (boot 0.024)   [S ~ nu^-alpha]
      floor = -2.524;  b - floor = +1.065 +/- 0.095  -> passes (margin 1.06 +/- 0.09)
 
-wrote data/census_results.json (34 fits)
+========================================================================================
+sn1981k
+========================================================================================
+  table: 47 detections
+  all detections, 0.46-8.8 yr, 1.5+4.9 GHz: N=47 pts, 31 epochs, chi2/dof=129.3/44  [errors inflated x1.71]
+     b     = -0.512 +/- 0.055 (boot 0.114)
+     alpha = +0.666 +/- 0.062 (boot 0.062)   [S ~ nu^-alpha]
+     floor = -2.499;  b - floor = +1.987 +/- 0.126  -> passes (margin 1.99 +/- 0.13)
+  VLA dual-band epochs only, 1.76-8.8 yr: N=43 pts, 27 epochs, chi2/dof=81.8/40  [errors inflated x1.43]
+     b     = -0.282 +/- 0.066 (boot 0.084)
+     alpha = +0.704 +/- 0.052 (boot 0.052)   [S ~ nu^-alpha]
+     floor = -2.556;  b - floor = +2.273 +/- 0.121  -> passes (margin 2.27 +/- 0.12)
+
+========================================================================================
+sn1983n
+========================================================================================
+  table: 48 detections
+  Weiler86 series: 6 cm 0.12-0.9 yr, 20 cm 0.46-0.9 yr: N=20 pts, 14 epochs, chi2/dof=27.0/17  [errors inflated x1.26]
+     b     = -1.482 +/- 0.054 (boot 0.107)
+     alpha = +0.990 +/- 0.053 (boot 0.048)   [S ~ nu^-alpha]
+     floor = -2.985;  b - floor = +1.503 +/- 0.063  -> passes (margin 1.50 +/- 0.06)
+
+========================================================================================
+sn1984l
+========================================================================================
+  table: 5 detections
+  all five detections, 0.14-0.54 yr: N=5 pts, 4 epochs, chi2/dof=3.3/2  [errors inflated x1.28]
+     b     = -1.470 +/- 0.379 (boot 0.481 [too few epochs; do not quote])
+     alpha = +1.061 +/- 0.210 (boot 0.421 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.091;  b - floor = +1.622 +/- 0.374  -> passes (margin 1.62 +/- 0.37)
+
+========================================================================================
+sn1990b
+========================================================================================
+  table: 23 detections
+  6+3.6 cm 0.16-0.54 yr, 20 cm 0.36-0.54 yr: N=17 pts, 8 epochs, chi2/dof=17.9/14  [errors inflated x1.13]
+     b     = -1.144 +/- 0.116 (boot 0.107)
+     alpha = +1.001 +/- 0.075 (boot 0.080)   [S ~ nu^-alpha]
+     floor = -3.001;  b - floor = +1.857 +/- 0.105  -> passes (margin 1.86 +/- 0.11)
+  6+3.6 cm only: N=14 pts, 8 epochs, chi2/dof=12.5/11  [errors inflated x1.07]
+     b     = -1.055 +/- 0.122 (boot 0.138)
+     alpha = +1.204 +/- 0.120 (boot 0.066)   [S ~ nu^-alpha]
+     floor = -3.307;  b - floor = +2.251 +/- 0.219  -> passes (margin 2.25 +/- 0.22)
+
+========================================================================================
+sn1982aa
+========================================================================================
+  (1 rows without usable flux/err skipped)
+  table: 25 detections
+  1986-1992, 1.5-8.4 GHz, 1987 flare points excluded: N=17 pts, 10 epochs, chi2/dof=162.2/14  [errors inflated x3.40]
+     b     = -0.683 +/- 0.146 (boot 0.157)
+     alpha = +0.682 +/- 0.054 (boot 0.073)   [S ~ nu^-alpha]
+     floor = -2.523;  b - floor = +1.840 +/- 0.128  -> passes (margin 1.84 +/- 0.13)
+  same, flare points included: N=20 pts, 12 epochs, chi2/dof=276.8/17  [errors inflated x4.04]
+     b     = -0.776 +/- 0.168 (boot 0.181)
+     alpha = +0.713 +/- 0.061 (boot 0.084)   [S ~ nu^-alpha]
+     floor = -2.569;  b - floor = +1.793 +/- 0.151  -> passes (margin 1.79 +/- 0.15)
+
+========================================================================================
+sn2002ap
+========================================================================================
+  table: 26 detections
+  8.5 GHz 4-15 d, 4.9 GHz 7-15 d, 1.4 GHz 15-40 d: N=15 pts, 10 epochs, chi2/dof=12.3/12  [errors inflated x1.01]
+     b     = -0.774 +/- 0.110 (boot 0.054)
+     alpha = +0.536 +/- 0.097 (boot 0.051)   [S ~ nu^-alpha]
+     floor = -2.304;  b - floor = +1.530 +/- 0.085  -> passes (margin 1.53 +/- 0.08)
+
+========================================================================================
+sn2001em
+========================================================================================
+  (2 rows without usable flux/err skipped)
+  table: 81 detections
+  3.9-7.1 yr, 4.9-22 GHz; 1.4 GHz from 4.96 yr: N=18 pts, 9 epochs, chi2/dof=69.2/15  [errors inflated x2.15]
+     b     = -2.283 +/- 0.167 (boot 0.183)
+     alpha = +0.377 +/- 0.048 (boot 0.050)   [S ~ nu^-alpha]
+     floor = -2.066;  b - floor = -0.217 +/- 0.151  -> VIOLATED by 0.22  (1.4 sigma | boot 1.2 sigma)
+
+========================================================================================
+sn2004dk
+========================================================================================
+  table: 40 detections
+  first decline: 8.5-22 GHz 0.038-0.22 yr, 4.9 GHz 0.093-0.22 yr: N=18 pts, 7 epochs, chi2/dof=124.2/15  [errors inflated x2.88]
+     b     = -0.735 +/- 0.122 (boot 0.122 [too few epochs; do not quote])
+     alpha = +0.084 +/- 0.186 (boot 0.317 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -1.625;  b - floor = +0.891 +/- 0.230  -> passes (margin 0.89 +/- 0.23)
+
+========================================================================================
+sn2004gq
+========================================================================================
+  table: 50 detections
+  4.9+8.5 GHz 0.105-0.83 yr, 15 GHz 0.085-0.35 yr: N=28 pts, 13 epochs, chi2/dof=396.9/25  [errors inflated x3.98]
+     b     = -1.049 +/- 0.067 (boot 0.064)
+     alpha = +0.559 +/- 0.087 (boot 0.137)   [S ~ nu^-alpha]
+     floor = -2.338;  b - floor = +1.289 +/- 0.134  -> passes (margin 1.29 +/- 0.13)
+
+========================================================================================
+sn2004cc
+========================================================================================
+  table: 26 detections
+  first decline, 15-43 GHz, 0.061-0.13 yr: N=8 pts, 6 epochs, chi2/dof=77.1/5  [errors inflated x3.93]
+     b     = -3.744 +/- 0.790 (boot 0.711 [too few epochs; do not quote])
+     alpha = +0.481 +/- 0.226 (boot 0.358 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.222;  b - floor = -1.523 +/- 0.668  -> VIOLATED by 1.52  (2.3 sigma)
+  same, 22.5+43 GHz only: N=5 pts, 3 epochs, chi2/dof=19.3/2  [errors inflated x3.11]
+     b     = -3.780 +/- 0.767 (boot 0.000 [too few epochs; do not quote])
+     alpha = +0.948 +/- 0.299 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.922;  b - floor = -0.858 +/- 0.637  -> VIOLATED by 0.86  (1.3 sigma)
+  same, with 8.5 GHz 0.088-0.17 yr: N=10 pts, 7 epochs, chi2/dof=215.2/7  [errors inflated x5.54]
+     b     = -3.670 +/- 0.702 (boot 0.591 [too few epochs; do not quote])
+     alpha = -0.012 +/- 0.191 (boot 0.369 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -1.482;  b - floor = -2.188 +/- 0.539  -> VIOLATED by 2.19  (4.1 sigma)
+
+========================================================================================
+sn2007bg
+========================================================================================
+  table: 56 detections
+  third phase, 8.5+22.5 GHz, 1.55-2.37 yr: N=7 pts, 5 epochs, chi2/dof=6.0/4  [errors inflated x1.22]
+     b     = -0.262 +/- 0.084 (boot 0.077 [too few epochs; do not quote])
+     alpha = +0.812 +/- 0.063 (boot 0.041 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.719;  b - floor = +2.457 +/- 0.121  -> passes (margin 2.46 +/- 0.12)
+
+========================================================================================
+sn2007gr
+========================================================================================
+  table: 31 detections
+  VLA: 8.5 GHz 4-18 d, 4.9 GHz 8-97 d, 1.4 GHz 30-146 d: N=17 pts, 11 epochs, chi2/dof=34.7/14  [errors inflated x1.57]
+     b     = -0.750 +/- 0.094 (boot 0.076)
+     alpha = +0.806 +/- 0.142 (boot 0.100)   [S ~ nu^-alpha]
+     floor = -2.710;  b - floor = +1.959 +/- 0.140  -> passes (margin 1.96 +/- 0.14)
+
+========================================================================================
+sn2007uy
+========================================================================================
+  (2 rows without usable flux/err skipped)
+  table: 86 detections
+  8.4 GHz 0.117-0.234 yr, 4.8 GHz 0.19-0.89 yr, 2.3 GHz 0.37-0.89 yr: N=15 pts, 15 epochs, chi2/dof=51.6/12  [errors inflated x2.07]
+     b     = -1.539 +/- 0.293 (boot 0.203)
+     alpha = +1.434 +/- 0.270 (boot 0.297)   [S ~ nu^-alpha]
+     floor = -3.651;  b - floor = +2.112 +/- 0.237  -> passes (margin 2.11 +/- 0.24)
+
+========================================================================================
+sn2008d
+========================================================================================
+  (3 rows without usable flux/err skipped)
+  table: 140 detections
+  22.5 GHz 0.027-0.125 yr, 8.5 GHz 0.049-0.37 yr, 4.9 GHz 0.068-0.85 yr, 2.3 GHz 0.33-1.7 yr: N=45 pts, 37 epochs, chi2/dof=375.6/42  [errors inflated x2.99]
+     b     = -1.208 +/- 0.056 (boot 0.071)
+     alpha = +0.651 +/- 0.053 (boot 0.060)   [S ~ nu^-alpha]
+     floor = -2.477;  b - floor = +1.269 +/- 0.046  -> passes (margin 1.27 +/- 0.05)
+
+========================================================================================
+sn2008ax
+========================================================================================
+  table: 53 detections
+  4.9+8.5 GHz 0.049-0.224 yr, 22.5 GHz 0.037-0.17 yr: N=35 pts, 17 epochs, chi2/dof=266.5/32  [errors inflated x2.89]
+     b     = -0.821 +/- 0.105 (boot 0.113)
+     alpha = +0.841 +/- 0.121 (boot 0.087)   [S ~ nu^-alpha]
+     floor = -2.761;  b - floor = +1.940 +/- 0.180  -> passes (margin 1.94 +/- 0.18)
+  same, without the 2008 Apr 27 - May 1 bump: N=30 pts, 15 epochs, chi2/dof=141.2/27  [errors inflated x2.29]
+     b     = -0.951 +/- 0.090 (boot 0.085)
+     alpha = +0.814 +/- 0.102 (boot 0.081)   [S ~ nu^-alpha]
+     floor = -2.721;  b - floor = +1.771 +/- 0.149  -> passes (margin 1.77 +/- 0.15)
+
+========================================================================================
+sn2011ei
+========================================================================================
+  table: 31 detections
+  after the second maximum, 5-8.4 GHz, 0.21-0.63 yr: N=12 pts, 4 epochs, chi2/dof=22.3/9  [errors inflated x1.58]
+     b     = -0.704 +/- 0.092 (boot 0.064 [too few epochs; do not quote])
+     alpha = +0.774 +/- 0.193 (boot 0.099 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.661;  b - floor = +1.957 +/- 0.310  -> passes (margin 1.96 +/- 0.31)
+
+========================================================================================
+sn2011hs
+========================================================================================
+  table: 29 detections
+  9 GHz 0.157-0.49 yr, 5.5 GHz 0.24-0.49 yr: N=8 pts, 5 epochs, chi2/dof=65.2/5  [errors inflated x3.61]
+     b     = -1.092 +/- 0.298 (boot 0.213 [too few epochs; do not quote])
+     alpha = +1.370 +/- 0.434 (boot 0.521 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.554;  b - floor = +2.462 +/- 0.536  -> passes (margin 2.46 +/- 0.54)
+  same, with 18 GHz 0.10-0.18 yr: N=12 pts, 7 epochs, chi2/dof=133.1/9  [errors inflated x3.85]
+     b     = -1.237 +/- 0.307 (boot 0.203 [too few epochs; do not quote])
+     alpha = +1.463 +/- 0.329 (boot 0.321 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.695;  b - floor = +2.459 +/- 0.339  -> passes (margin 2.46 +/- 0.34)
+
+========================================================================================
+sn2012au
+========================================================================================
+  table: 26 detections
+  13-37 GHz, 0.057-0.305 yr: N=10 pts, 4 epochs, chi2/dof=136.4/7  [errors inflated x4.41]
+     b     = -1.195 +/- 0.032 (boot 0.043 [too few epochs; do not quote])
+     alpha = +1.157 +/- 0.085 (boot 0.033 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.236;  b - floor = +2.041 +/- 0.130  -> passes (margin 2.04 +/- 0.13)
+
+========================================================================================
+sn2016coi
+========================================================================================
+  table: 20 detections
+  thin side of the peak, 3-22 GHz, 0.125-0.76 yr: N=6 pts, 4 epochs, chi2/dof=12.1/3  [errors inflated x2.01]
+     b     = -1.259 +/- 0.110 (boot 0.097 [too few epochs; do not quote])
+     alpha = +0.918 +/- 0.107 (boot 0.038 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.878;  b - floor = +1.618 +/- 0.091  -> passes (margin 1.62 +/- 0.09)
+
+========================================================================================
+sn2016gkg
+========================================================================================
+  table: 66 detections
+  >=7 GHz 0.235-1.35 yr; 2.5-5 GHz 0.90-1.35 yr; 1.4 GHz 0.97-1.35 yr: N=22 pts, 6 epochs, chi2/dof=31.6/19  [errors inflated x1.29]
+     b     = -0.982 +/- 0.053 (boot 0.081 [too few epochs; do not quote])
+     alpha = +1.012 +/- 0.046 (boot 0.081 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.018;  b - floor = +2.036 +/- 0.064  -> passes (margin 2.04 +/- 0.06)
+
+========================================================================================
+ptf11qcj
+========================================================================================
+  table: 46 detections
+  second peak, 7.4-16 GHz, 3.19-5.17 yr: N=9 pts, 4 epochs, chi2/dof=15.1/6  [errors inflated x1.59]
+     b     = -0.912 +/- 0.135 (boot 0.214 [too few epochs; do not quote])
+     alpha = +0.978 +/- 0.079 (boot 0.075 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.967;  b - floor = +2.055 +/- 0.176  -> passes (margin 2.05 +/- 0.18)
+
+========================================================================================
+sn2020oi
+========================================================================================
+  table: 88 detections
+  VLA 15-33 GHz, 0.096-0.257 yr: N=15 pts, 5 epochs, chi2/dof=8.2/12
+     b     = -1.034 +/- 0.097 (boot 0.096 [too few epochs; do not quote])
+     alpha = +1.060 +/- 0.105 (boot 0.065 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.090;  b - floor = +2.056 +/- 0.186  -> passes (margin 2.06 +/- 0.19)
+
+========================================================================================
+sn2018ivc
+========================================================================================
+  table: 24 detections
+  ALMA 92-103 GHz 0.047-0.84 yr, 250 GHz 0.047-0.55 yr: N=7 pts, 5 epochs, chi2/dof=5.9/4  [errors inflated x1.21]
+     b     = -1.315 +/- 0.035 (boot 0.030 [too few epochs; do not quote])
+     alpha = +1.320 +/- 0.134 (boot 0.135 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.481;  b - floor = +2.166 +/- 0.201  -> passes (margin 2.17 +/- 0.20)
+
+========================================================================================
+sn2019oys
+========================================================================================
+  table: 117 detections
+  VLA 19-36 GHz 1.07-1.53 yr; AMI 15.5 GHz 1.57-3.9 yr: N=38 pts, 24 epochs, chi2/dof=21.0/35
+     b     = -0.735 +/- 0.056 (boot 0.045)
+     alpha = +0.806 +/- 0.081 (boot 0.127)   [S ~ nu^-alpha]
+     floor = -2.710;  b - floor = +1.974 +/- 0.089  -> passes (margin 1.97 +/- 0.09)
+
+========================================================================================
+sn2004dj
+========================================================================================
+  table: 80 detections
+  4.9+8.5 GHz 0.41-0.97 yr, 1.4 GHz 0.45-4.4 yr: N=24 pts, 18 epochs, chi2/dof=13.6/21
+     b     = -0.654 +/- 0.089 (boot 0.067)
+     alpha = +0.796 +/- 0.058 (boot 0.047)   [S ~ nu^-alpha]
+     floor = -2.695;  b - floor = +2.040 +/- 0.114  -> passes (margin 2.04 +/- 0.11)
+
+========================================================================================
+sn2012aw
+========================================================================================
+  table: 33 detections
+  3-21 GHz, 0.175-0.37 yr: N=10 pts, 3 epochs, chi2/dof=13.8/7  [errors inflated x1.41]
+     b     = -0.957 +/- 0.109 (boot 0.000 [too few epochs; do not quote])
+     alpha = +0.831 +/- 0.084 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.746;  b - floor = +1.789 +/- 0.142  -> passes (margin 1.79 +/- 0.14)
+
+========================================================================================
+sn2016x
+========================================================================================
+  table: 35 detections
+  8.4-22 GHz 0.075-0.21 yr, 7.4 GHz 0.119-0.21 yr: N=25 pts, 3 epochs, chi2/dof=5.6/22
+     b     = -1.362 +/- 0.081 (boot 0.000 [too few epochs; do not quote])
+     alpha = +1.103 +/- 0.098 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.155;  b - floor = +1.793 +/- 0.149  -> passes (margin 1.79 +/- 0.15)
+
+========================================================================================
+sn1995n
+========================================================================================
+  table: 70 detections
+  1.3-15 GHz, 6.85-12.2 yr: N=31 pts, 21 epochs, chi2/dof=51.0/28  [errors inflated x1.35]
+     b     = -2.093 +/- 0.157 (boot 0.134)
+     alpha = +0.476 +/- 0.036 (boot 0.037)   [S ~ nu^-alpha]
+     floor = -2.215;  b - floor = +0.121 +/- 0.162  -> passes (margin 0.12 +/- 0.16)
+  same, with 0.61 GHz: N=35 pts, 25 epochs, chi2/dof=88.7/32  [errors inflated x1.66]
+     b     = -1.830 +/- 0.178 (boot 0.265)
+     alpha = +0.381 +/- 0.035 (boot 0.049)   [S ~ nu^-alpha]
+     floor = -2.071;  b - floor = +0.241 +/- 0.194  -> passes (margin 0.24 +/- 0.19)
+
+========================================================================================
+sn2005kd
+========================================================================================
+  table: 10 detections
+  4.5-8.5 GHz, 2.9-6.8 yr: N=5 pts, 4 epochs, chi2/dof=2.8/2  [errors inflated x1.18]
+     b     = -0.823 +/- 0.449 (boot 1.262 [too few epochs; do not quote])
+     alpha = +0.978 +/- 0.506 (boot 0.601 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.967;  b - floor = +2.144 +/- 0.704  -> passes (margin 2.14 +/- 0.70)
+
+========================================================================================
+sn2005ip
+========================================================================================
+  table: 34 detections
+  5-11 GHz, 10.2-12.0 yr: N=28 pts, 7 epochs, chi2/dof=34.9/25  [errors inflated x1.18]
+     b     = -1.953 +/- 0.070 (boot 0.094 [too few epochs; do not quote])
+     alpha = +0.495 +/- 0.017 (boot 0.019 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.243;  b - floor = +0.290 +/- 0.070  -> passes (margin 0.29 +/- 0.07)
+
+========================================================================================
+sn2000ft
+========================================================================================
+  table: 16 detections
+  5 GHz 0.79-1.49 yr, 8.4 GHz 0.76-4.5 yr: N=11 pts, 11 epochs, chi2/dof=8.4/8  [errors inflated x1.03]
+     b     = -1.581 +/- 0.086 (boot 0.177)
+     alpha = +0.591 +/- 0.107 (boot 0.193)   [S ~ nu^-alpha]
+     floor = -2.386;  b - floor = +0.806 +/- 0.187  -> passes (margin 0.81 +/- 0.19)
+
+========================================================================================
+sn2008fq
+========================================================================================
+  table: 8 detections
+  6+10 GHz, 7.7-9.3 yr: N=8 pts, 4 epochs, chi2/dof=0.4/5
+     b     = -2.153 +/- 0.773 (boot 0.225 [too few epochs; do not quote])
+     alpha = +1.056 +/- 0.248 (boot 0.033 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.084;  b - floor = +0.931 +/- 0.812  -> passes (margin 0.93 +/- 0.81)
+
+========================================================================================
+ptf11iqb
+========================================================================================
+  table: 7 detections
+  5-10 GHz, 4.5-6.4 yr: N=7 pts, 3 epochs, chi2/dof=0.4/4
+     b     = -3.908 +/- 0.502 (boot 0.000 [too few epochs; do not quote])
+     alpha = +1.186 +/- 0.317 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.279;  b - floor = -0.628 +/- 0.649  -> VIOLATED by 0.63  (1.0 sigma)
+
+========================================================================================
+at2014ge
+========================================================================================
+  table: 57 detections
+  2.5-24.5 GHz 0.29-0.84 yr; 1.4 GHz 0.57-2.6 yr; 0.61 GHz 0.79-2.6 yr: N=35 pts, 14 epochs, chi2/dof=57.8/32  [errors inflated x1.34]
+     b     = -1.581 +/- 0.040 (boot 0.069)
+     alpha = +0.926 +/- 0.022 (boot 0.020)   [S ~ nu^-alpha]
+     floor = -2.889;  b - floor = +1.308 +/- 0.039  -> passes (margin 1.31 +/- 0.04)
+
+========================================================================================
+sn2010p
+========================================================================================
+  table: 19 detections
+  5+8.5 GHz, 1.43-2.96 yr (host-corrected): N=8 pts, 8 epochs, chi2/dof=9.6/5  [errors inflated x1.39]
+     b     = -0.938 +/- 0.358 (boot 0.581)
+     alpha = +1.301 +/- 0.337 (boot 0.468)   [S ~ nu^-alpha]
+     floor = -3.452;  b - floor = +2.514 +/- 0.532  -> passes (margin 2.51 +/- 0.53)
+
+========================================================================================
+sn2020qmp
+========================================================================================
+  table: 22 detections
+  5-15 GHz, 0.14-0.37 yr: N=13 pts, 4 epochs, chi2/dof=3.2/10
+     b     = -0.559 +/- 0.114 (boot 0.096 [too few epochs; do not quote])
+     alpha = +1.187 +/- 0.123 (boot 0.041 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -3.280;  b - floor = +2.721 +/- 0.247  -> passes (margin 2.72 +/- 0.25)
+
+wrote data/census_results.json (79 fits)

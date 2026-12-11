@@ -43,6 +43,8 @@ HEADLINE = [
     ('sn2008iz', 'clean decline', 'SN 2008iz'),
     ('sn2011dh', 'decline, 0.15', 'SN 2011dh'),
 ]
+from cases_extension import EXT_HEADLINE, EXT_NAMES, EXT_NOTES  # noqa: E402
+HEADLINE += [(n, EXT_HEADLINE[n], EXT_NAMES[n]) for n in EXT_NAMES]
 assert {x[0] for x in HEADLINE} == set(CASES)
 
 CAPTION_NOTES = {
@@ -66,6 +68,8 @@ CAPTION_NOTES = {
     'sn2011dh': r'Low-frequency observations and rows with uncertain or approximate epochs are excluded.',
 }
 
+CAPTION_NOTES.update(EXT_NOTES)
+
 plt.rcParams.update({'font.family': 'serif', 'font.serif': ['STIXGeneral'],
                      'mathtext.fontset': 'stix', 'font.size': 9,
                      'axes.labelsize': 9, 'axes.titlesize': 9,
@@ -73,10 +77,17 @@ plt.rcParams.update({'font.family': 'serif', 'font.serif': ['STIXGeneral'],
                      'pdf.fonttype': 42})
 
 
+# Objects whose figure stays in the paper (the six below the floor, the target
+# of the proposed observation, and the delayed interaction SN 2001em); all
+# the online supplementary material shows all objects, these included.
+IN_PAPER=['sn1986j','sn1957d','sn1996cr','sn1993j','sn1970g','sn2004cc',
+          'sn1979c','sn2001em']
+
+
 def main():
     census=json.loads((ROOT/'data/census_results.json').read_text())
     manifest=[]
-    appendix=[]
+    appendix={}                      # name -> figure environment
     raw_count=0
     usable_count=0
     for index,(name,key,title) in enumerate(HEADLINE):
@@ -182,23 +193,35 @@ def main():
                    actual_age_range=[float(t.min()),float(t.max())],
                    selected_frequencies=freqs,archive_rows=len(raw))
         manifest.append(entry)
-        appendix.append(r'\begin{figure*}'+'\n'+r'\centering'+
+        appendix[name]=(r'\begin{figure*}'+'\n'+r'\centering'+
                         '\n'+r'\includegraphics[width=\textwidth]{figures/'+filename+'}\n'+
                         r'\caption{'+title+'. '+CAPTION_NOTES[name]+
-                        f" Fit selection: ${selection['t_min']:g}\\leq t\\leq {selection['t_max']:g}$~yr; "+
+                        (f" Fit selection: ${float(t.min()):.3g}\\leq t\\leq {float(t.max()):.3g}$~yr, each band from its own start age; "
+                         if 'bands' in selection else
+                         f" Fit selection: ${selection['t_min']:g}\\leq t\\leq {selection['t_max']:g}$~yr; ")+
                         f"retained frequencies span {min(freqs):g}--{max(freqs):g}~GHz. "+
-                        r'The panel conventions are defined in Appendix~\ref{app:lightcurves}.}'+
+                        'PANELS}'+
                         '\n'+r'\label{fig:lightcurve_'+name+'}\n'+
-                        ('\\label{lastpage}\n' if index==len(HEADLINE)-1 else '')+
                         r'\end{figure*}'+'\n')
-        if index%2==1:appendix.append(r'\clearpage'+'\n')
         print(f'{title}: {len(fitted)} points; census parameters reproduced')
     output=dict(objects=len(manifest),archive_rows=raw_count,
                 usable_detections=usable_count,
                 selected_detections=sum(x['N'] for x in manifest),fits=manifest)
     (ROOT/'data/lightcurve_fit_manifest.json').write_text(json.dumps(output,indent=2)+'\n')
-    if (PAPER/'figures').is_dir():       # LaTeX fragment for the manuscript appendix
-        (FIGURES/'lightcurve_appendix.tex').write_text('\n'.join(appendix))
+    if (PAPER/'figures').is_dir():       # LaTeX fragments: paper appendix and supplement
+        def block(names,panels):
+            out=[]
+            for k,n in enumerate(names):
+                out.append(appendix[n].replace('PANELS',panels))
+                if k%2==1:out.append(r'\clearpage'+'\n')
+            return '\n'.join(out)
+        rest=[n for n,*_ in HEADLINE]      # the supplement shows all objects
+        (FIGURES/'lightcurve_appendix.tex').write_text(block(
+            IN_PAPER,r'The panel conventions are defined in Appendix~\ref{app:lightcurves}.'))
+        (FIGURES/'lightcurve_supplement.tex').write_text(block(
+            rest,'The panel conventions are defined at the start of this document.'))
+        shutil.copyfile(FIGURES/'lightcurve_supplement.tex',
+                        PAPER/'figures'/'lightcurve_supplement.tex')
     print({k:v for k,v in output.items() if k!='fits'})
 
 

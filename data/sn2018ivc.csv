@@ -1,0 +1,25 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn2018ivc-001,2018-11-27,0.0112,100,4.25,0.22,0,ALMA,2023ApJ...942...17M,MJD 58449.10; phase 4.1 d; array C43-4; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-002,2018-11-27,0.0112,100.0,4.25,0.22,0,ALMA,2023ApJ...945L...3M,MJD 58449.1; phase 4.1 d; array C43-4; ALMA project 2018.1.01193.T; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-003,2018-11-27,0.0112,250,4.21,0.43,0,ALMA,2023ApJ...942...17M,MJD 58449.10; phase 4.1 d; array C43-4; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-004,2018-11-27,0.0112,250.0,4.21,0.43,0,ALMA,2023ApJ...945L...3M,MJD 58449.1; phase 4.1 d; array C43-4; ALMA project 2018.1.01193.T; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-005,2018-11-29,0.0169,250,4.32,0.44,0,ALMA,2023ApJ...942...17M,MJD 58451.17; phase 6.2 d; array C43-4; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-006,2018-11-29,0.0170,250.0,4.32,0.44,0,ALMA,2023ApJ...945L...3M,MJD 58451.2; phase 6.2 d; array C43-4; ALMA project 2018.1.01193.T; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-007,2018-11-30,0.0194,100.0,7.42,0.38,0,ALMA,2023ApJ...945L...3M,MJD 58452.1; phase 7.1 d; array C43-4; ALMA project 2018.1.01193.T; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-008,2018-11-30,0.0195,100,7.42,0.38,0,ALMA,2023ApJ...942...17M,MJD 58452.11; phase 7.1 d; array C43-4; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-009,2018-12-10,0.0468,100.0,9.05,0.46,0,ALMA,2023ApJ...945L...3M,MJD 58462.1; phase 17.1 d; array C43-4; ALMA project 2018.1.01193.T; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-010,2018-12-10,0.0468,100,9.05,0.46,0,ALMA,2023ApJ...942...17M,MJD 58462.11; phase 17.1 d; array C43-4; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-011,2018-12-10,0.0468,250.0,2.49,0.28,0,ALMA,2023ApJ...945L...3M,MJD 58462.1; phase 17.1 d; array C43-4; ALMA project 2018.1.01193.T; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-012,2018-12-10,0.0469,250,2.49,0.28,0,ALMA,2023ApJ...942...17M,MJD 58462.13; phase 17.1 d; array C43-4; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-013,2018-12-14,0.0575,93.5,7.41,0.99,0,ALMA,2023ApJ...945L...3M,MJD 58466.0; phase 21.0 d; array C43-4; ALMA project 2018.1.01506.S; 1sigma error; archival or DDT data first published here
+sn2018ivc-014,2019-06-09,0.5437,100.0,0.336,0.026,0,ALMA,2023ApJ...945L...3M,MJD 58643.6; phase 198.6 d; array C43-9; ALMA project 2018.A.00038.S; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-015,2019-06-09,0.5438,100,0.336,0.026,0,ALMA,2023ApJ...942...17M,MJD 58643.62; phase 198.6 d; array C43-9; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-016,2019-06-09,0.5437,250,0.120,0.022,0,ALMA,2023ApJ...942...17M,MJD 58643.58; phase 198.6 d; array C43-9; error includes imfit+rms+flux calibration; same obs as 2023ApJ...945L...3M
+sn2018ivc-017,2019-06-09,0.5437,250.0,0.120,0.022,0,ALMA,2023ApJ...945L...3M,MJD 58643.6; phase 198.6 d; array C43-9; ALMA project 2018.A.00038.S; 1sigma error; same obs as 2023ApJ...942...17M (value repeated from that paper)
+sn2018ivc-018,2019-06-24,0.5845,92.1,0.322,0.036,0,ALMA,2023ApJ...945L...3M,MJD 58658.5; phase 213.5 d; array C43-9; ALMA project 2018.1.01135.S; 1sigma error; archival or DDT data first published here
+sn2018ivc-019,2019-09-25,0.8383,103.0,0.264,0.044,0,ALMA,2023ApJ...945L...3M,MJD 58751.2; phase 306.2 d; array C43-6; ALMA project 2018.1.01684.S; 1sigma error; archival or DDT data first published here
+sn2018ivc-020,2021-01-20,2.1603,6.5,9.1,0.9,0,VLA-A,2022ATel15521....1M,ATel text; MJD 59234.06; archival VLA; rebrightening phase
+sn2018ivc-021,2021-09-12,2.8047,92.1,1.128,0.069,0,ALMA,2023ApJ...945L...3M,MJD 59469.4; phase 1024.4 d; array C43-9; ALMA project 2019.1.00026.S; 1sigma error; archival or DDT data first published here; rebrightening phase
+sn2018ivc-022,2022-03-24,3.3337,6.3,8.7,1.3,0,e-MERLIN,2022ATel15521....1M,ATel text; MJD 59662.64; rebrightening phase
+sn2018ivc-023,2022-08-18,3.7355,100.0,0.955,0.093,0,ALMA,2023ApJ...945L...3M,MJD 59809.4; phase 1364.4 d; array C-5; ALMA project 2021.A.00026.S; 1sigma error; archival or DDT data first published here; rebrightening phase
+sn2018ivc-024,2022-08-18,3.7355,250.0,0.286,0.067,0,ALMA,2023ApJ...945L...3M,MJD 59809.4; phase 1364.4 d; array C-5; ALMA project 2021.A.00026.S; 1sigma error; archival or DDT data first published here; rebrightening phase

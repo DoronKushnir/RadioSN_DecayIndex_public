@@ -1,34 +1,34 @@
-date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
-1970-08-15,0.04,2.695,3.5,2.3,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"1970 Aug (obs began Aug 4); peak intensity; blended with HII core NGC 5455; errors are peak-to-peak noise"
-1970-08-15,0.04,8.085,5.2,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"upper limit; 1970 Aug"
-1970-10-15,0.21,2.695,4.6,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"upper limit"
-1970-10-15,0.21,8.085,11,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"upper limit"
-1971-01-15,0.46,2.695,5.2,3.5,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"marginal"
-1971-01-15,0.46,8.085,4.5,3.7,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"marginal; position offset from S-band source"
-1971-04-15,0.71,2.695,9.3,5.1,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"marginal"
-1971-04-15,0.71,8.085,10,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"upper limit"
-1971-05-15,0.79,2.695,3.8,2.7,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"Allen76 resolution correction would raise to 7.3 mJy"
-1971-05-15,0.79,8.085,5.8,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"upper limit"
-1971-01-01,0.42,2.695,3.8,1.7,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"combined 1970 Aug - 1971 Apr; midpoint date; pointlike ~4 mJy at SN position"
-1971-01-01,0.42,8.085,8.2,6.4,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"combined short baselines; very marginal; offset 3.5W 6.6N arcsec"
-1972-02-08,1.53,2.695,3.0,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,"3-sigma UL; note added in proof; 23h on 1972 Feb 8-9"
-1970-12-15,0.38,1.4150,0.0,1.4,0,WSRT,1976A&A....48..253A,"SN-only after subtracting NGC 5455 (6.9+-1 est.); combined 6.6+-1.0; nondetection; via Weiler86 Table 3"
-1971-12-15,1.38,1.4194,5.6,0.7,0,WSRT,1976A&A....48..253A,"SN point source from difference map; combined 12.2+-0.9; Weiler86 alt. subtraction 5.3+-1.4"
-1973-02-15,2.55,4.995,1.5,,1,WSRT,1976A&A....48..253A,"SN UL ~1.5; combined 6.5+-1.2 consistent with NGC 5455 alone"
-1973-02-15,2.55,10.7,6,,1,Effelsberg 100m,1973NPhS..243...42G,"2.8 cm UL at SN position; via Allen76"
-1973-06-15,2.88,1.4158,2.7,2.9,0,WSRT 80-ch,1976A&A....48..253A,"SN-only after HII subtraction; combined 9.6+-2.7; high-uncertainty epoch; via Weiler86"
-1973-09-15,3.13,0.610,4.4,2.2,0,WSRT,1976A&A....48..253A,"49.2 cm; SN-only after subtracting NGC 5455 (7.6+-1); combined 12+-2; via Weiler86"
-1973-12-15,3.38,1.4150,4.0,0.9,0,WSRT,1976A&A....48..253A,"SN from difference map; combined 12.8+-1.3; Weiler86 alt. 5.9+-1.6 - the last reliable 20cm point used by CGS91 beta fit"
-1974-03-15,3.63,0.610,5.4,2.2,0,WSRT,1976A&A....48..253A,"49.2 cm; combined 13+-2; Allen mean of 1973 Sep + 1974 Mar: SN=4.7+-1.6 at 49.2 cm"
-1974-09-15,4.13,8.085,4,,1,NRAO GB 3-elem interferometer,1978ApJ...220..467B,"3-sigma UL; new obs (not in Allen76)"
-1974-10-15,4.21,1.4150,-0.5,0.7,0,WSRT,1976A&A....48..253A,"SN below detectability; combined 7.5+-0.8 = NGC 5455 alone; Weiler86 subtraction 0.6+-1.3"
-1975-01-15,4.46,0.610,2.4,2.2,0,WSRT,1976A&A....48..253A,"49.2 cm; combined 10+-2; not significantly above thermal estimate"
-1975-01-15,4.46,4.995,1.5,,1,WSRT,1976A&A....48..253A,"SN UL; combined 5.6+-1.2 consistent with NGC 5455 alone"
-1982-02-15,11.55,4.885,0.3,,1,VLA,1986ApJ...301..790W,"3-sigma UL at 6 cm; Sramek 1983 via Weiler86 Table 3; day ~4220"
-1990-04-30,19.75,1.5,0.21,0.02,0,VLA A,1991ApJ...379L..49C,"20 cm; obs 1990 Apr 30 - May 1; 12h; rms 0.02; reduction=CGS91"
-1990-04-30,19.75,1.425,0.18,0.017,0,VLA A,2001ApJ...559L.139S,"re-reduction of same 1990 20cm data; age 19.74 yr; reduction=Stockdale01"
-1990-11-15,20.30,8.4,0.08,0.01,0,VLA C,1991ApJ...379L..49C,"3.5 cm; 8h; rms 0.01; reduction=CGS91"
-2000-11-13,30.29,1.425,0.16,0.015,0,VLA A,2001ApJ...559L.139S,"20 cm; mean of 2000 Nov 4+6 and Dec 3 (4.5h); rms 0.015"
-2001-01-29,30.50,4.860,0.12,0.020,0,VLA A+BnA,2001ApJ...559L.139S,"6 cm; mean of 2001 Jan 10 (A) and Feb 5+21 (BnA); 6.5h; rms 0.020"
-2011-08-25,41.07,5.0,0.0349,0.0040,0,JVLA A,2014ApJ...788...38D,"34.9+-4.0 uJy; ~8 sigma; 1 GHz baseband at 5.0 GHz; stacked 6 epochs from 2011 Aug 25.8 + 3 weeks; rms 3.0 uJy/beam"
-2011-08-25,41.07,6.75,0.0275,0.0050,0,JVLA A,2014ApJ...788...38D,"27.5+-5.0 uJy; ~5 sigma; 1 GHz baseband at 6.75 GHz; same stacked dataset; rms 2.8 uJy/beam"
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn1970g-001,1970-08-15,0.04,2.695,3.5,2.3,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,1970 Aug (obs began Aug 4); peak intensity; blended with HII core NGC 5455; errors are peak-to-peak noise
+sn1970g-002,1970-08-15,0.04,8.085,5.2,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,upper limit; 1970 Aug
+sn1970g-003,1970-10-15,0.21,2.695,4.6,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,upper limit
+sn1970g-004,1970-10-15,0.21,8.085,11,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,upper limit
+sn1970g-005,1971-01-15,0.46,2.695,5.2,3.5,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,marginal
+sn1970g-006,1971-01-15,0.46,8.085,4.5,3.7,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,marginal; position offset from S-band source
+sn1970g-007,1971-04-15,0.71,2.695,9.3,5.1,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,marginal
+sn1970g-008,1971-04-15,0.71,8.085,10,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,upper limit
+sn1970g-009,1971-05-15,0.79,2.695,3.8,2.7,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,Allen76 resolution correction would raise to 7.3 mJy
+sn1970g-010,1971-05-15,0.79,8.085,5.8,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,upper limit
+sn1970g-011,1971-01-01,0.42,2.695,3.8,1.7,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,combined 1970 Aug - 1971 Apr; midpoint date; pointlike ~4 mJy at SN position
+sn1970g-012,1971-01-01,0.42,8.085,8.2,6.4,0,NRAO GB 3-elem interferometer,1972ApJ...174..383G,combined short baselines; very marginal; offset 3.5W 6.6N arcsec
+sn1970g-013,1972-02-08,1.53,2.695,3.0,,1,NRAO GB 3-elem interferometer,1972ApJ...174..383G,3-sigma UL; note added in proof; 23h on 1972 Feb 8-9
+sn1970g-014,1970-12-15,0.38,1.4150,0.0,1.4,0,WSRT,1976A&A....48..253A,SN-only after subtracting NGC 5455 (6.9+-1 est.); combined 6.6+-1.0; nondetection; via Weiler86 Table 3
+sn1970g-015,1971-12-15,1.38,1.4194,5.6,0.7,0,WSRT,1976A&A....48..253A,SN point source from difference map; combined 12.2+-0.9; Weiler86 alt. subtraction 5.3+-1.4
+sn1970g-016,1973-02-15,2.55,4.995,1.5,,1,WSRT,1976A&A....48..253A,SN UL ~1.5; combined 6.5+-1.2 consistent with NGC 5455 alone
+sn1970g-017,1973-02-15,2.55,10.7,6,,1,Effelsberg 100m,1973NPhS..243...42G,2.8 cm UL at SN position; via Allen76
+sn1970g-018,1973-06-15,2.88,1.4158,2.7,2.9,0,WSRT 80-ch,1976A&A....48..253A,SN-only after HII subtraction; combined 9.6+-2.7; high-uncertainty epoch; via Weiler86
+sn1970g-019,1973-09-15,3.13,0.610,4.4,2.2,0,WSRT,1976A&A....48..253A,49.2 cm; SN-only after subtracting NGC 5455 (7.6+-1); combined 12+-2; via Weiler86
+sn1970g-020,1973-12-15,3.38,1.4150,4.0,0.9,0,WSRT,1976A&A....48..253A,SN from difference map; combined 12.8+-1.3; Weiler86 alt. 5.9+-1.6 - the last reliable 20cm point used by CGS91 beta fit
+sn1970g-021,1974-03-15,3.63,0.610,5.4,2.2,0,WSRT,1976A&A....48..253A,49.2 cm; combined 13+-2; Allen mean of 1973 Sep + 1974 Mar: SN=4.7+-1.6 at 49.2 cm
+sn1970g-022,1974-09-15,4.13,8.085,4,,1,NRAO GB 3-elem interferometer,1978ApJ...220..467B,3-sigma UL; new obs (not in Allen76)
+sn1970g-023,1974-10-15,4.21,1.4150,-0.5,0.7,0,WSRT,1976A&A....48..253A,SN below detectability; combined 7.5+-0.8 = NGC 5455 alone; Weiler86 subtraction 0.6+-1.3
+sn1970g-024,1975-01-15,4.46,0.610,2.4,2.2,0,WSRT,1976A&A....48..253A,49.2 cm; combined 10+-2; not significantly above thermal estimate
+sn1970g-025,1975-01-15,4.46,4.995,1.5,,1,WSRT,1976A&A....48..253A,SN UL; combined 5.6+-1.2 consistent with NGC 5455 alone
+sn1970g-026,1982-02-15,11.55,4.885,0.3,,1,VLA,1986ApJ...301..790W,3-sigma UL at 6 cm; Sramek 1983 via Weiler86 Table 3; day ~4220
+sn1970g-027,1990-04-30,19.75,1.5,0.21,0.02,0,VLA A,1991ApJ...379L..49C,20 cm; obs 1990 Apr 30 - May 1; 12h; rms 0.02; reduction=CGS91
+sn1970g-028,1990-04-30,19.75,1.425,0.18,0.017,0,VLA A,2001ApJ...559L.139S,re-reduction of same 1990 20cm data; age 19.74 yr; reduction=Stockdale01
+sn1970g-029,1990-11-15,20.30,8.4,0.08,0.01,0,VLA C,1991ApJ...379L..49C,3.5 cm; 8h; rms 0.01; reduction=CGS91
+sn1970g-030,2000-11-13,30.29,1.425,0.16,0.015,0,VLA A,2001ApJ...559L.139S,20 cm; mean of 2000 Nov 4+6 and Dec 3 (4.5h); rms 0.015
+sn1970g-031,2001-01-29,30.50,4.860,0.12,0.020,0,VLA A+BnA,2001ApJ...559L.139S,6 cm; mean of 2001 Jan 10 (A) and Feb 5+21 (BnA); 6.5h; rms 0.020
+sn1970g-032,2011-08-25,41.07,5.0,0.0349,0.0040,0,JVLA A,2014ApJ...788...38D,34.9+-4.0 uJy; ~8 sigma; 1 GHz baseband at 5.0 GHz; stacked 6 epochs from 2011 Aug 25.8 + 3 weeks; rms 3.0 uJy/beam
+sn1970g-033,2011-08-25,41.07,6.75,0.0275,0.0050,0,JVLA A,2014ApJ...788...38D,27.5+-5.0 uJy; ~5 sigma; 1 GHz baseband at 6.75 GHz; same stacked dataset; rms 2.8 uJy/beam

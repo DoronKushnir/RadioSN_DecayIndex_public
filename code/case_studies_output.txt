@@ -1,26 +1,29 @@
 ========================================================================================
-SN 1986J shell  --  refit b = -3.61 +/- 0.08, alpha = 0.65 +/- 0.13 (14-29 yr)
+SN 1986J shell  --  refit b = -3.62 +/- 0.08, alpha = 0.63 +/- 0.13 (14-29 yr)
 ========================================================================================
-  floor = -2.47 -> violated by 1.14;  k_min (adiabatic) = 3.63
+  floor = -2.45 -> violated by 1.17;  k_min (adiabatic) = 3.65
   over-determined inversion with VLBI m = 0.69 +/- 0.03:
-     m = 0.66 -> k = 3.62, n = +1.80  <- k>3 with strong deceleration: internally inconsistent
-     m = 0.69 -> k = 3.62, n = +1.62  <- k>3 with strong deceleration: internally inconsistent
-     m = 0.72 -> k = 3.62, n = +1.41  <- k>3 with strong deceleration: internally inconsistent
-  fossil band (alpha=0.65 -> p=2.29):
-     coasting m=1   b in [-2.51, -4.58]  measured -3.61 -> INSIDE
-     VLBI m=0.69    b in [-1.73, -3.16]  measured -3.61 -> outside
-  tangential-field shell s needed at m=0.69: 1.31 (band assumes 0<=s<=1)
+     m = 0.66 -> k = 3.64, n = +1.75  <- k>3 with strong deceleration: internally inconsistent
+     m = 0.69 -> k = 3.64, n = +1.57  <- k>3 with strong deceleration: internally inconsistent
+     m = 0.72 -> k = 3.64, n = +1.35  <- k>3 with strong deceleration: internally inconsistent
+  fossil band (alpha=0.63 -> p=2.26):
+     coasting m=1   b in [-2.48, -4.53]  measured -3.62 -> INSIDE
+     VLBI m=0.69    b in [-1.71, -3.12]  measured -3.62 -> outside
+  steepest shell decline at the measured m: -2 p m = -3.12; measured b is 0.50 +/- 0.40 below it (1.2 sigma)
+  BB17 Paper IV shell component: Delta = -1.48 +/- 0.08 (errors uncorrelated)
+     steepest shell decline at m=0.69: -3.12; component b is 0.80 +/- 0.17 below it
+  tangential-field shell s needed at m=0.69: 1.35 (band assumes 0<=s<=1)
   NE hotspot (VLBI): b = -4.77 over 16-26 yr -- steeper than the shell mean,
      as expected if different shell sectors exit the CSM at different times.
 
 ========================================================================================
-SN 1957D  --  refit b = -3.69 +/- 0.17, alpha = 0.38 +/- 0.19 (33-53 yr)
+SN 1957D  --  refit b = -3.59 +/- 0.13, alpha = 0.39 +/- 0.13 (33-53 yr)
 ========================================================================================
-  floor = -2.07 -> violated by 1.62;  k_min = 3.88
+  floor = -2.09 -> violated by 1.50;  k_min = 3.84
   fossil band vs alpha (measured alpha is HII-flattened; intrinsic is steeper):
-     alpha = 0.38: b in [-1.89, -3.52]  measured -3.69 -> just below (within 1 sigma)
-     alpha = 0.50: b in [-2.17, -4.00]  measured -3.69 -> INSIDE
-     alpha = 0.60: b in [-2.40, -4.40]  measured -3.69 -> INSIDE
+     alpha = 0.39: b in [-1.92, -3.58]  measured -3.59 -> just below (within 1 sigma)
+     alpha = 0.50: b in [-2.17, -4.00]  measured -3.59 -> INSIDE
+     alpha = 0.60: b in [-2.40, -4.40]  measured -3.59 -> INSIDE
   cutoff-epoch consistency: Long+12 break at t < 33 yr coincides with the
   1988-89 [O III] flux drop -- an independent optical signature of the shock
   leaving the dense CSM at ~30 yr; the radio has faded as a fossil since.
@@ -29,9 +32,9 @@ SN 1957D  --  refit b = -3.69 +/- 0.17, alpha = 0.38 +/- 0.19 (33-53 yr)
 SN 1970G  --  the verdict hinges on how the 2000/01 epoch is read
 ========================================================================================
   Reading A (2000/01 on the underlying curve): b = -4.20, alpha = 0.24
-     floor = -1.86 -> violated by 2.34; k_min = 4.11
+     floor = -1.86 -> violated by 2.35; k_min = 4.12
      2011-only alpha from the 5/6.75 GHz pair: 0.79
-     fossil band at alpha=0.24: [-1.56, -2.96] vs -4.20 -> outside
+     fossil band at alpha=0.24: [-1.55, -2.95] vs -4.20 -> outside
      fossil band at alpha=0.79: [-2.85, -5.18] vs -4.20 -> INSIDE
   Reading B (2000/01 = transient bump; baseline 1990->2011 at 5 GHz):
      1990 alpha = 0.46 -> interpolated 5 GHz flux 0.101 mJy
@@ -50,6 +53,6 @@ Quick looks: the two marginal objects
 ========================================================================================
 Epsilon-decay alternative (from theory.tex Sec. 3.3), for reference:
 ========================================================================================
-  SN 1986J               eps_B ~ t^-1.39  => eps_B falls by x3 over the fit window alone
-  SN 1957D               eps_B ~ t^-2.32  => eps_B falls by x3 over the fit window alone
+  SN 1986J               eps_B ~ t^-1.44  => eps_B falls by x3 over the fit window alone
+  SN 1957D               eps_B ~ t^-2.16  => eps_B falls by x3 over the fit window alone
   SN 1970G (reading A)   eps_B ~ t^-3.79  => eps_B falls by x3 over the fit window alone

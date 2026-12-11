@@ -1,0 +1,51 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn2004dk-001,2004-08-07,0.0222,8.5,1.30,0.05,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-002,2004-08-11,0.0329,4.9,0.87,0.06,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-003,2004-08-11,0.0329,8.5,2.11,0.06,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-004,2004-08-11,0.0329,22.5,2.78,0.33,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-005,2004-08-13,0.0383,4.9,1.09,0.06,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-006,2004-08-13,0.0383,8.5,2.42,0.06,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-007,2004-08-13,0.0383,15,3.57,0.26,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-008,2004-08-13,0.0383,22.5,2.72,0.37,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-009,2004-08-18,0.0523,4.9,0.95,0.07,0,VLA-D,2012ApJ...752...17W,poor weather per table note
+sn2004dk-010,2004-08-18,0.0523,8.5,1.76,0.07,0,VLA-D,2012ApJ...752...17W,poor weather per table note
+sn2004dk-011,2004-08-18,0.0523,15,0.83,0.23,0,VLA-D,2012ApJ...752...17W,poor weather per table note
+sn2004dk-012,2004-08-18,0.0523,22.5,1.75,0.46,0,VLA-D,2012ApJ...752...17W,poor weather per table note
+sn2004dk-013,2004-09-02,0.0931,4.9,1.80,0.09,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-014,2004-09-02,0.0931,8.5,1.56,0.13,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-015,2004-09-02,0.0931,15,0.79,0.21,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-016,2004-09-02,0.0931,22.5,0.69,0.18,0,VLA-D,2012ApJ...752...17W,
+sn2004dk-017,2004-09-10,0.1150,4.9,1.06,0.07,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-018,2004-09-10,0.1150,8.5,0.81,0.15,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-019,2004-09-10,0.1150,22.5,0.43,,1,VLA-A,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-020,2004-09-18,0.1369,4.9,0.86,0.10,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-021,2004-09-18,0.1369,8.5,1.19,0.11,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-022,2004-09-18,0.1369,22.5,0.47,,1,VLA-A,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-023,2004-10-04,0.1810,4.9,0.46,0.15,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-024,2004-10-04,0.1810,8.5,0.41,0.09,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-025,2004-10-04,0.1810,15,0.34,,1,VLA-A,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-026,2004-10-04,0.1810,22.5,1.41,,1,VLA-A,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-027,2004-10-17,0.2185,4.9,0.56,0.10,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-028,2004-10-17,0.2185,8.5,0.47,0.12,0,VLA-A,2012ApJ...752...17W,
+sn2004dk-029,2004-10-17,0.2185,15,0.92,,1,VLA-A,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-030,2005-02-12,0.5405,4.9,0.26,,1,VLA-BnA,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-031,2005-02-12,0.5405,8.5,0.17,,1,VLA-BnA,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-032,2009-02-12,4.5410,4.9,0.22,0.06,0,VLA-B,2012ApJ...752...17W,value reported by Stockdale et al 2009 CBET 1714 per table note
+sn2004dk-033,2009-02-24,4.5736,4.9,0.21,0.03,0,VLA-B,2012ApJ...752...17W,value reported by Stockdale et al 2009 CBET 1714 per table note
+sn2004dk-034,2009-02-24,4.5736,8.5,0.19,0.03,0,VLA-B,2012ApJ...752...17W,value reported by Stockdale et al 2009 CBET 1714 per table note
+sn2004dk-035,2009-04-02,4.6752,4.9,0.34,0.07,0,VLA-B,2012ApJ...752...17W,
+sn2004dk-036,2009-04-02,4.6752,8.5,0.08,,1,VLA-B,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-037,2009-04-19,4.7201,1.4,0.18,0.09,0,VLA-C,2012ApJ...752...17W,from table footnote; S/N<3
+sn2004dk-038,2009-04-19,4.7201,4.9,0.21,0.02,0,VLA-C,2012ApJ...752...17W,
+sn2004dk-039,2009-04-19,4.7201,8.5,0.15,0.02,0,VLA-C,2012ApJ...752...17W,
+sn2004dk-040,2009-09-19,5.1411,4.9,0.28,0.05,0,VLA-B,2012ApJ...752...17W,
+sn2004dk-041,2009-09-19,5.1411,8.5,0.17,0.02,0,VLA-B,2012ApJ...752...17W,
+sn2004dk-042,2009-09-19,5.1411,22.5,0.57,,1,VLA-B,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-043,2009-10-26,5.2424,22.5,0.27,,1,VLA-D,2012ApJ...752...17W,upper limit; sigma level not stated in paper
+sn2004dk-044,2018-04-08,13.6903,0.34,17.10,3.42,0,VLITE,2021ApJ...923...32B,err is adopted 20 per cent
+sn2004dk-045,2018-04-08,13.6903,6,4.06,0.24,0,VLA-A,2021ApJ...923...32B,err includes 5 per cent calibration term; table gives Apr 8.4 but text says Apr 7.4
+sn2004dk-046,2019-05-21,14.8074,3,6.46,0.65,0,VLASS,2021ApJ...923...32B,VLASS epoch 1.2 quick look; err includes 10 per cent term; same obs as 2021ApJ...923L..24S
+sn2004dk-047,2019-05-21,14.8063,3,6.3,0.2,0,VLASS,2021ApJ...923L..24S,VLASS epoch 1 quick look; MJD 58624; statistical error only; same obs as 2021ApJ...923...32B
+sn2004dk-048,2019-08-31,15.0856,0.34,11.20,2.24,0,VLITE,2021ApJ...923...32B,err is adopted 20 per cent
+sn2004dk-049,2020-12-28,16.4153,0.34,21.53,4.31,0,VLITE,2021ApJ...923...32B,err is adopted 20 per cent
+sn2004dk-050,2021-01-01,16.4266,0.34,21.52,4.30,0,VLITE,2021ApJ...923...32B,err is adopted 20 per cent

@@ -75,7 +75,7 @@ TESTS = [
          note='cleanest m of the sample; window matches the flux fit.'),
     dict(disp='SN 2011dh',
          census=('sn2011dh', 'decline, 0.15-3.5 yr, >=4.4 GHz'),
-         m=0.92, em=0.10, m_window='0.01-1.2 yr (day 4-453)',
+         m=0.92, em=0.10, m_window='0.01-1.2 yr (day 4-453)', kind='VLBI+SSA',
          ref='Bietenholz+2012 ApJ 751 125 (+de Witt+2016 m=0.97+/-0.01 stat)',
          note=('hybrid VLBI+SSA fit, model-dependent; VLBI-only pair gives '
                'm ~ 1.0 +/- 0.35. Covers only the first third of the flux '
@@ -92,11 +92,32 @@ def load_census():
         rows = json.load(f)
     return {(r['name'], r['label']): r for r in rows}
 
-def run_object(name, b, eb, al, ea, m, em, label=''):
-    """Monte-Carlo the inversion; return summary dict and print a block."""
-    bs = rng.normal(b, eb, NMC)
-    als = np.clip(rng.normal(al, ea, NMC), 0.05, None)
-    ms = np.clip(rng.normal(m, em, NMC), 0.05, 0.999)
+def truncated_normal(mean, sigma, lo, hi, size):
+    """Gaussian restricted to lo < x < hi by rejection (NOT clipping: clipped
+    draws would pile up on the boundary, at the singularity of n(m, k))."""
+    out = np.empty(0)
+    while out.size < size:
+        x = rng.normal(mean, sigma, 2*size)
+        out = np.concatenate([out, x[(x > lo) & (x < hi)]])
+    return out[:size]
+
+
+def run_object(name, b, eb, al, ea, m, em, label='', rho=0.0):
+    """Monte-Carlo the inversion; return summary dict and print a block.
+
+    (b, alpha) are drawn jointly with the correlation rho of the flux fit
+    (census_results.json; the covariance scaling leaves rho unchanged).
+    m is drawn from the quoted Gaussian truncated to 0 < m < 1, the prior of a
+    decelerating shock; frac_m_gt1 is the part of the untruncated Gaussian that
+    the prior removes.
+    """
+    cov = [[eb**2, rho*eb*ea], [rho*eb*ea, ea**2]]
+    bs, als = rng.multivariate_normal([b, al], cov, NMC).T
+    als = np.clip(als, 0.05, None)
+    ms = truncated_normal(m, em, 0.0, 1.0, NMC)
+    frac_gt1 = float(np.mean(rng.normal(m, em, NMC) >= 1.0))
+    # the same probability with the untruncated Gaussian (procedure dependence)
+    P_m_gauss = float(np.mean(bs < -1.5*rng.normal(m, em, NMC)*(1 + als)))
     ps = 2*als + 1
     ks = k_of(bs, ms, ps)
     ns = n_of(ms, ks)
@@ -117,8 +138,9 @@ def run_object(name, b, eb, al, ea, m, em, label=''):
     sig_m = mq_[1]/(0.5*(mq_[2] - mq_[0])) if mq_[1] < 0 else np.nan
 
     print('%s  [%s]' % (name, label))
-    print('   inputs: b = %+.2f +/- %.2f, alpha = %.2f +/- %.2f, m = %.2f +/- %.2f'
-          % (b, eb, al, ea, m, em))
+    print('   inputs: b = %+.2f +/- %.2f, alpha = %.2f +/- %.2f (rho = %+.2f), m = %.2f +/- %.2f'
+          ' (%.0f%% of the Gaussian above m = 1, removed by the prior)'
+          % (b, eb, al, ea, rho, m, em, 100*frac_gt1))
     print('   inversion: k = %.2f (+%.2f/-%.2f)   n = %.1f (+%.1f/-%.1f)'
           % (kq[1], kq[2]-kq[1], kq[1]-kq[0], nq[1], nq[2]-nq[1], nq[1]-nq[0]))
     print('   m-informed floor -1.5 m (1+alpha) = %+.2f ; margin %+.2f (+%.2f/-%.2f)'
@@ -133,7 +155,8 @@ def run_object(name, b, eb, al, ea, m, em, label=''):
               % (kok[1], kok[2]-kok[1], kok[1]-kok[0],
                  nok[1], nok[2]-nok[1], nok[1]-nok[0]))
     print()
-    return dict(name=name, b=b, eb=eb, al=al, ea=ea, m=m, em=em,
+    return dict(name=name, b=b, eb=eb, al=al, ea=ea, rho=rho, m=m, em=em,
+                frac_m_gt1=frac_gt1, P_m_gauss=P_m_gauss, sigma_m=float(sig_m),
                 k=kq[1], k_lo=kq[1]-kq[0], k_hi=kq[2]-kq[1],
                 n=nq[1], n_lo=nq[1]-nq[0], n_hi=nq[2]-nq[1],
                 P_u=P_u, P_m=P_m, P_p=P_p, P_phys=P_phys,
@@ -151,8 +174,11 @@ if __name__ == '__main__':
         print('   VLBI m: %s (%s)' % (T['ref'], T['m_window']))
         print('   note: %s' % T['note'])
         res = run_object(T['disp'], r['b'], r['eb'], r['alpha'], r['ea'],
-                         T['m'], T['em'], label=r['label'])
+                         T['m'], T['em'], label=r['label'], rho=r['rho'])
         res['disp'] = T['disp']
+        res['m_kind'] = T.get('kind', 'VLBI')
+        res['m_window'] = T['m_window']
+        res['flux_window'] = [r['t_min'], r['t_max']]
         results.append(res)
 
     with open('../data/vlbi_results.json', 'w') as f:

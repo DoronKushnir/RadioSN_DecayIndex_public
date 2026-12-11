@@ -1,0 +1,6 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn1984l-001,1984-10-02,0.1396,4.885,0.7,0.18,0,VLA-D,1986ApJ...300L..55P,day 51 since explosion; error includes 20 per cent term for disc confusion in D config; Table 1 of same paper quotes 0.7+-0.12
+sn1984l-002,1984-11-30,0.3012,1.465,1.01,0.10,0,VLA-A,1986ApJ...300L..55P,day 110
+sn1984l-003,1984-11-30,0.3012,4.885,0.24,0.07,0,VLA-A,1986ApJ...300L..55P,day 110
+sn1984l-004,1984-12-17,0.3477,4.885,0.28,0.07,0,VLA-A,1986ApJ...300L..55P,day 127
+sn1984l-005,1985-02-24,0.5366,1.465,0.30,0.08,0,VLA-A,1986ApJ...300L..55P,day 196

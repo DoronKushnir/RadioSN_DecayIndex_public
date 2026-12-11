@@ -1,0 +1,37 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn2005ip-001,2016-02-04,10.2489,4.999,1.1204,0.0217,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3744 d after discovery; Table 2 epoch 3743.4 d; same obs as 2017MNRAS.466.3021S (CASA reduction)
+sn2005ip-002,2016-02-04,10.2489,5.0,1.18,0.04,0,VLA-C,2017MNRAS.466.3021S,AIPS JMFIT 1sigma; day 3743 after discovery; same obs as 2026arXiv260516546K epoch 3744 (independent reduction); config from Kilpatrick et al. table
+sn2005ip-003,2016-02-04,10.2489,7.399,0.8782,0.0085,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3744 d after discovery; Table 2 epoch 3743.4 d; same obs as 2017MNRAS.466.3021S (CASA reduction)
+sn2005ip-004,2016-02-04,10.2489,7.4,0.92,0.04,0,VLA-C,2017MNRAS.466.3021S,AIPS JMFIT 1sigma; day 3743 after discovery; same obs as 2026arXiv260516546K epoch 3744 (independent reduction); config from Kilpatrick et al. table
+sn2005ip-005,2016-02-04,10.2489,8.5,0.86,0.03,0,VLA-C,2017MNRAS.466.3021S,AIPS JMFIT 1sigma; day 3743 after discovery; same obs as 2026arXiv260516546K epoch 3744 (independent reduction); config from Kilpatrick et al. table
+sn2005ip-006,2016-02-04,10.2489,8.549,0.8489,0.0116,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3744 d after discovery; Table 2 epoch 3743.4 d; same obs as 2017MNRAS.466.3021S (CASA reduction)
+sn2005ip-007,2016-02-04,10.2489,11.00,0.7697,0.0105,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3744 d after discovery; Table 2 epoch 3743.4 d; same obs as 2017MNRAS.466.3021S (CASA reduction)
+sn2005ip-008,2016-02-04,10.2489,11.0,0.77,0.03,0,VLA-C,2017MNRAS.466.3021S,AIPS JMFIT 1sigma; day 3743 after discovery; same obs as 2026arXiv260516546K epoch 3744 (independent reduction); config from Kilpatrick et al. table
+sn2005ip-009,2016-04-05,10.4153,4.999,1.0681,0.0334,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3805 d after discovery; Table 2 epoch 3804.2 d
+sn2005ip-010,2016-04-05,10.4153,7.399,0.8432,0.019,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3805 d after discovery; Table 2 epoch 3804.2 d
+sn2005ip-011,2016-04-05,10.4153,8.550,0.7884,0.0154,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3805 d after discovery; Table 2 epoch 3804.2 d
+sn2005ip-012,2016-04-05,10.4153,11.00,0.7286,0.0175,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 3805 d after discovery; Table 2 epoch 3804.2 d
+sn2005ip-013,2016-06-08,10.5900,5.000,1.0224,0.0171,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3869 d after discovery; Table 2 epoch 3868.0 d
+sn2005ip-014,2016-06-08,10.5900,7.399,0.822,0.0186,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3869 d after discovery; Table 2 epoch 3868.0 d
+sn2005ip-015,2016-06-08,10.5900,8.549,0.7516,0.0217,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3869 d after discovery; Table 2 epoch 3868.0 d
+sn2005ip-016,2016-06-08,10.5900,11.00,0.6783,0.0251,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3869 d after discovery; Table 2 epoch 3868.0 d
+sn2005ip-017,2016-08-06,10.7537,4.999,1.0032,0.0387,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3928 d after discovery; Table 2 epoch 3927.8 d
+sn2005ip-018,2016-08-06,10.7537,7.399,0.8031,0.0362,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3928 d after discovery; Table 2 epoch 3927.8 d
+sn2005ip-019,2016-08-06,10.7537,8.549,0.7395,0.0249,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3928 d after discovery; Table 2 epoch 3927.8 d
+sn2005ip-020,2016-08-06,10.7537,11.00,0.6515,0.0252,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 3928 d after discovery; Table 2 epoch 3927.8 d
+sn2005ip-021,2016-10-09,10.9284,4.999,0.9786,0.0177,0,VLA-A,2026arXiv260516546K,date from age; Table A1 epoch 3992 d after discovery; Table 2 epoch 3991.6 d
+sn2005ip-022,2016-10-09,10.9284,7.099,0.7933,0.0127,0,VLA-A,2026arXiv260516546K,date from age; Table A1 epoch 3992 d after discovery; Table 2 epoch 3991.6 d
+sn2005ip-023,2016-10-09,10.9284,8.549,0.7287,0.018,0,VLA-A,2026arXiv260516546K,date from age; Table A1 epoch 3992 d after discovery; Table 2 epoch 3991.6 d
+sn2005ip-024,2016-10-09,10.9284,11.00,0.64,0.0167,0,VLA-A,2026arXiv260516546K,date from age; Table A1 epoch 3992 d after discovery; Table 2 epoch 3991.6 d
+sn2005ip-025,2017-09-15,11.8626,4.999,0.81,0.0255,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4332 d after discovery; Table 2 epoch 4332.8 d
+sn2005ip-026,2017-09-15,11.8626,7.099,0.6981,0.0214,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4332 d after discovery; Table 2 epoch 4332.8 d
+sn2005ip-027,2017-09-15,11.8626,8.549,0.6012,0.0313,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4332 d after discovery; Table 2 epoch 4332.8 d
+sn2005ip-028,2017-09-15,11.8626,11.00,0.5661,0.03,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4332 d after discovery; Table 2 epoch 4332.8 d
+sn2005ip-029,2017-10-02,11.9069,2.988,0.5152,0.1272,0,VLASS,2026arXiv260516546K,VLASS Quick Look forced photometry; table Config column reads A; date from age; epoch 4349 d after discovery
+sn2005ip-030,2017-11-22,12.0482,4.999,0.8054,0.0103,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4401 d after discovery; Table 2 epoch 4400.6 d
+sn2005ip-031,2017-11-22,12.0482,7.099,0.6596,0.0101,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4401 d after discovery; Table 2 epoch 4400.6 d
+sn2005ip-032,2017-11-22,12.0482,8.548,0.5999,0.0113,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4401 d after discovery; Table 2 epoch 4400.6 d
+sn2005ip-033,2017-11-22,12.0482,11.00,0.5464,0.0104,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 4401 d after discovery; Table 2 epoch 4400.6 d
+sn2005ip-034,2020-09-21,14.8775,2.988,0.4562,0.1383,0,VLASS,2026arXiv260516546K,VLASS Quick Look forced photometry; table Config column reads B; date from age; epoch 5434 d after discovery
+sn2005ip-035,2023-01-25,17.2211,2.988,0.3978,,1,VLASS,2026arXiv260516546K,3sigma upper limit; VLASS Quick Look forced photometry; table Config column reads C; date from age; epoch 6290 d after discovery
+sn2005ip-036,2025-11-20,20.0411,2.988,0.5253,,1,VLASS,2026arXiv260516546K,3sigma upper limit; VLASS Quick Look forced photometry; table Config column reads D; date from age; epoch 7320 d after discovery

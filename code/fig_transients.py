@@ -67,7 +67,7 @@ ax.text(1.44, -1.5*(1 + 1.44) - 0.06,
         r'floor ($k\to3$):  $b=-\frac{3}{2}(1+\alpha)$',
         fontsize=8.5, rotation=slope_deg(-1.5), transform_rotates_text=True,
         rotation_mode='anchor', ha='right', va='top', zorder=7)
-ax.text(0.665, 0.6 - 3*0.665 - 0.05,
+ax.text(0.585, 0.6 - 3*0.585 - 0.05,
         r'Sedov $k=0$, moving cutoff:  $b=\frac{3}{5}-3\alpha$',
         fontsize=8, color=GRB_C, rotation=slope_deg(-3.0),
         transform_rotates_text=True, rotation_mode='anchor', ha='left',

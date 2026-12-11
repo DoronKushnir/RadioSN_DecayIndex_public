@@ -27,6 +27,19 @@ def floor_of(al):   return -1.5*(1 + al)
 def sedov_ceiling(al): return -0.6*(1 + al)
 
 # name, class, tier, b, eb, alpha, ea, window, band, ref, note
+from transient_refits import REFITS
+
+
+def _refit(name, alpha=None, ea=None):
+    """(b, eb, alpha, ea) computed from data/transient_refits.csv; alpha is the
+    published value where one is passed in."""
+    r = REFITS[name]
+    return (r['b'], r['eb'], r['alpha'] if alpha is None else alpha,
+            r['ea'] if ea is None else ea)
+
+
+_W = REFITS['AT2024wpp (cm, late)']
+
 TRANSIENTS = [
     ('CSS161010', 'FBOT', 'fit', -5.1, 0.3, 1.31, 0.03,
      '99-357 d', '8 GHz',
@@ -81,13 +94,13 @@ TRANSIENTS = [
     # ---- added in review round 10 (literature/candidate_objects_sweep_2026-12-10.md);
     # b and alpha COMPUTED HERE from the flux table of Perley+2026 (Table 5),
     # statistical errors only; no fitted index is published.
-    ('AT2024wpp (mm)', 'FBOT', 'fit', -2.44, 0.11, 1.21, 0.09,
+    ('AT2024wpp (mm)', 'FBOT', 'fit', *_refit('AT2024wpp (mm)'),
      '44-113 d', '97.5 GHz',
      'Perley+2026 MNRAS accepted (arXiv:2601.03337)',
      '3-point weighted fit to ALMA 97.5 GHz (43.6, 71.6, 113.5 d); alpha from '
      '97.5-203 GHz at 44 d (1.04+/-0.29 at 72 d); v/c ~ 0.14-0.4 (mildly '
      'relativistic).'),
-    ('AT2024wpp (cm, late)', 'FBOT', 'slope', -3.52, 0.21, 1.01, 0.13,
+    ('AT2024wpp (cm, late)', 'FBOT', 'slope', *_refit('AT2024wpp (cm, late)'),
      '112-193 d', '15 GHz',
      'Perley+2026 MNRAS accepted (arXiv:2601.03337)',
      'two-epoch VLA 15 GHz slope; alpha = 1.01+/-0.13 is the 15-33 GHz index '
@@ -98,7 +111,7 @@ TRANSIENTS = [
     # census discussion (not a core-collapse SN). b COMPUTED HERE: 5-point
     # weighted fit to the 6 GHz VLA fluxes of Liu Z.-W.+2026 (Table 1);
     # alpha = their joint optically thin index.
-    ('SN 2020eyj', 'Ia-CSM', 'fit', -2.46, 0.24, 0.84, 0.12,
+    ('SN 2020eyj', 'Ia-CSM', 'fit', *_refit('SN 2020eyj', 0.84, 0.12),
      '842-1302 d', '6 GHz',
      'Liu Z.-W.+2026 (arXiv:2611.20669); Kool+2023 Nature',
      'days since discovery; 6 GHz flat over 623-841 d, then declining; '
@@ -198,7 +211,7 @@ if __name__ == '__main__':
     print('   SN 1987A prompt (843 MHz): b = %+.2f -> passes for any alpha > %.2f'
           % (b, -b/1.5 - 1))
     print('   AT2024wpp late 15 GHz at the 193 d index alpha = 1.60+/-0.32: margin %+.2f +/- %.2f'
-          % (-3.52 + 1.5*2.60, np.hypot(0.21, 1.5*0.32)))
+          % (_W['b'] + 1.5*(1 + _W['late']['alpha']), np.hypot(_W['eb'], 1.5*_W['late']['ea'])))
     print('   AT2024wpp 10 GHz 193-299 d: b < -4.06 (3 sigma) -> compliance needs alpha > %.2f'
           % (4.06/1.5 - 1))
 

@@ -1,0 +1,70 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn2016gkg-001,2016-09-28,0.0226,8.549,0.116,0.023,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-002,2016-09-28,0.0226,10.999,0.244,0.049,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-003,2016-10-14,0.0659,2.499,0.181,0.031,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-004,2016-10-14,0.0659,3.499,0.234,0.097,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-005,2016-10-14,0.0659,4.999,0.564,0.063,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-006,2016-10-14,0.0659,7.099,1.128,0.115,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-007,2016-10-14,0.0659,8.549,1.430,0.151,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-008,2016-10-14,0.0659,10.999,1.749,0.184,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-009,2016-10-14,0.0659,19.299,1.396,0.184,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-010,2016-10-14,0.0659,24.999,0.991,0.139,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-011,2016-11-08,0.1343,2.499,0.509,0.059,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-012,2016-11-08,0.1343,3.499,0.960,0.104,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-013,2016-11-08,0.1343,4.999,1.708,0.174,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-014,2016-11-08,0.1343,7.099,1.976,0.201,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-015,2016-11-08,0.1343,8.549,1.939,0.197,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-016,2016-11-08,0.1343,10.999,1.489,0.154,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-017,2016-11-08,0.1343,19.299,0.581,0.068,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-018,2016-11-08,0.1343,24.999,0.336,0.063,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-019,2016-11-09,0.1386,1.39,0.36,0.08,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-020,2016-12-10,0.2231,1.39,0.44,0.07,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-021,2016-12-12,0.2284,0.61,0.18,,1,GMRT,2022ApJ...934..186N,3sigma upper limit (per figure caption)
+sn2016gkg-022,2016-12-15,0.2351,2.499,1.510,0.033,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-023,2016-12-15,0.2351,3.499,2.031,0.208,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-024,2016-12-15,0.2351,4.999,1.917,0.193,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-025,2016-12-15,0.2351,7.099,1.427,0.144,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-026,2016-12-15,0.2351,8.549,1.192,0.123,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-027,2016-12-15,0.2351,10.999,0.856,0.089,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-028,2016-12-15,0.2351,19.299,0.374,0.050,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-029,2016-12-15,0.2351,24.999,0.282,0.043,0,VLA-A,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-030,2017-03-19,0.4947,1.749,2.4,,1,VLA-D,2022ApJ...934..186N,3sigma upper limit (per figure caption); WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-031,2017-03-19,0.4947,2.499,1.940,0.272,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-032,2017-03-19,0.4947,3.499,1.612,0.220,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-033,2017-03-19,0.4947,4.999,1.131,0.140,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-034,2017-03-19,0.4947,7.099,0.788,0.110,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-035,2017-03-19,0.4947,8.549,0.567,0.067,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-036,2017-03-19,0.4947,9.499,0.485,0.064,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-037,2017-03-19,0.4947,13.499,0.315,0.042,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-038,2017-03-19,0.4947,16.499,0.233,0.040,0,VLA-D,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded; WARNING paper age column gives 299.08 d but printed date gives 180.69 d: age_yr here follows the printed date
+sn2016gkg-039,2017-04-29,0.6054,0.61,0.44,0.09,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-040,2017-04-30,0.6078,1.39,1.65,0.18,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-041,2017-08-16,0.9043,2.499,0.992,0.108,0,VLA-C,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-042,2017-08-16,0.9043,3.499,0.729,0.094,0,VLA-C,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-043,2017-08-16,0.9043,4.999,0.620,0.082,0,VLA-C,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-044,2017-08-16,0.9043,7.099,0.330,0.054,0,VLA-C,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-045,2017-08-16,0.9043,8.549,0.290,0.044,0,VLA-C,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-046,2017-08-16,0.9043,9.499,0.270,0.035,0,VLA-C,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-047,2017-09-08,0.9683,0.61,1.11,0.15,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-048,2017-09-08,0.9683,1.39,1.38,0.15,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-049,2017-11-23,1.1759,0.61,1.67,0.20,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-050,2017-11-23,1.1759,1.39,1.13,0.12,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-051,2018-01-25,1.3467,2.499,0.639,0.075,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-052,2018-01-25,1.3467,3.499,0.436,0.050,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-053,2018-01-25,1.3467,4.999,0.367,0.042,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-054,2018-01-25,1.3467,7.099,0.282,0.033,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-055,2018-01-25,1.3467,8.549,0.205,0.027,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-056,2018-01-25,1.3467,9.499,0.200,0.024,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-057,2018-01-26,1.3495,1.749,1.100,0.112,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-058,2018-01-26,1.3495,13.499,0.092,0.014,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-059,2018-01-26,1.3495,15.999,0.082,0.011,0,VLA-B,2022ApJ...934..186N,error includes 10pct calibration; short baselines excluded
+sn2016gkg-060,2018-06-10,1.7213,0.61,1.51,0.34,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-061,2018-06-12,1.7271,1.39,0.78,0.10,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-062,2018-09-08,1.9677,1.39,0.75,0.09,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-063,2018-09-09,1.9704,0.61,1.60,0.21,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-064,2019-01-27,2.3526,1.39,0.69,0.09,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-065,2019-01-28,2.3553,0.61,1.43,0.44,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-066,2019-08-20,2.9152,0.61,1.32,0.23,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-067,2020-08-05,3.8738,0.61,1.18,0.32,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-068,2020-08-07,3.8794,1.39,0.59,0.10,0,GMRT,2022ApJ...934..186N,error includes 10pct calibration; short uv excluded
+sn2016gkg-069,2020-08-18,3.9115,0.325,3,,1,GMRT,2022ApJ...934..186N,3sigma upper limit (per figure caption)

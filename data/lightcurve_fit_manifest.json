@@ -1,8 +1,8 @@
 {
-  "objects": 18,
-  "archive_rows": 2669,
-  "usable_detections": 2472,
-  "selected_detections": 443,
+  "objects": 54,
+  "archive_rows": 4457,
+  "usable_detections": 4047,
+  "selected_detections": 1081,
   "fits": [
     {
       "name": "sn1957d",
@@ -13,23 +13,31 @@
         "t_min": 32.0,
         "t_max": 54.0,
         "nu_min": 4.0,
+        "exclude_ids": [
+          "sn1957d-014"
+        ],
         "exclude_notes": [
           "reduction=Maddox06",
           "reduction=Russell20",
           "stacked",
           "reduction=CB85"
+        ],
+        "sources": [
+          "1994ApJ...434..128C",
+          "2006AJ....131..889S",
+          "2012ApJ...756...18L"
         ]
       },
-      "N": 5,
-      "b": -3.6875706829905255,
-      "alpha": 0.3826629626338654,
-      "eb": 0.16479873154723576,
-      "ea": 0.1870472053240079,
-      "chi2": 3.8711144079075983,
-      "dof": 2,
-      "log_amplitude": -0.566143358985147,
-      "time_pivot": 41.620025965953296,
-      "frequency_pivot": 5.63232970680399,
+      "N": 4,
+      "b": -3.593784788146859,
+      "alpha": 0.39403315526327365,
+      "eb": 0.12776307090990158,
+      "ea": 0.13457132787654577,
+      "chi2": 0.03347319711701426,
+      "dof": 1,
+      "log_amplitude": -0.814525827605982,
+      "time_pivot": 44.176629651938164,
+      "frequency_pivot": 5.843876372510727,
       "actual_age_range": [
         32.79,
         53.33
@@ -204,18 +212,21 @@
         "t_min": 14.0,
         "t_max": 29.5,
         "nu_max": 2.0,
-        "component": "total"
+        "component": "total",
+        "exclude_ids": [
+          "sn1986j-118"
+        ]
       },
-      "N": 20,
-      "b": -3.608740988045873,
-      "alpha": 0.645229418496926,
-      "eb": 0.07916833746958772,
-      "ea": 0.12478213661993619,
-      "chi2": 32.002296544271616,
-      "dof": 17,
-      "log_amplitude": 1.5215592521572505,
-      "time_pivot": 21.648099768567377,
-      "frequency_pivot": 1.3786274379412158,
+      "N": 19,
+      "b": -3.6198557760513834,
+      "alpha": 0.6321453329701453,
+      "eb": 0.0847942260198788,
+      "ea": 0.13110394154467153,
+      "chi2": 31.60452737428178,
+      "dof": 16,
+      "log_amplitude": 1.4621076391673866,
+      "time_pivot": 22.052491789574265,
+      "frequency_pivot": 1.3635068955056446,
       "actual_age_range": [
         15.23,
         29.08
@@ -229,7 +240,6 @@
         1.51,
         1.65,
         1.67,
-        1.7,
         1.82,
         1.87
       ],
@@ -312,7 +322,13 @@
         "t_min": 0.15,
         "t_max": 2.6,
         "nu_min": 4.5,
-        "nu_max": 40.0
+        "nu_max": 40.0,
+        "independent": [
+          [
+            "sn1994i-135",
+            "sn1994i-139"
+          ]
+        ]
       },
       "N": 40,
       "b": -1.4590214603718532,
@@ -347,30 +363,38 @@
         "t_max": 26.5,
         "nu_min": 1.2,
         "nu_max": 40.0,
-        "exclude_notes": [
-          "UNPUBLISHED"
+        "exclude_refs": [
+          "RACS"
+        ],
+        "sources": [
+          "Meunier2013",
+          "Bietenholz2022"
+        ],
+        "independent": [
+          [
+            "sn1996cr-101",
+            "sn1996cr-103"
+          ]
         ]
       },
-      "N": 13,
-      "b": -3.170617789771689,
-      "alpha": 0.5814304958563843,
-      "eb": 0.07998399514974328,
-      "ea": 0.019159322864819108,
-      "chi2": 10.281379537778783,
-      "dof": 10,
-      "log_amplitude": 4.327432862713868,
-      "time_pivot": 21.26384684283941,
-      "frequency_pivot": 3.093910971371159,
+      "N": 11,
+      "b": -3.186335821635976,
+      "alpha": 0.5768969123222901,
+      "eb": 0.10114017593544476,
+      "ea": 0.022711238156892268,
+      "chi2": 2.383870956877914,
+      "dof": 8,
+      "log_amplitude": 4.363407907381124,
+      "time_pivot": 20.50950377920563,
+      "frequency_pivot": 3.5272104096527097,
       "actual_age_range": [
         15.669,
-        26.48
+        24.4
       ],
       "selected_frequencies": [
         1.28,
-        1.3675,
         1.418,
         1.613,
-        1.6555,
         2.1,
         5.5,
         9.0,
@@ -620,22 +644,26 @@
         "t_max": 3.5,
         "nu_min": 4.4,
         "nu_max": 40.0,
+        "exclude_ids": [
+          "sn2011dh-134",
+          "sn2011dh-148"
+        ],
         "exclude_notes": [
           "epoch UNCERTAIN",
           "epoch approx",
           "day approx"
         ]
       },
-      "N": 43,
-      "b": -0.766896340523314,
-      "alpha": 1.0628511616929202,
-      "eb": 0.01771781814832411,
-      "ea": 0.05405468308266444,
-      "chi2": 563.7320916644726,
-      "dof": 40,
-      "log_amplitude": -0.025351930542659162,
-      "time_pivot": 0.9106094296657894,
-      "frequency_pivot": 10.001208641597426,
+      "N": 41,
+      "b": -0.7675824776731661,
+      "alpha": 1.0622854204648862,
+      "eb": 0.018493646908554724,
+      "ea": 0.05533786986182305,
+      "chi2": 560.4638360686527,
+      "dof": 38,
+      "log_amplitude": -0.014234486326587631,
+      "time_pivot": 0.8815694646422174,
+      "frequency_pivot": 10.125218001825983,
       "actual_age_range": [
         0.159,
         3.381
@@ -654,14 +682,12 @@
         6.715,
         6.971,
         7.015,
-        7.1,
         7.227,
         7.271,
         7.483,
         7.527,
         7.783,
         8.4,
-        8.5,
         8.55,
         9.56,
         13.5,
@@ -675,6 +701,1627 @@
         29.0
       ],
       "archive_rows": 163
+    },
+    {
+      "name": "sn1981k",
+      "title": "SN 1981K",
+      "filename": "fig_lightcurve_sn1981k.pdf",
+      "label": "all detections, 0.46-8.8 yr, 1.5+4.9 GHz",
+      "selection": {
+        "t_min": 0.4,
+        "t_max": 9.0
+      },
+      "N": 47,
+      "b": -0.5121676514876493,
+      "alpha": 0.6661934736292139,
+      "eb": 0.05503784644688904,
+      "ea": 0.06178531339951363,
+      "chi2": 129.29318612005795,
+      "dof": 44,
+      "log_amplitude": -0.19752773335878834,
+      "time_pivot": 3.83038189317222,
+      "frequency_pivot": 2.857529826299225,
+      "actual_age_range": [
+        0.46,
+        8.8268
+      ],
+      "selected_frequencies": [
+        1.465,
+        1.49,
+        4.86,
+        4.885
+      ],
+      "archive_rows": 55
+    },
+    {
+      "name": "sn1982aa",
+      "title": "SN 1982aa",
+      "filename": "fig_lightcurve_sn1982aa.pdf",
+      "label": "1986-1992, 1.5-8.4 GHz, 1987 flare points excluded",
+      "selection": {
+        "t_min": 6.9,
+        "t_max": 12.5,
+        "nu_max": 9.0,
+        "exclude_ids": [
+          "sn1982aa-009",
+          "sn1982aa-011",
+          "sn1982aa-014"
+        ]
+      },
+      "N": 17,
+      "b": -0.683272742638768,
+      "alpha": 0.6821836261749515,
+      "eb": 0.14593876046864532,
+      "ea": 0.05370126827561787,
+      "chi2": 162.2262135856647,
+      "dof": 14,
+      "log_amplitude": 1.1313858136248252,
+      "time_pivot": 10.155793560289306,
+      "frequency_pivot": 3.5295530353629285,
+      "actual_age_range": [
+        6.9459,
+        12.3915
+      ],
+      "selected_frequencies": [
+        1.49,
+        4.86,
+        8.44
+      ],
+      "archive_rows": 26
+    },
+    {
+      "name": "sn1983n",
+      "title": "SN 1983N",
+      "filename": "fig_lightcurve_sn1983n.pdf",
+      "label": "Weiler86 series: 6 cm 0.12-0.9 yr, 20 cm 0.46-0.9 yr",
+      "selection": {
+        "t_min": 0.1,
+        "t_max": 0.9,
+        "sources": [
+          "1986ApJ...301..790W"
+        ],
+        "exclude_refs": [
+          "1984ApJ",
+          "1985ApJ",
+          "1994ApJ",
+          "2006AJ"
+        ],
+        "bands": [
+          [
+            4,
+            6,
+            0.1,
+            0.9
+          ],
+          [
+            1.3,
+            1.6,
+            0.45,
+            0.9
+          ]
+        ]
+      },
+      "N": 20,
+      "b": -1.4818668917349176,
+      "alpha": 0.9899866471018315,
+      "eb": 0.05421691311330344,
+      "ea": 0.0532206078560734,
+      "chi2": 27.018948713192955,
+      "dof": 17,
+      "log_amplitude": 0.618529702161233,
+      "time_pivot": 0.510248703601545,
+      "frequency_pivot": 3.0175452456241048,
+      "actual_age_range": [
+        0.1202,
+        0.8736
+      ],
+      "selected_frequencies": [
+        1.465,
+        4.885
+      ],
+      "archive_rows": 64
+    },
+    {
+      "name": "sn1984l",
+      "title": "SN 1984L",
+      "filename": "fig_lightcurve_sn1984l.pdf",
+      "label": "all five detections, 0.14-0.54 yr",
+      "selection": {
+        "t_min": 0.1,
+        "t_max": 0.6
+      },
+      "N": 5,
+      "b": -1.4695105705265326,
+      "alpha": 1.060841291403615,
+      "eb": 0.379138388126132,
+      "ea": 0.2101574227885828,
+      "chi2": 3.266806982353437,
+      "dof": 2,
+      "log_amplitude": -0.7867675023677083,
+      "time_pivot": 0.2983253387724832,
+      "frequency_pivot": 3.0175452456241043,
+      "actual_age_range": [
+        0.1396,
+        0.5366
+      ],
+      "selected_frequencies": [
+        1.465,
+        4.885
+      ],
+      "archive_rows": 5
+    },
+    {
+      "name": "sn1990b",
+      "title": "SN 1990B",
+      "filename": "fig_lightcurve_sn1990b.pdf",
+      "label": "6+3.6 cm 0.16-0.54 yr, 20 cm 0.36-0.54 yr",
+      "selection": {
+        "t_min": 0.16,
+        "t_max": 0.56,
+        "bands": [
+          [
+            4,
+            9,
+            0.16,
+            0.56
+          ],
+          [
+            1.3,
+            1.6,
+            0.35,
+            0.56
+          ]
+        ]
+      },
+      "N": 17,
+      "b": -1.1436074830477567,
+      "alpha": 1.0006939990832127,
+      "eb": 0.11627981889345682,
+      "ea": 0.07542461501785608,
+      "chi2": 17.922406152526904,
+      "dof": 14,
+      "log_amplitude": -0.5374909245808738,
+      "time_pivot": 0.2744119162499816,
+      "frequency_pivot": 4.793244976998156,
+      "actual_age_range": [
+        0.1643,
+        0.5366
+      ],
+      "selected_frequencies": [
+        1.49,
+        4.86,
+        8.44
+      ],
+      "archive_rows": 32
+    },
+    {
+      "name": "sn1995n",
+      "title": "SN 1995N",
+      "filename": "fig_lightcurve_sn1995n.pdf",
+      "label": "1.3-15 GHz, 6.85-12.2 yr",
+      "selection": {
+        "t_min": 6.8,
+        "t_max": 12.3,
+        "nu_min": 1.25
+      },
+      "N": 31,
+      "b": -2.0931925769363007,
+      "alpha": 0.47643955293885687,
+      "eb": 0.15738791750223344,
+      "ea": 0.035841540214704405,
+      "chi2": 51.00047706273111,
+      "dof": 28,
+      "log_amplitude": 0.03165041118543686,
+      "time_pivot": 9.910700933000674,
+      "frequency_pivot": 3.9443232077683437,
+      "actual_age_range": [
+        7.5473,
+        12.23
+      ],
+      "selected_frequencies": [
+        1.3,
+        1.41,
+        1.46,
+        4.86,
+        8.46,
+        14.96
+      ],
+      "archive_rows": 83
+    },
+    {
+      "name": "sn2000ft",
+      "title": "SN 2000ft",
+      "filename": "fig_lightcurve_sn2000ft.pdf",
+      "label": "5 GHz 0.79-1.49 yr, 8.4 GHz 0.76-4.5 yr",
+      "selection": {
+        "t_min": 0.75,
+        "t_max": 4.6,
+        "min_snr": 2.0,
+        "nu_min": 4.5,
+        "exclude_ids": [
+          "sn2000ft-016",
+          "sn2000ft-019"
+        ]
+      },
+      "N": 11,
+      "b": -1.580699253915891,
+      "alpha": 0.5909234581213498,
+      "eb": 0.0857203797795858,
+      "ea": 0.10709061893923955,
+      "chi2": 8.441662775480589,
+      "dof": 8,
+      "log_amplitude": -0.35570650110334834,
+      "time_pivot": 1.417959317974269,
+      "frequency_pivot": 6.038104878942446,
+      "actual_age_range": [
+        0.7639,
+        4.5065
+      ],
+      "selected_frequencies": [
+        5.0,
+        8.4
+      ],
+      "archive_rows": 22
+    },
+    {
+      "name": "sn2001em",
+      "title": "SN 2001em",
+      "filename": "fig_lightcurve_sn2001em.pdf",
+      "label": "3.9-7.1 yr, 4.9-22 GHz; 1.4 GHz from 4.96 yr",
+      "selection": {
+        "t_min": 3.9,
+        "t_max": 7.1,
+        "exclude_refs": [
+          "2005ApJ",
+          "2007ApJ",
+          "2009ApJ...691"
+        ],
+        "bands": [
+          [
+            4.5,
+            23,
+            3.9,
+            7.1
+          ],
+          [
+            1.3,
+            1.5,
+            4.95,
+            7.1
+          ]
+        ]
+      },
+      "N": 18,
+      "b": -2.282922082243978,
+      "alpha": 0.3770814349394758,
+      "eb": 0.1666762514228285,
+      "ea": 0.04771708827040016,
+      "chi2": 69.15022502103734,
+      "dof": 15,
+      "log_amplitude": -0.1707588497491241,
+      "time_pivot": 5.2991755736786486,
+      "frequency_pivot": 6.151128255868374,
+      "actual_age_range": [
+        3.9124,
+        7.05
+      ],
+      "selected_frequencies": [
+        1.43,
+        4.86,
+        8.4,
+        8.46,
+        22.46
+      ],
+      "archive_rows": 94
+    },
+    {
+      "name": "sn2002ap",
+      "title": "SN 2002ap",
+      "filename": "fig_lightcurve_sn2002ap.pdf",
+      "label": "8.5 GHz 4-15 d, 4.9 GHz 7-15 d, 1.4 GHz 15-40 d",
+      "selection": {
+        "daily": true,
+        "independent": [
+          [
+            "sn2002ap-003",
+            "sn2002ap-004"
+          ]
+        ],
+        "t_min": 0.01,
+        "t_max": 0.12,
+        "min_snr": 3.0,
+        "bands": [
+          [
+            8,
+            9,
+            0.011,
+            0.05
+          ],
+          [
+            4.5,
+            5,
+            0.019,
+            0.05
+          ],
+          [
+            1.3,
+            1.5,
+            0.04,
+            0.12
+          ]
+        ]
+      },
+      "N": 15,
+      "b": -0.7736089036114407,
+      "alpha": 0.5358913433471685,
+      "eb": 0.1101086110544826,
+      "ea": 0.09736273927219284,
+      "chi2": 12.3208057069315,
+      "dof": 12,
+      "log_amplitude": -1.3945044096577752,
+      "time_pivot": 0.029119900010483243,
+      "frequency_pivot": 4.542540254220745,
+      "actual_age_range": [
+        0.011,
+        0.1077
+      ],
+      "selected_frequencies": [
+        1.43,
+        4.86,
+        8.46
+      ],
+      "archive_rows": 28
+    },
+    {
+      "name": "sn2004cc",
+      "title": "SN 2004cc",
+      "filename": "fig_lightcurve_sn2004cc.pdf",
+      "label": "first decline, 15-43 GHz, 0.061-0.13 yr",
+      "selection": {
+        "t_min": 0.045,
+        "t_max": 0.17,
+        "min_snr": 3.0,
+        "bands": [
+          [
+            40,
+            45,
+            0.06,
+            0.1
+          ],
+          [
+            21,
+            23,
+            0.07,
+            0.1
+          ],
+          [
+            14,
+            16,
+            0.076,
+            0.14
+          ]
+        ]
+      },
+      "N": 8,
+      "b": -3.7440816272086725,
+      "alpha": 0.48101593634662443,
+      "eb": 0.7895353168273698,
+      "ea": 0.22600074188483424,
+      "chi2": 77.10374045294148,
+      "dof": 5,
+      "log_amplitude": 1.561719620992635,
+      "time_pivot": 0.08567992514391862,
+      "frequency_pivot": 24.72512524782195,
+      "actual_age_range": [
+        0.0608,
+        0.1314
+      ],
+      "selected_frequencies": [
+        15.0,
+        22.5,
+        43.4
+      ],
+      "archive_rows": 33
+    },
+    {
+      "name": "sn2004dj",
+      "title": "SN 2004dj",
+      "filename": "fig_lightcurve_sn2004dj.pdf",
+      "label": "4.9+8.5 GHz 0.41-0.97 yr, 1.4 GHz 0.45-4.4 yr",
+      "selection": {
+        "daily": true,
+        "independent": [
+          [
+            "sn2004dj-065",
+            "sn2004dj-066"
+          ]
+        ],
+        "t_min": 0.4,
+        "t_max": 4.4,
+        "bands": [
+          [
+            4.5,
+            9,
+            0.4,
+            0.97
+          ],
+          [
+            1.35,
+            1.5,
+            0.44,
+            4.4
+          ]
+        ]
+      },
+      "N": 24,
+      "b": -0.6544728889039954,
+      "alpha": 0.7963463037051275,
+      "eb": 0.08888611159878722,
+      "ea": 0.05763719617824315,
+      "chi2": 13.579176984928047,
+      "dof": 21,
+      "log_amplitude": -0.7300672663779204,
+      "time_pivot": 0.7029505785810943,
+      "frequency_pivot": 3.2691560449769113,
+      "actual_age_range": [
+        0.4066,
+        4.3244
+      ],
+      "selected_frequencies": [
+        1.39,
+        1.425,
+        4.86,
+        4.885,
+        4.99,
+        8.44,
+        8.46
+      ],
+      "archive_rows": 113
+    },
+    {
+      "name": "sn2004dk",
+      "title": "SN 2004dk",
+      "filename": "fig_lightcurve_sn2004dk.pdf",
+      "label": "first decline: 8.5-22 GHz 0.038-0.22 yr, 4.9 GHz 0.093-0.22 yr",
+      "selection": {
+        "t_min": 0.03,
+        "t_max": 0.23,
+        "bands": [
+          [
+            8,
+            23,
+            0.037,
+            0.23
+          ],
+          [
+            4.5,
+            5,
+            0.09,
+            0.23
+          ]
+        ]
+      },
+      "N": 18,
+      "b": -0.7347608348294978,
+      "alpha": 0.08361476292416115,
+      "eb": 0.12240671773699541,
+      "ea": 0.1858323306457711,
+      "chi2": 124.19594378583821,
+      "dof": 15,
+      "log_amplitude": 0.2646946671224717,
+      "time_pivot": 0.09224962207943707,
+      "frequency_pivot": 9.4306318109311,
+      "actual_age_range": [
+        0.0383,
+        0.2185
+      ],
+      "selected_frequencies": [
+        4.9,
+        8.5,
+        15.0,
+        22.5
+      ],
+      "archive_rows": 50
+    },
+    {
+      "name": "sn2004gq",
+      "title": "SN 2004gq",
+      "filename": "fig_lightcurve_sn2004gq.pdf",
+      "label": "4.9+8.5 GHz 0.105-0.83 yr, 15 GHz 0.085-0.35 yr",
+      "selection": {
+        "t_min": 0.08,
+        "t_max": 0.83,
+        "min_snr": 3.0,
+        "bands": [
+          [
+            4.5,
+            9,
+            0.1,
+            0.83
+          ],
+          [
+            14,
+            16,
+            0.08,
+            0.36
+          ]
+        ]
+      },
+      "N": 28,
+      "b": -1.0488173978732358,
+      "alpha": 0.5588186308476144,
+      "eb": 0.06673770475112993,
+      "ea": 0.08715049056407317,
+      "chi2": 396.9023896870726,
+      "dof": 25,
+      "log_amplitude": 0.5619025890285261,
+      "time_pivot": 0.24850458797580657,
+      "frequency_pivot": 7.885705470999545,
+      "actual_age_range": [
+        0.0854,
+        0.8145
+      ],
+      "selected_frequencies": [
+        4.9,
+        8.5,
+        15.0
+      ],
+      "archive_rows": 62
+    },
+    {
+      "name": "sn2005ip",
+      "title": "SN 2005ip",
+      "filename": "fig_lightcurve_sn2005ip.pdf",
+      "label": "5-11 GHz, 10.2-12.0 yr",
+      "selection": {
+        "t_min": 10.2,
+        "t_max": 12.1,
+        "nu_min": 4.5,
+        "exclude_refs": [
+          "2017MNRAS"
+        ]
+      },
+      "N": 28,
+      "b": -1.952836877221755,
+      "alpha": 0.4951076697484048,
+      "eb": 0.07047726740454266,
+      "ea": 0.0167726454871049,
+      "chi2": 34.861376636518365,
+      "dof": 25,
+      "log_amplitude": -0.25700239527613744,
+      "time_pivot": 10.959234552816266,
+      "frequency_pivot": 7.645715957879226,
+      "actual_age_range": [
+        10.2489,
+        12.0482
+      ],
+      "selected_frequencies": [
+        4.999,
+        5.0,
+        7.099,
+        7.399,
+        8.548,
+        8.549,
+        8.55,
+        11.0
+      ],
+      "archive_rows": 36
+    },
+    {
+      "name": "sn2005kd",
+      "title": "SN 2005kd",
+      "filename": "fig_lightcurve_sn2005kd.pdf",
+      "label": "4.5-8.5 GHz, 2.9-6.8 yr",
+      "selection": {
+        "t_min": 2.8,
+        "t_max": 6.8,
+        "nu_min": 4.0
+      },
+      "N": 5,
+      "b": -0.8231130288052739,
+      "alpha": 0.9780959305210541,
+      "eb": 0.44880598539575134,
+      "ea": 0.5056091344961889,
+      "chi2": 2.766198131043675,
+      "dof": 2,
+      "log_amplitude": -1.7641960804381003,
+      "time_pivot": 3.583395187302588,
+      "frequency_pivot": 5.971066680906925,
+      "actual_age_range": [
+        2.8802,
+        6.7652
+      ],
+      "selected_frequencies": [
+        4.49,
+        4.86,
+        8.46
+      ],
+      "archive_rows": 15
+    },
+    {
+      "name": "sn2007bg",
+      "title": "SN 2007bg",
+      "filename": "fig_lightcurve_sn2007bg.pdf",
+      "label": "third phase, 8.5+22.5 GHz, 1.55-2.37 yr",
+      "selection": {
+        "t_min": 1.54,
+        "t_max": 2.4,
+        "bands": [
+          [
+            8,
+            9,
+            1.54,
+            2.4
+          ],
+          [
+            22,
+            23,
+            1.54,
+            2.4
+          ]
+        ]
+      },
+      "N": 7,
+      "b": -0.2617795807866887,
+      "alpha": 0.8124355096243494,
+      "eb": 0.0842558266096813,
+      "ea": 0.06304571198745659,
+      "chi2": 5.972756527047169,
+      "dof": 4,
+      "log_amplitude": 1.1034498047647243,
+      "time_pivot": 1.8717394402307181,
+      "frequency_pivot": 11.187814694903839,
+      "actual_age_range": [
+        1.5521,
+        2.365
+      ],
+      "selected_frequencies": [
+        8.46,
+        22.5
+      ],
+      "archive_rows": 96
+    },
+    {
+      "name": "sn2007gr",
+      "title": "SN 2007gr",
+      "filename": "fig_lightcurve_sn2007gr.pdf",
+      "label": "VLA: 8.5 GHz 4-18 d, 4.9 GHz 8-97 d, 1.4 GHz 30-146 d",
+      "selection": {
+        "daily": true,
+        "t_min": 0.01,
+        "t_max": 0.41,
+        "exclude_refs": [
+          "2010Natur"
+        ],
+        "exclude_notes": [
+          "same obs",
+          "WSRT",
+          "EVN",
+          "VLBI"
+        ],
+        "bands": [
+          [
+            8,
+            9,
+            0.011,
+            0.05
+          ],
+          [
+            4.5,
+            5,
+            0.022,
+            0.27
+          ],
+          [
+            1.3,
+            1.5,
+            0.08,
+            0.41
+          ]
+        ]
+      },
+      "N": 17,
+      "b": -0.7501491217439754,
+      "alpha": 0.8064035779440224,
+      "eb": 0.09350586769428612,
+      "ea": 0.14203766394111111,
+      "chi2": 34.71510378572149,
+      "dof": 14,
+      "log_amplitude": -0.9694571260315875,
+      "time_pivot": 0.06999739060470848,
+      "frequency_pivot": 3.7146909319179526,
+      "actual_age_range": [
+        0.012,
+        0.4
+      ],
+      "selected_frequencies": [
+        1.43,
+        4.86,
+        8.46
+      ],
+      "archive_rows": 37
+    },
+    {
+      "name": "sn2007uy",
+      "title": "SN 2007uy",
+      "filename": "fig_lightcurve_sn2007uy.pdf",
+      "label": "8.4 GHz 0.117-0.234 yr, 4.8 GHz 0.19-0.89 yr, 2.3 GHz 0.37-0.89 yr",
+      "selection": {
+        "t_min": 0.11,
+        "t_max": 0.9,
+        "min_snr": 3.0,
+        "bands": [
+          [
+            8,
+            9,
+            0.117,
+            0.24
+          ],
+          [
+            4.5,
+            5,
+            0.187,
+            0.9
+          ],
+          [
+            2.2,
+            2.4,
+            0.36,
+            0.9
+          ]
+        ]
+      },
+      "N": 15,
+      "b": -1.539435026176881,
+      "alpha": 1.4340263495225953,
+      "eb": 0.2932645720003067,
+      "ea": 0.2697667426323424,
+      "chi2": 51.59559646146778,
+      "dof": 12,
+      "log_amplitude": -0.4647431406899333,
+      "time_pivot": 0.27504334801582236,
+      "frequency_pivot": 4.992881284738177,
+      "actual_age_range": [
+        0.1331,
+        0.7274
+      ],
+      "selected_frequencies": [
+        2.3,
+        4.8,
+        8.4
+      ],
+      "archive_rows": 88
+    },
+    {
+      "name": "sn2008d",
+      "title": "SN 2008D",
+      "filename": "fig_lightcurve_sn2008d.pdf",
+      "label": "22.5 GHz 0.027-0.125 yr, 8.5 GHz 0.049-0.37 yr, 4.9 GHz 0.068-0.85 yr, 2.3 GHz 0.33-1.7 yr",
+      "selection": {
+        "daily": true,
+        "independent": [
+          [
+            "sn2008d-057",
+            "sn2008d-058"
+          ],
+          [
+            "sn2008d-068",
+            "sn2008d-069"
+          ],
+          [
+            "sn2008d-082",
+            "sn2008d-083"
+          ]
+        ],
+        "t_min": 0.025,
+        "t_max": 1.7,
+        "min_snr": 3.0,
+        "bands": [
+          [
+            22,
+            23,
+            0.027,
+            0.13
+          ],
+          [
+            8,
+            9,
+            0.049,
+            0.37
+          ],
+          [
+            4.5,
+            5,
+            0.068,
+            0.86
+          ],
+          [
+            2.2,
+            2.4,
+            0.33,
+            1.7
+          ]
+        ]
+      },
+      "N": 45,
+      "b": -1.2080635893637302,
+      "alpha": 0.6514660559189167,
+      "eb": 0.05572397539472342,
+      "ea": 0.052655515887967276,
+      "chi2": 375.5746907530295,
+      "dof": 42,
+      "log_amplitude": -0.1752263009818058,
+      "time_pivot": 0.1464836950079744,
+      "frequency_pivot": 7.368339859333584,
+      "actual_age_range": [
+        0.0318,
+        1.6778
+      ],
+      "selected_frequencies": [
+        2.3,
+        4.8,
+        4.86,
+        5.0,
+        8.4,
+        8.46,
+        22.5
+      ],
+      "archive_rows": 143
+    },
+    {
+      "name": "sn2008ax",
+      "title": "SN 2008ax",
+      "filename": "fig_lightcurve_sn2008ax.pdf",
+      "label": "4.9+8.5 GHz 0.049-0.224 yr, 22.5 GHz 0.037-0.17 yr",
+      "selection": {
+        "daily": true,
+        "t_min": 0.036,
+        "t_max": 0.23,
+        "exclude_refs": [
+          "2009A&A"
+        ],
+        "bands": [
+          [
+            4.5,
+            9,
+            0.048,
+            0.23
+          ],
+          [
+            22,
+            23,
+            0.036,
+            0.17
+          ]
+        ]
+      },
+      "N": 35,
+      "b": -0.8213468302476521,
+      "alpha": 0.8409084902618925,
+      "eb": 0.10530375717486218,
+      "ea": 0.12135284824760424,
+      "chi2": 266.4768157392821,
+      "dof": 32,
+      "log_amplitude": 0.2807348714766895,
+      "time_pivot": 0.10617913260057207,
+      "frequency_pivot": 8.239191617811452,
+      "actual_age_range": [
+        0.0375,
+        0.2237
+      ],
+      "selected_frequencies": [
+        4.86,
+        8.46,
+        22.46
+      ],
+      "archive_rows": 55
+    },
+    {
+      "name": "sn2008fq",
+      "title": "SN 2008fq",
+      "filename": "fig_lightcurve_sn2008fq.pdf",
+      "label": "6+10 GHz, 7.7-9.3 yr",
+      "selection": {
+        "t_min": 7.6,
+        "t_max": 9.3,
+        "nu_min": 4.5
+      },
+      "N": 8,
+      "b": -2.153387650255376,
+      "alpha": 1.056164204223124,
+      "eb": 0.7728267748906278,
+      "ea": 0.2483277780203892,
+      "chi2": 0.38068613368716253,
+      "dof": 5,
+      "log_amplitude": -2.0222128020218446,
+      "time_pivot": 8.58981637386994,
+      "frequency_pivot": 7.712567135495225,
+      "actual_age_range": [
+        7.681,
+        9.2591
+      ],
+      "selected_frequencies": [
+        6.049,
+        6.198,
+        9.773,
+        9.774,
+        9.775
+      ],
+      "archive_rows": 11
+    },
+    {
+      "name": "sn2010p",
+      "title": "SN 2010P",
+      "filename": "fig_lightcurve_sn2010p.pdf",
+      "label": "5+8.5 GHz, 1.43-2.96 yr (host-corrected)",
+      "selection": {
+        "t_min": 1.4,
+        "t_max": 3.0,
+        "nu_min": 4.5,
+        "nu_max": 9.0,
+        "min_snr": 2.0,
+        "exclude_ids": [
+          "sn2010p-005",
+          "sn2010p-007",
+          "sn2010p-009",
+          "sn2010p-013",
+          "sn2010p-016",
+          "sn2010p-018",
+          "sn2010p-020"
+        ]
+      },
+      "N": 8,
+      "b": -0.9382257938091498,
+      "alpha": 1.3013989182882104,
+      "eb": 0.3579832169594843,
+      "ea": 0.3367156161938438,
+      "chi2": 9.647833853333212,
+      "dof": 5,
+      "log_amplitude": -1.572312977795462,
+      "time_pivot": 2.2994287728912517,
+      "frequency_pivot": 6.96627444772352,
+      "actual_age_range": [
+        1.4264,
+        2.9596
+      ],
+      "selected_frequencies": [
+        5.0,
+        8.5
+      ],
+      "archive_rows": 21
+    },
+    {
+      "name": "sn2011ei",
+      "title": "SN 2011ei",
+      "filename": "fig_lightcurve_sn2011ei.pdf",
+      "label": "after the second maximum, 5-8.4 GHz, 0.21-0.63 yr",
+      "selection": {
+        "t_min": 0.2,
+        "t_max": 0.64,
+        "nu_min": 4.5,
+        "nu_max": 9.0
+      },
+      "N": 12,
+      "b": -0.7043547226121216,
+      "alpha": 0.774092061231885,
+      "eb": 0.09188177414941512,
+      "ea": 0.19310282720197927,
+      "chi2": 22.33175674383161,
+      "dof": 9,
+      "log_amplitude": -1.526087016213514,
+      "time_pivot": 0.39788027680501936,
+      "frequency_pivot": 6.585459264625677,
+      "actual_age_range": [
+        0.2136,
+        0.6286
+      ],
+      "selected_frequencies": [
+        5.0,
+        6.8,
+        8.4
+      ],
+      "archive_rows": 31
+    },
+    {
+      "name": "sn2011hs",
+      "title": "SN 2011hs",
+      "filename": "fig_lightcurve_sn2011hs.pdf",
+      "label": "9 GHz 0.157-0.49 yr, 5.5 GHz 0.24-0.49 yr",
+      "selection": {
+        "t_min": 0.15,
+        "t_max": 0.5,
+        "bands": [
+          [
+            8.5,
+            9.5,
+            0.15,
+            0.5
+          ],
+          [
+            5,
+            6,
+            0.24,
+            0.5
+          ]
+        ]
+      },
+      "N": 8,
+      "b": -1.0923495160235968,
+      "alpha": 1.3695478191250678,
+      "eb": 0.2980620894165297,
+      "ea": 0.4341698117863657,
+      "chi2": 65.19502383392972,
+      "dof": 5,
+      "log_amplitude": 0.024109090321718374,
+      "time_pivot": 0.2842217946603166,
+      "frequency_pivot": 7.482342380401986,
+      "actual_age_range": [
+        0.1574,
+        0.4942
+      ],
+      "selected_frequencies": [
+        5.5,
+        9.0
+      ],
+      "archive_rows": 31
+    },
+    {
+      "name": "ptf11iqb",
+      "title": "PTF11iqb",
+      "filename": "fig_lightcurve_ptf11iqb.pdf",
+      "label": "5-10 GHz, 4.5-6.4 yr",
+      "selection": {
+        "t_min": 4.5,
+        "t_max": 6.4,
+        "nu_min": 4.5
+      },
+      "N": 7,
+      "b": -3.9075601369176223,
+      "alpha": 1.1861700598811398,
+      "eb": 0.5023503932950024,
+      "ea": 0.3167899478104481,
+      "chi2": 0.36594142473746416,
+      "dof": 4,
+      "log_amplitude": -3.2412961759107177,
+      "time_pivot": 5.507083406939668,
+      "frequency_pivot": 7.442362907208963,
+      "actual_age_range": [
+        4.5476,
+        6.3929
+      ],
+      "selected_frequencies": [
+        4.999,
+        6.05,
+        7.4,
+        9.775
+      ],
+      "archive_rows": 11
+    },
+    {
+      "name": "ptf11qcj",
+      "title": "PTF11qcj",
+      "filename": "fig_lightcurve_ptf11qcj.pdf",
+      "label": "second peak, 7.4-16 GHz, 3.19-5.17 yr",
+      "selection": {
+        "t_min": 3.18,
+        "t_max": 5.2,
+        "bands": [
+          [
+            12.5,
+            16.5,
+            3.18,
+            5.2
+          ],
+          [
+            7,
+            7.6,
+            3.29,
+            5.2
+          ]
+        ]
+      },
+      "N": 9,
+      "b": -0.9124653673588472,
+      "alpha": 0.9781526065705778,
+      "eb": 0.1346719210645662,
+      "ea": 0.07881085021885675,
+      "chi2": 15.096406742865943,
+      "dof": 6,
+      "log_amplitude": 1.6760863996182078,
+      "time_pivot": 4.101560190656209,
+      "frequency_pivot": 11.511147132273926,
+      "actual_age_range": [
+        3.1887,
+        5.1676
+      ],
+      "selected_frequencies": [
+        7.3,
+        7.4,
+        13.0,
+        16.0
+      ],
+      "archive_rows": 46
+    },
+    {
+      "name": "sn2012au",
+      "title": "SN 2012au",
+      "filename": "fig_lightcurve_sn2012au.pdf",
+      "label": "13-37 GHz, 0.057-0.305 yr",
+      "selection": {
+        "t_min": 0.05,
+        "t_max": 0.31,
+        "nu_min": 13.0
+      },
+      "N": 10,
+      "b": -1.1945141381434468,
+      "alpha": 1.1570602112030577,
+      "eb": 0.03227204542261268,
+      "ea": 0.08534122570316251,
+      "chi2": 136.38993901614464,
+      "dof": 7,
+      "log_amplitude": 1.0694676704156865,
+      "time_pivot": 0.12412197446750133,
+      "frequency_pivot": 17.14938781832009,
+      "actual_age_range": [
+        0.0569,
+        0.3053
+      ],
+      "selected_frequencies": [
+        13.3,
+        16.0,
+        29.0,
+        37.0
+      ],
+      "archive_rows": 26
+    },
+    {
+      "name": "sn2012aw",
+      "title": "SN 2012aw",
+      "filename": "fig_lightcurve_sn2012aw.pdf",
+      "label": "3-21 GHz, 0.175-0.37 yr",
+      "selection": {
+        "t_min": 0.17,
+        "t_max": 0.37,
+        "nu_min": 2.9,
+        "nu_max": 22.0
+      },
+      "N": 10,
+      "b": -0.9572096131213518,
+      "alpha": 0.8305571454484022,
+      "eb": 0.10859966880409701,
+      "ea": 0.08424531681463725,
+      "chi2": 13.82157544753008,
+      "dof": 7,
+      "log_amplitude": -1.3682878966062348,
+      "time_pivot": 0.25222123403421515,
+      "frequency_pivot": 6.195478996346853,
+      "actual_age_range": [
+        0.1752,
+        0.3667
+      ],
+      "selected_frequencies": [
+        3.2,
+        5.5,
+        8.9,
+        9.0,
+        21.2
+      ],
+      "archive_rows": 35
+    },
+    {
+      "name": "at2014ge",
+      "title": "AT 2014ge",
+      "filename": "fig_lightcurve_at2014ge.pdf",
+      "label": "2.5-24.5 GHz 0.29-0.84 yr; 1.4 GHz 0.57-2.6 yr; 0.61 GHz 0.79-2.6 yr",
+      "selection": {
+        "t_min": 0.28,
+        "t_max": 2.6,
+        "bands": [
+          [
+            2.4,
+            25,
+            0.28,
+            0.9
+          ],
+          [
+            1.3,
+            1.6,
+            0.56,
+            2.6
+          ],
+          [
+            0.55,
+            0.7,
+            0.78,
+            2.6
+          ]
+        ]
+      },
+      "N": 35,
+      "b": -1.5806761866390846,
+      "alpha": 0.9258777553344357,
+      "eb": 0.04045978971393568,
+      "ea": 0.02169591532888917,
+      "chi2": 57.796340741064355,
+      "dof": 32,
+      "log_amplitude": -0.3550172017707629,
+      "time_pivot": 0.6346598721409552,
+      "frequency_pivot": 3.7078304484956,
+      "actual_age_range": [
+        0.2858,
+        2.5916
+      ],
+      "selected_frequencies": [
+        0.61,
+        1.39,
+        1.515,
+        2.529,
+        3.469,
+        4.799,
+        7.099,
+        8.599,
+        10.999,
+        13.499,
+        15.999,
+        19.199,
+        24.499
+      ],
+      "archive_rows": 59
+    },
+    {
+      "name": "sn2016x",
+      "title": "SN 2016X",
+      "filename": "fig_lightcurve_sn2016x.pdf",
+      "label": "8.4-22 GHz 0.075-0.21 yr, 7.4 GHz 0.119-0.21 yr",
+      "selection": {
+        "t_min": 0.07,
+        "t_max": 0.21,
+        "bands": [
+          [
+            8,
+            23,
+            0.07,
+            0.21
+          ],
+          [
+            7,
+            7.9,
+            0.11,
+            0.21
+          ]
+        ]
+      },
+      "N": 25,
+      "b": -1.3620097419729102,
+      "alpha": 1.1032072001924065,
+      "eb": 0.08080728740174391,
+      "ea": 0.09848230319018009,
+      "chi2": 5.584226658001684,
+      "dof": 22,
+      "log_amplitude": -1.2053822987391707,
+      "time_pivot": 0.11352357566555475,
+      "frequency_pivot": 11.836571707257995,
+      "actual_age_range": [
+        0.0754,
+        0.2079
+      ],
+      "selected_frequencies": [
+        7.4,
+        8.4,
+        9.1,
+        9.9,
+        10.9,
+        13.3,
+        13.6,
+        14.3,
+        15.3,
+        15.4,
+        16.3,
+        17.1,
+        17.4,
+        22.0
+      ],
+      "archive_rows": 36
+    },
+    {
+      "name": "sn2016coi",
+      "title": "SN 2016coi",
+      "filename": "fig_lightcurve_sn2016coi.pdf",
+      "label": "thin side of the peak, 3-22 GHz, 0.125-0.76 yr",
+      "selection": {
+        "t_min": 0.12,
+        "t_max": 0.77,
+        "bands": [
+          [
+            21,
+            23,
+            0.12,
+            0.3
+          ],
+          [
+            9.5,
+            10.5,
+            0.29,
+            0.3
+          ],
+          [
+            5,
+            9.5,
+            0.73,
+            0.77
+          ],
+          [
+            2.9,
+            3.1,
+            0.75,
+            0.77
+          ]
+        ]
+      },
+      "N": 6,
+      "b": -1.2594169982472159,
+      "alpha": 0.9183900850865345,
+      "eb": 0.10980564141865784,
+      "ea": 0.10660526986348165,
+      "chi2": 12.066409031183529,
+      "dof": 3,
+      "log_amplitude": 2.035978376727968,
+      "time_pivot": 0.40431363135451615,
+      "frequency_pivot": 9.41114725152822,
+      "actual_age_range": [
+        0.1246,
+        0.7587
+      ],
+      "selected_frequencies": [
+        3.0,
+        5.5,
+        9.0,
+        9.8,
+        21.85
+      ],
+      "archive_rows": 20
+    },
+    {
+      "name": "sn2016gkg",
+      "title": "SN 2016gkg",
+      "filename": "fig_lightcurve_sn2016gkg.pdf",
+      "label": ">=7 GHz 0.235-1.35 yr; 2.5-5 GHz 0.90-1.35 yr; 1.4 GHz 0.97-1.35 yr",
+      "selection": {
+        "t_min": 0.23,
+        "t_max": 1.36,
+        "exclude_notes": [
+          "WARNING"
+        ],
+        "bands": [
+          [
+            6.9,
+            26,
+            0.23,
+            1.36
+          ],
+          [
+            2.4,
+            5.1,
+            0.9,
+            1.36
+          ],
+          [
+            1.3,
+            1.8,
+            0.96,
+            1.36
+          ]
+        ]
+      },
+      "N": 22,
+      "b": -0.9816434354673875,
+      "alpha": 1.0117541454617869,
+      "eb": 0.05309369026634862,
+      "ea": 0.04639773439282006,
+      "chi2": 31.601308378394876,
+      "dof": 19,
+      "log_amplitude": -0.7785870174545461,
+      "time_pivot": 0.795714707685784,
+      "frequency_pivot": 6.034371157604839,
+      "actual_age_range": [
+        0.2351,
+        1.3495
+      ],
+      "selected_frequencies": [
+        1.39,
+        1.749,
+        2.499,
+        3.499,
+        4.999,
+        7.099,
+        8.549,
+        9.499,
+        10.999,
+        13.499,
+        15.999,
+        19.299,
+        24.999
+      ],
+      "archive_rows": 69
+    },
+    {
+      "name": "sn2018ivc",
+      "title": "SN 2018ivc",
+      "filename": "fig_lightcurve_sn2018ivc.pdf",
+      "label": "ALMA 92-103 GHz 0.047-0.84 yr, 250 GHz 0.047-0.55 yr",
+      "selection": {
+        "t_min": 0.045,
+        "t_max": 0.85,
+        "exclude_refs": [
+          "2023ApJ...942",
+          "2022ATel"
+        ],
+        "nu_min": 90.0
+      },
+      "N": 7,
+      "b": -1.3150639655283323,
+      "alpha": 1.3204055399426147,
+      "eb": 0.034788174013911335,
+      "ea": 0.13435414297399012,
+      "chi2": 5.881703727552032,
+      "dof": 4,
+      "log_amplitude": -0.11438118696092964,
+      "time_pivot": 0.21038214827124382,
+      "frequency_pivot": 127.71899649987698,
+      "actual_age_range": [
+        0.0468,
+        0.8383
+      ],
+      "selected_frequencies": [
+        92.1,
+        93.5,
+        100.0,
+        103.0,
+        250.0
+      ],
+      "archive_rows": 24
+    },
+    {
+      "name": "sn2019oys",
+      "title": "SN 2019oys",
+      "filename": "fig_lightcurve_sn2019oys.pdf",
+      "label": "VLA 19-36 GHz 1.07-1.53 yr; AMI 15.5 GHz 1.57-3.9 yr",
+      "selection": {
+        "daily": true,
+        "t_min": 1.0,
+        "t_max": 4.0,
+        "exclude_refs": [
+          "2020A&A"
+        ],
+        "bands": [
+          [
+            18.5,
+            37,
+            1.0,
+            1.6
+          ],
+          [
+            15.4,
+            15.6,
+            1.56,
+            4.0
+          ]
+        ]
+      },
+      "N": 38,
+      "b": -0.735175398742056,
+      "alpha": 0.8063488526023017,
+      "eb": 0.0562189231760027,
+      "ea": 0.08070924795786939,
+      "chi2": 21.04937187806665,
+      "dof": 35,
+      "log_amplitude": 1.610438314519285,
+      "time_pivot": 1.9280918348008154,
+      "frequency_pivot": 19.532365653369396,
+      "actual_age_range": [
+        1.0732,
+        3.9014
+      ],
+      "selected_frequencies": [
+        15.5,
+        19.0,
+        21.0,
+        23.0,
+        25.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0
+      ],
+      "archive_rows": 121
+    },
+    {
+      "name": "sn2020oi",
+      "title": "SN 2020oi",
+      "filename": "fig_lightcurve_sn2020oi.pdf",
+      "label": "VLA 15-33 GHz, 0.096-0.257 yr",
+      "selection": {
+        "daily": true,
+        "t_min": 0.09,
+        "t_max": 0.26,
+        "exclude_notes": [
+          "AMI"
+        ],
+        "bands": [
+          [
+            14.5,
+            15.4,
+            0.09,
+            0.26
+          ],
+          [
+            21,
+            23,
+            0.09,
+            0.26
+          ],
+          [
+            32,
+            34,
+            0.09,
+            0.26
+          ]
+        ]
+      },
+      "N": 15,
+      "b": -1.03427467437634,
+      "alpha": 1.06007222082073,
+      "eb": 0.09716002318668954,
+      "ea": 0.1054332742612467,
+      "chi2": 8.188928928346526,
+      "dof": 12,
+      "log_amplitude": -1.062378420653745,
+      "time_pivot": 0.14366699463437926,
+      "frequency_pivot": 22.16541974506151,
+      "actual_age_range": [
+        0.0956,
+        0.2567
+      ],
+      "selected_frequencies": [
+        15.0,
+        22.0,
+        33.0
+      ],
+      "archive_rows": 88
+    },
+    {
+      "name": "sn2020qmp",
+      "title": "SN 2020qmp",
+      "filename": "fig_lightcurve_sn2020qmp.pdf",
+      "label": "5-15 GHz, 0.14-0.37 yr",
+      "selection": {
+        "t_min": 0.13,
+        "t_max": 0.38,
+        "nu_min": 4.5,
+        "nu_max": 16.0
+      },
+      "N": 13,
+      "b": -0.55893941906039,
+      "alpha": 1.1868759273882443,
+      "eb": 0.11367390922124514,
+      "ea": 0.12304326342602744,
+      "chi2": 3.1946890436671698,
+      "dof": 10,
+      "log_amplitude": -2.090105173230498,
+      "time_pivot": 0.2256081192367918,
+      "frequency_pivot": 8.286212932837481,
+      "actual_age_range": [
+        0.1396,
+        0.3723
+      ],
+      "selected_frequencies": [
+        5.0,
+        6.0,
+        7.0,
+        10.0,
+        15.0
+      ],
+      "archive_rows": 22
     }
   ]
 }

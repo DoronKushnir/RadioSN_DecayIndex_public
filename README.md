@@ -11,7 +11,7 @@ electron-injection cutoff, the decline cannot be steeper than
 $$b \ge -\tfrac32\,(1+\alpha).$$
 
 The repository contains everything needed to reproduce every number, table
-and figure of the paper: the archived photometry of 18 core-collapse radio
+and figure of the paper: the archived photometry of 54 core-collapse radio
 supernovae, the fitting and inversion scripts, the symbolic checks of the
 analytic results, and the figure scripts.
 
@@ -56,18 +56,21 @@ results in `data/*.json`, figures in `figures/`.
 | Section 2.3: cooling, moving injection cutoff, absorption, varying microphysics | `cooling_injection_checks.py`, `escape_route_checks.py` | `data/cooling_injection_checks.json`, `data/escape_route_checks.json` |
 | Section 2.3: fossil (post-interaction) fading band | `fossil_model.py`, `fossil_homology_checks.py` | `data/fossil_geometry_results.json` |
 | Section 2.4, Fig. 1: regime map | `fig_regimes.py` | `figures/fig_regimes.pdf` |
-| Section 3, Table 1: census of 18 core-collapse radio SNe | `bound_test.py` with the fit windows in `cases.py` | `run_output.txt`, `data/census_results.json` |
+| Section 3, Table 1: census of 54 core-collapse radio SNe | `bound_test.py` with the fit windows in `cases.py` and `cases_extension.py` | `run_output.txt`, `data/census_results.json` |
+| Section 3.2, Tables B1-B2 (robustness of all 54 fits; sources of the photometry): dependence of each census fit on likelihood, upper limits, frequency range and single dates | `robustness.py` | `robustness_output.txt`, `data/robustness_results.json` |
+| Tables 1, 2 and B1 as LaTeX rows | `make_tables.py` | `tables_output.tex` |
 | Fig. 2: census on the $(\alpha,b)$ plane | `fig_census.py` | `figures/fig_census.pdf` |
 | Section 4, Table 2: VLBI over-determined test | `vlbi_test.py` | `vlbi_test_output.txt`, `data/vlbi_results.json` |
 | Fig. 3 | `fig_vlbi.py` | `figures/fig_vlbi.pdf` |
 | Section 5: fossil interpretation of the violators | `case_studies.py` | `case_studies_output.txt` |
 | Section 5: SN 1970G in VLASS (upper limit) | `sn1970g_archive.py` | `sn1970g_archive_output.txt` |
-| Section 6, Table 3: TDEs, FBOTs, SN 2020eyj, GRB afterglows | `extensions.py` | `extensions_output.txt`, `data/transient_results.json` |
+| Section 6, Table 3: TDEs, FBOTs, SN 2020eyj, GRB afterglows | `extensions.py`; `transient_refits.py` fits the published fluxes in `data/transient_refits.csv` | `extensions_output.txt`, `data/transient_results.json` |
 | Fig. 4 | `fig_transients.py` | `figures/fig_transients.pdf` |
 | Section 7: SN 1979C forecast and what a new epoch decides | `proposal_sn1979c.py` | `proposal_sn1979c_output.txt`, `data/proposal_results.json` |
+| Section 7, last paragraph: what a new epoch adds for the other objects near the floor | `followup_candidates.py` | `followup_candidates_output.txt`, `data/followup_candidates.json` |
 | Section 7: SN 1979C in VLASS | `vlass_sn1979c.py` | `vlass_sn1979c_output.txt`, `data/vlass_sn1979c.json` |
 | Fig. 5 | `fig_proposal.py` | `figures/fig_proposal.pdf` |
-| Appendix: light curves and fit windows of all 18 objects | `fig_lightcurves.py` | `figures/fig_lightcurve_*.pdf`, `data/lightcurve_fit_manifest.json` |
+| Appendix: light curves and fit windows of all 54 objects | `fig_lightcurves.py` | `figures/fig_lightcurve_*.pdf`, `data/lightcurve_fit_manifest.json` |
 
 `plot_style.py` sets the figure fonts.
 
@@ -75,8 +78,11 @@ results in `data/*.json`, figures in `figures/`.
 
 - `data/sn*.csv`: the photometry of each supernova, transcribed from the
   original publications. Each row carries its epoch, frequency, flux, error
-  and a note with the source and reduction. The selection of optically thin
-  windows, and the reason for every choice, is documented in `code/cases.py`.
+  and a note with the source and reduction. Every row has a persistent
+  identifier (`obs_id`); `cases.py` names excluded rows by identifier, and
+  `bound_test.py` refuses a selection with two rows at the same date and
+  frequency unless the pair is declared independent. The selection of optically thin
+  windows, and the reason for every choice, is documented in `code/cases.py` (the 18 objects of the first census) and `code/cases_extension.py` (the 36 objects added from the wider literature search, with the eligibility rule and the candidates examined and not fitted).
 - `data/cutouts/`: the public survey images used for forced photometry of
   SN 1979C and SN 1970G (VLASS 3 GHz Quick Look and Single Epoch cutouts from
   NRAO, served by the CADC; one LoTSS DR2 cutout). `code/fetch_cutouts.py`

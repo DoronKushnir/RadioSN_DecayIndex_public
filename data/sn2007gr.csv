@@ -1,0 +1,38 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn2007gr-001,2007-08-17,0.0120,4.86,0.777,0.052,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-002,2007-08-17,0.0120,8.46,0.659,0.044,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-003,2007-08-17,0.0121,8.46,0.610,0.040,0,VLA-A,2010ApJ...725..922S,initial report value quoted in text (Soderberg 2007 ATel); same obs as Table 1 row 659+-44
+sn2007gr-004,2007-08-18,0.0148,1.43,0.123,0.067,0,VLA-A,2010ApJ...725..922S,S/N<3
+sn2007gr-005,2007-08-18,0.0148,4.86,0.954,0.06,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-006,2007-08-18,0.0148,8.46,0.64,0.052,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-007,2007-08-19,0.0178,22.5,0.327,,1,VLA-A,2010ApJ...725..922S,3sigma
+sn2007gr-008,2007-08-21,0.0230,1.43,0.142,0.047,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-009,2007-08-21,0.0230,4.86,0.687,0.058,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-010,2007-08-21,0.0230,8.46,0.439,0.048,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-011,2007-08-24,0.0315,1.43,0.228,,1,VLA-A,2010ApJ...725..922S,3sigma
+sn2007gr-012,2007-08-24,0.0315,4.86,0.763,0.064,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-013,2007-08-24,0.0315,8.46,0.303,0.056,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-014,2007-08-30,0.0482,1.43,0.677,0.042,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-015,2007-08-30,0.0482,4.86,0.417,0.044,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-016,2007-08-30,0.0482,8.46,0.172,0.042,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-017,2007-09-06,0.0657,4.9,0.235,0.060,0,EVN,2010ApJ...725..922S,e-VLBI integrated flux from text Sect 5.1; obs began Sep 6; same obs as 2010Natur.463..516P
+sn2007gr-018,2007-09-06,0.0657,5,0.422,0.075,0,EVN,2010Natur.463..516P,e-VLBI peak brightness per beam; err is off-source rms; obs Sep 6-7
+sn2007gr-019,2007-09-06,0.0657,5,0.445,0.040,0,WSRT,2010Natur.463..516P,WSRT synthesis-array flux recorded during e-VLBI run (Supplementary Information); possible host contamination per Soderberg+2010
+sn2007gr-020,2007-09-12,0.0830,1.43,0.628,0.086,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-021,2007-09-12,0.0830,4.86,0.233,0.076,0,VLA-A,2010ApJ...725..922S,
+sn2007gr-022,2007-09-12,0.0830,8.46,0.218,,1,VLA-A,2010ApJ...725..922S,3sigma
+sn2007gr-023,2007-09-21,0.1079,1.43,0.478,0.159,0,VLA-BnA,2010ApJ...725..922S,
+sn2007gr-024,2007-09-21,0.1079,4.86,0.238,,1,VLA-BnA,2010ApJ...725..922S,3sigma
+sn2007gr-025,2007-09-30,0.1331,1.43,0.529,0.077,0,VLA-BnA,2010ApJ...725..922S,
+sn2007gr-026,2007-10-23,0.1955,1.43,0.467,0.06,0,VLA-B,2010ApJ...725..922S,
+sn2007gr-027,2007-10-23,0.1955,4.86,0.163,0.045,0,VLA-B,2010ApJ...725..922S,
+sn2007gr-028,2007-11-05,0.2300,4.9,0.064,0.013,0,EVN,2010ApJ...725..922S,VLBI integrated flux approx 64 uJy without GBT and Hh; err is rms per beam; flux likely suppressed by phase decoherence per Soderberg+; same obs as 2010Natur.463..516P
+sn2007gr-029,2007-11-05,0.2300,4.9,0.259,0.040,0,WSRT,2010ApJ...725..922S,quoted in text from Paragi+2010; Soderberg+ argue host contamination in 3.2 arcsec beam; same obs as 2010Natur.463..516P
+sn2007gr-030,2007-11-05,0.2300,5,0.060,0.013,0,EVN+GBT,2010Natur.463..516P,VLBI peak brightness per beam (61 in Supplementary Information); err is off-source rms; obs Nov 5-6
+sn2007gr-031,2007-11-05,0.2300,5,0.259,0.040,0,WSRT,2010Natur.463..516P,WSRT total flux (Supplementary Information); main text says 260; possible host contamination per Soderberg+2010
+sn2007gr-032,2007-11-18,0.2664,1.43,0.214,0.042,0,VLA-B,2010ApJ...725..922S,
+sn2007gr-033,2007-11-18,0.2664,4.86,0.146,0.034,0,VLA-B,2010ApJ...725..922S,
+sn2007gr-034,2007-11-18,0.2656,5,0.250,0.040,0,VLA,2010Natur.463..516P,archival VLA 13 days after second VLBI epoch per text; date from that statement; same obs as 2010ApJ...725..922S Nov 18.3 (146+-34) - discrepant
+sn2007gr-035,2007-12-21,0.3562,1.43,0.146,,1,VLA-B,2010ApJ...725..922S,3sigma
+sn2007gr-036,2007-12-21,0.3562,4.86,0.157,,1,VLA-B,2010ApJ...725..922S,3sigma
+sn2007gr-037,2008-01-06,0.4000,1.43,0.145,0.027,0,VLA-B,2010ApJ...725..922S,

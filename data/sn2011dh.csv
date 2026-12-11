@@ -1,164 +1,164 @@
-date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
-2011-06-04,0.010,22.5,2.68,0.1,0,EVLA,Soderberg+2012 Tab.4,orig. Horesh+2011 ATel
-2011-06-04,0.010,107,4.5,0.3,0,CARMA,Soderberg+2012 Tab.4,
-2011-06-04,0.010,230,3.5,,1,CARMA,Soderberg+2012 Tab.4,
-2011-06-04,0.010,230,3.6,0.9,0,SMA,Soderberg+2012 Tab.4,
-2011-06-04,0.010,4.8,0.17,,1,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-04,0.010,7.4,0.203,0.036,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-04,0.010,22.5,2.6,0.07,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-04,0.010,43.2,6.95,0.17,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-04,0.010,107,4.55,0.33,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-04,0.010,230,3,,1,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-05,0.012,8.5,0.455,0.046,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-05,0.013,22.5,3.95,0.07,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-05,0.013,43.2,6.47,0.14,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-05,0.013,107,3.66,0.35,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-06,0.018,93,2.52,0.27,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-07,0.018,8.5,1.06,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-07,0.018,43.2,6.42,0.17,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-07,0.018,22.5,6.89,0.06,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-08,0.023,93,1.84,0.31,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-09,0.023,22.5,7.46,0.04,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-09,0.023,8.5,1.58,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-09,0.023,5.0,0.42,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-09,0.024,33.6,7.49,0.06,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-10,0.029,93,1.61,0.3,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-11,0.029,43.2,3.19,0.15,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-11,0.029,22.5,8.17,0.05,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-11,0.031,8.5,3.15,0.06,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-12,0.032,5.0,1.22,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-12,0.034,93,1.06,0.31,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-15,0.040,93,1.05,0.17,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
-2011-06-17,0.045,4.9,2.43,0.044,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,6.7,4.09,0.063,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,8.4,5.535,0.057,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,13.5,6.97,0.074,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,16.0,6.79,0.073,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,20.5,6.5,0.2,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,25.0,5.13,0.16,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,29.0,4.6,0.14,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-17,0.045,36.0,3.47,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,1.4,0.13,,1,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,1.8,0.12,,1,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,2.5,0.54,0.079,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,3.5,1.4,0.055,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,4.9,3.15,0.043,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,6.7,4.8,0.055,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,8.4,5.87,0.06,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,13.5,5.94,0.064,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,16.0,5.313,0.057,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,20.5,4.56,0.14,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,25.0,3.61,0.12,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,29.0,3.117,0.097,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-21,0.056,36.0,2.19,0.074,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,1.4,0.243,0.079,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,1.8,0.8,0.066,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,2.5,1.626,0.07,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,3.5,2.92,0.061,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,4.9,4.92,0.063,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,6.7,5.98,0.07,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,8.4,6.935,0.071,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,13.5,5.574,0.08,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,16.0,4.744,0.096,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,20.5,3.7,0.13,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,25.0,2.88,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,29.0,2.349,0.077,0,EVLA,Krauss+2012 Tab.1-2,
-2011-06-26,0.070,36.0,1.644,0.064,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,1.4,0.331,0.072,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,1.8,1.236,0.067,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,2.5,2.982,0.073,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,3.5,4.908,0.072,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,4.9,6.871,0.091,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,6.7,7.222,0.078,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,8.4,6.82,0.071,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,13.5,4.334,0.068,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,16.0,3.917,0.073,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,20.5,2.92,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,25.0,2.53,0.1,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,29.0,2.063,0.073,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-06,0.097,36.0,1.772,0.074,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,1.4,0.719,0.074,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,1.8,1.858,0.069,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,2.5,4.092,0.083,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,3.5,6.188,0.08,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,4.9,7.836,0.086,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,6.7,6.987,0.077,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,8.4,6.082,0.064,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,13.5,3.79,0.063,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,16.0,2.96,0.067,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,20.5,2.493,0.097,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,25.0,1.819,0.08,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,29.0,1.549,0.053,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-16,0.124,36.0,1.159,0.051,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,1.4,2.47,0.12,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,1.8,3.31,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,2.5,5.84,0.15,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,3.5,7.33,0.14,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,4.9,7.47,0.12,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,6.7,6.11,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,8.4,5.097,0.057,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,13.5,2.83,0.14,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,16.0,2.32,0.14,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,20.5,2.35,0.15,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,25.0,1.53,0.16,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,29.0,1.32,0.15,0,EVLA,Krauss+2012 Tab.1-2,
-2011-07-29,0.159,36.0,0.69,,1,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,1.4,3.45,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,1.8,5,0.12,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,2.5,7.02,0.17,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,3.5,6.98,0.13,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,4.9,4.884,0.073,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,6.7,3.941,0.061,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,8.4,2.891,0.043,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,13.5,1.627,0.064,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,16.0,1.321,0.072,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,20.5,1.28,0.15,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,25.0,0.71,0.1,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,29.0,0.6,0.11,0,EVLA,Krauss+2012 Tab.1-2,
-2011-09-01,0.254,36.0,0.42,,1,EVLA,Krauss+2012 Tab.1-2,
-2011-09-02,0.255,0.607,0.36,0.08,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2011-10-20,0.386,0.607,1.27,0.09,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2011-10-27,0.405,1.276,4.71,0.04,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2011-10-31,0.416,0.323,0.6,,1,GMRT,Yadav+2016 Tab.1,err=image rms
-2011-11-07,0.435,1.658,4.306,0.024,0,EVN,Rampadarath+2015,18cm VLBI; unresolved
-2011-11-30,0.501,20.5,0.722,0.072,0,EVLA,Bietenholz+2012,
-2011-11-30,0.501,25.0,0.551,0.055,0,EVLA,Bietenholz+2012,
-2012-01-15,0.624,0.323,1.17,0.19,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-01-16,0.627,0.599,3.12,0.08,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-01-16,0.627,1.277,5.9,0.03,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-05-09,0.939,1.386,4.86,0.05,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-05-16,0.958,0.608,4.53,0.09,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-06-15,1.043,33.0,0.15,,1,VLA,Linden+2020 via Dage+2025,Ka-band 11B-032/13A-129; epoch UNCERTAIN 2011-2013
-2012-07-20,1.136,0.323,3.61,0.25,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-07-21,1.139,0.607,4.24,0.07,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-07-26,1.153,1.387,3.6,0.05,0,GMRT,Yadav+2016 Tab.1,err=image rms
-2012-08-01,1.172,8.5,0.88,0.06,0,VLA,de Witt+2016,
-2012-08-01,1.172,8.55,0.778,0.024,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
-2012-08-01,1.172,9.56,0.663,0.023,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
-2012-08-01,1.172,13.5,0.507,0.017,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
-2012-08-01,1.172,14.5,0.466,0.017,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
-2013-12-15,2.541,3.0,1.54,,0,VLA,Linden+2020 via Dage+2025,S-band 13B-215; epoch approx (2013 B-config cycle)
-2014-01-31,2.669,4.615,1.099,0.043,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,4.871,0.949,0.029,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,5.127,0.925,0.03,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,5.383,0.926,0.042,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,6.715,0.731,0.034,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,6.971,0.754,0.026,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,7.227,0.679,0.029,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.669,7.483,0.731,0.046,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
-2014-01-31,2.672,7.1,0.66,0.035,0,VLA,de Witt+2016,confirmed by Venkattu+2023 reanalysis
-2014-09-10,3.277,0.145,0.97,0.14,0,LOFAR-ILT,Venkattu+2023,sub-arcsec ILT; LoTSS 6arcsec value 5.2+-0.9 contaminated by diffuse emission
-2014-10-18,3.381,4.415,0.866,0.106,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,4.671,0.869,0.083,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,4.927,0.762,0.074,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,5.183,0.703,0.073,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,7.015,0.507,0.054,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,7.271,0.524,0.048,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,7.527,0.703,0.051,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,7.783,0.515,0.05,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,19.315,0.13,0.02,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,21.997,0.116,0.025,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-10-18,3.381,24.681,0.094,0.023,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
-2014-11-15,3.461,15.0,0.17,,0,VLA,Linden+2020 via Dage+2025,Ku-band Nov 2014; day approx
-2016-01-08,4.605,0.325,5.2,0.5,0,GMRT,Venkattu+2023 (S.Roy priv.comm.),
-2023-06-15,12.041,10.0,0.0507,0.0074,0,VLA,Dage+2025 (arXiv:2507.23332),A-config 23A-104 Jun-Jul 2023; exact date approx; age ~12.0 yr
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn2011dh-001,2011-06-04,0.010,22.5,2.68,0.1,0,EVLA,Soderberg+2012 Tab.4,orig. Horesh+2011 ATel
+sn2011dh-002,2011-06-04,0.010,107,4.5,0.3,0,CARMA,Soderberg+2012 Tab.4,
+sn2011dh-003,2011-06-04,0.010,230,3.5,,1,CARMA,Soderberg+2012 Tab.4,
+sn2011dh-004,2011-06-04,0.010,230,3.6,0.9,0,SMA,Soderberg+2012 Tab.4,
+sn2011dh-005,2011-06-04,0.010,4.8,0.17,,1,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-006,2011-06-04,0.010,7.4,0.203,0.036,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-007,2011-06-04,0.010,22.5,2.6,0.07,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-008,2011-06-04,0.010,43.2,6.95,0.17,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-009,2011-06-04,0.010,107,4.55,0.33,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-010,2011-06-04,0.010,230,3,,1,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-011,2011-06-05,0.012,8.5,0.455,0.046,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-012,2011-06-05,0.013,22.5,3.95,0.07,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-013,2011-06-05,0.013,43.2,6.47,0.14,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-014,2011-06-05,0.013,107,3.66,0.35,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-015,2011-06-06,0.018,93,2.52,0.27,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-016,2011-06-07,0.018,8.5,1.06,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-017,2011-06-07,0.018,43.2,6.42,0.17,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-018,2011-06-07,0.018,22.5,6.89,0.06,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-019,2011-06-08,0.023,93,1.84,0.31,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-020,2011-06-09,0.023,22.5,7.46,0.04,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-021,2011-06-09,0.023,8.5,1.58,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-022,2011-06-09,0.023,5.0,0.42,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-023,2011-06-09,0.024,33.6,7.49,0.06,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-024,2011-06-10,0.029,93,1.61,0.3,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-025,2011-06-11,0.029,43.2,3.19,0.15,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-026,2011-06-11,0.029,22.5,8.17,0.05,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-027,2011-06-11,0.031,8.5,3.15,0.06,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-028,2011-06-12,0.032,5.0,1.22,0.03,0,EVLA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-029,2011-06-12,0.034,93,1.06,0.31,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-030,2011-06-15,0.040,93,1.05,0.17,0,CARMA,Horesh+2013 Tab.1,err=rms only; add 5%(<20GHz)/10%(>20GHz) sys
+sn2011dh-031,2011-06-17,0.045,4.9,2.43,0.044,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-032,2011-06-17,0.045,6.7,4.09,0.063,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-033,2011-06-17,0.045,8.4,5.535,0.057,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-034,2011-06-17,0.045,13.5,6.97,0.074,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-035,2011-06-17,0.045,16.0,6.79,0.073,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-036,2011-06-17,0.045,20.5,6.5,0.2,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-037,2011-06-17,0.045,25.0,5.13,0.16,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-038,2011-06-17,0.045,29.0,4.6,0.14,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-039,2011-06-17,0.045,36.0,3.47,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-040,2011-06-21,0.056,1.4,0.13,,1,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-041,2011-06-21,0.056,1.8,0.12,,1,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-042,2011-06-21,0.056,2.5,0.54,0.079,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-043,2011-06-21,0.056,3.5,1.4,0.055,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-044,2011-06-21,0.056,4.9,3.15,0.043,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-045,2011-06-21,0.056,6.7,4.8,0.055,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-046,2011-06-21,0.056,8.4,5.87,0.06,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-047,2011-06-21,0.056,13.5,5.94,0.064,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-048,2011-06-21,0.056,16.0,5.313,0.057,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-049,2011-06-21,0.056,20.5,4.56,0.14,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-050,2011-06-21,0.056,25.0,3.61,0.12,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-051,2011-06-21,0.056,29.0,3.117,0.097,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-052,2011-06-21,0.056,36.0,2.19,0.074,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-053,2011-06-26,0.070,1.4,0.243,0.079,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-054,2011-06-26,0.070,1.8,0.8,0.066,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-055,2011-06-26,0.070,2.5,1.626,0.07,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-056,2011-06-26,0.070,3.5,2.92,0.061,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-057,2011-06-26,0.070,4.9,4.92,0.063,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-058,2011-06-26,0.070,6.7,5.98,0.07,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-059,2011-06-26,0.070,8.4,6.935,0.071,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-060,2011-06-26,0.070,13.5,5.574,0.08,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-061,2011-06-26,0.070,16.0,4.744,0.096,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-062,2011-06-26,0.070,20.5,3.7,0.13,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-063,2011-06-26,0.070,25.0,2.88,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-064,2011-06-26,0.070,29.0,2.349,0.077,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-065,2011-06-26,0.070,36.0,1.644,0.064,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-066,2011-07-06,0.097,1.4,0.331,0.072,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-067,2011-07-06,0.097,1.8,1.236,0.067,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-068,2011-07-06,0.097,2.5,2.982,0.073,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-069,2011-07-06,0.097,3.5,4.908,0.072,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-070,2011-07-06,0.097,4.9,6.871,0.091,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-071,2011-07-06,0.097,6.7,7.222,0.078,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-072,2011-07-06,0.097,8.4,6.82,0.071,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-073,2011-07-06,0.097,13.5,4.334,0.068,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-074,2011-07-06,0.097,16.0,3.917,0.073,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-075,2011-07-06,0.097,20.5,2.92,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-076,2011-07-06,0.097,25.0,2.53,0.1,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-077,2011-07-06,0.097,29.0,2.063,0.073,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-078,2011-07-06,0.097,36.0,1.772,0.074,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-079,2011-07-16,0.124,1.4,0.719,0.074,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-080,2011-07-16,0.124,1.8,1.858,0.069,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-081,2011-07-16,0.124,2.5,4.092,0.083,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-082,2011-07-16,0.124,3.5,6.188,0.08,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-083,2011-07-16,0.124,4.9,7.836,0.086,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-084,2011-07-16,0.124,6.7,6.987,0.077,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-085,2011-07-16,0.124,8.4,6.082,0.064,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-086,2011-07-16,0.124,13.5,3.79,0.063,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-087,2011-07-16,0.124,16.0,2.96,0.067,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-088,2011-07-16,0.124,20.5,2.493,0.097,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-089,2011-07-16,0.124,25.0,1.819,0.08,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-090,2011-07-16,0.124,29.0,1.549,0.053,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-091,2011-07-16,0.124,36.0,1.159,0.051,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-092,2011-07-29,0.159,1.4,2.47,0.12,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-093,2011-07-29,0.159,1.8,3.31,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-094,2011-07-29,0.159,2.5,5.84,0.15,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-095,2011-07-29,0.159,3.5,7.33,0.14,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-096,2011-07-29,0.159,4.9,7.47,0.12,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-097,2011-07-29,0.159,6.7,6.11,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-098,2011-07-29,0.159,8.4,5.097,0.057,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-099,2011-07-29,0.159,13.5,2.83,0.14,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-100,2011-07-29,0.159,16.0,2.32,0.14,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-101,2011-07-29,0.159,20.5,2.35,0.15,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-102,2011-07-29,0.159,25.0,1.53,0.16,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-103,2011-07-29,0.159,29.0,1.32,0.15,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-104,2011-07-29,0.159,36.0,0.69,,1,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-105,2011-09-01,0.254,1.4,3.45,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-106,2011-09-01,0.254,1.8,5,0.12,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-107,2011-09-01,0.254,2.5,7.02,0.17,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-108,2011-09-01,0.254,3.5,6.98,0.13,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-109,2011-09-01,0.254,4.9,4.884,0.073,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-110,2011-09-01,0.254,6.7,3.941,0.061,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-111,2011-09-01,0.254,8.4,2.891,0.043,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-112,2011-09-01,0.254,13.5,1.627,0.064,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-113,2011-09-01,0.254,16.0,1.321,0.072,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-114,2011-09-01,0.254,20.5,1.28,0.15,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-115,2011-09-01,0.254,25.0,0.71,0.1,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-116,2011-09-01,0.254,29.0,0.6,0.11,0,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-117,2011-09-01,0.254,36.0,0.42,,1,EVLA,Krauss+2012 Tab.1-2,
+sn2011dh-118,2011-09-02,0.255,0.607,0.36,0.08,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-119,2011-10-20,0.386,0.607,1.27,0.09,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-120,2011-10-27,0.405,1.276,4.71,0.04,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-121,2011-10-31,0.416,0.323,0.6,,1,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-122,2011-11-07,0.435,1.658,4.306,0.024,0,EVN,Rampadarath+2015,18cm VLBI; unresolved
+sn2011dh-123,2011-11-30,0.501,20.5,0.722,0.072,0,EVLA,Bietenholz+2012,
+sn2011dh-124,2011-11-30,0.501,25.0,0.551,0.055,0,EVLA,Bietenholz+2012,
+sn2011dh-125,2012-01-15,0.624,0.323,1.17,0.19,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-126,2012-01-16,0.627,0.599,3.12,0.08,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-127,2012-01-16,0.627,1.277,5.9,0.03,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-128,2012-05-09,0.939,1.386,4.86,0.05,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-129,2012-05-16,0.958,0.608,4.53,0.09,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-130,2012-06-15,1.043,33.0,0.15,,1,VLA,Linden+2020 via Dage+2025,Ka-band 11B-032/13A-129; epoch UNCERTAIN 2011-2013
+sn2011dh-131,2012-07-20,1.136,0.323,3.61,0.25,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-132,2012-07-21,1.139,0.607,4.24,0.07,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-133,2012-07-26,1.153,1.387,3.6,0.05,0,GMRT,Yadav+2016 Tab.1,err=image rms
+sn2011dh-134,2012-08-01,1.172,8.5,0.88,0.06,0,VLA,de Witt+2016,
+sn2011dh-135,2012-08-01,1.172,8.55,0.778,0.024,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
+sn2011dh-136,2012-08-01,1.172,9.56,0.663,0.023,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
+sn2011dh-137,2012-08-01,1.172,13.5,0.507,0.017,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
+sn2011dh-138,2012-08-01,1.172,14.5,0.466,0.017,0,VLA,Kundu+2019 Tab.1,day-976/1236 fluxes in this ref are corrupted; use Venkattu+2023
+sn2011dh-139,2013-12-15,2.541,3.0,1.54,,0,VLA,Linden+2020 via Dage+2025,S-band 13B-215; epoch approx (2013 B-config cycle)
+sn2011dh-140,2014-01-31,2.669,4.615,1.099,0.043,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-141,2014-01-31,2.669,4.871,0.949,0.029,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-142,2014-01-31,2.669,5.127,0.925,0.03,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-143,2014-01-31,2.669,5.383,0.926,0.042,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-144,2014-01-31,2.669,6.715,0.731,0.034,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-145,2014-01-31,2.669,6.971,0.754,0.026,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-146,2014-01-31,2.669,7.227,0.679,0.029,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-147,2014-01-31,2.669,7.483,0.731,0.046,0,VLA,Venkattu+2023 Tab.4,reanalysis of 13A-370
+sn2011dh-148,2014-01-31,2.672,7.1,0.66,0.035,0,VLA,de Witt+2016,confirmed by Venkattu+2023 reanalysis
+sn2011dh-149,2014-09-10,3.277,0.145,0.97,0.14,0,LOFAR-ILT,Venkattu+2023,sub-arcsec ILT; LoTSS 6arcsec value 5.2+-0.9 contaminated by diffuse emission
+sn2011dh-150,2014-10-18,3.381,4.415,0.866,0.106,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-151,2014-10-18,3.381,4.671,0.869,0.083,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-152,2014-10-18,3.381,4.927,0.762,0.074,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-153,2014-10-18,3.381,5.183,0.703,0.073,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-154,2014-10-18,3.381,7.015,0.507,0.054,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-155,2014-10-18,3.381,7.271,0.524,0.048,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-156,2014-10-18,3.381,7.527,0.703,0.051,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-157,2014-10-18,3.381,7.783,0.515,0.05,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-158,2014-10-18,3.381,19.315,0.13,0.02,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-159,2014-10-18,3.381,21.997,0.116,0.025,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-160,2014-10-18,3.381,24.681,0.094,0.023,0,VLA,Venkattu+2023 Tab.4,reanalysis of 14B-479
+sn2011dh-161,2014-11-15,3.461,15.0,0.17,,0,VLA,Linden+2020 via Dage+2025,Ku-band Nov 2014; day approx
+sn2011dh-162,2016-01-08,4.605,0.325,5.2,0.5,0,GMRT,Venkattu+2023 (S.Roy priv.comm.),
+sn2011dh-163,2023-06-15,12.041,10.0,0.0507,0.0074,0,VLA,Dage+2025 (arXiv:2507.23332),A-config 23A-104 Jun-Jul 2023; exact date approx; age ~12.0 yr

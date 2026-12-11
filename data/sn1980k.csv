@@ -1,141 +1,141 @@
-date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
-1980-11-03,0.0164,4.885,0.0,0.1,1,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),published as 0+/-0.1 (nondetection); Montes+1998 reinterpret as <0.300 (3sig)
-1980-11-03,0.0164,4.885,0.3,0.1,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),originally 0+/-0.1 in W86; reinterpreted 3sig limit
-1980-12-04,0.1013,4.885,0.7,0.14,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-01-06,0.1916,4.885,1.8,0.16,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-01-12,0.2081,4.885,2.07,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-02-04,0.271,1.465,0.03,0.12,1,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),published as 0.03+/-0.12 (nondetection)
-1981-02-04,0.271,1.465,0.36,0.12,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),originally 0.03+/-0.12 in W86; reinterpreted 3sig limit
-1981-02-04,0.271,4.885,1.97,0.15,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-02-05,0.2738,10.7,2.2,0.5,0,Effelsberg-100m,Weiler+1986 ApJ 301 790 (Table 5),2.8 cm; orig. Sieber 1981
-1981-02-21,0.3176,1.465,0.3,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+1.79+/-0.55 (S~nu^+a)
-1981-02-21,0.3176,4.885,2.6,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-02-28,0.3368,1.465,0.5,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+1.23+/-0.34 (S~nu^+a)
-1981-02-28,0.3368,4.885,2.2,0.21,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-03-09,0.3614,1.465,0.5,0.3,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+1.37+/-0.49 (S~nu^+a)
-1981-03-09,0.3614,4.885,2.63,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-03-09,0.3614,14.94,4.9,1.4,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-03-23,0.3997,1.465,1.3,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.55+/-0.13 (S~nu^+a)
-1981-03-23,0.3997,4.885,2.55,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-04-16,0.4654,1.465,1.9,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.17+/-0.09 (S~nu^+a)
-1981-04-16,0.4654,4.885,2.34,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1981-05-08,0.5257,1.465,2.0,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.11+/-0.13 (S~nu^+a)
-1981-05-08,0.5257,4.885,2.3,0.16,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1981-06-13,0.6242,1.465,1.7,0.2,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.13+/-0.10 (S~nu^+a)
-1981-06-13,0.6242,4.885,2.01,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1981-07-22,0.731,1.465,2.2,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.22+/-0.12 (S~nu^+a)
-1981-07-22,0.731,4.885,1.67,0.11,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1981-08-14,0.794,1.465,2.0,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1981-08-28,0.8323,1.465,2.0,0.4,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.10+/-0.18 (S~nu^+a)
-1981-08-28,0.8323,4.885,1.76,0.16,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1981-09-15,0.8816,4.885,1.53,0.11,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1981-10-18,0.9719,1.465,1.1,0.4,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.25+/-0.31 (S~nu^+a)
-1981-10-18,0.9719,4.885,1.5,0.15,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1981-11-12,1.0404,1.465,2.0,0.4,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.08+/-0.17 (S~nu^+a)
-1981-11-12,1.0404,4.885,1.8,0.11,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1981-12-18,1.1389,14.94,0.7,0.5,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1981-12-22,1.1499,1.465,1.5,0.5,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.25+/-0.28 (S~nu^+a)
-1981-12-22,1.1499,4.885,1.1,0.1,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1982-01-02,1.18,1.465,2.2,0.4,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.21+/-0.17 (S~nu^+a)
-1982-01-02,1.18,4.885,1.7,0.2,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1982-02-09,1.2841,1.465,2.1,0.3,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.55+/-0.15 (S~nu^+a)
-1982-02-09,1.2841,4.885,1.07,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1982-03-23,1.399,1.465,1.5,0.3,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.25+/-0.18 (S~nu^+a)
-1982-03-23,1.399,4.885,1.1,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1982-04-25,1.4894,1.465,2.2,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.65+/-0.11 (S~nu^+a)
-1982-04-25,1.4894,4.885,1.0,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1982-05-20,1.5578,1.465,2.16,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.63+/-0.10 (S~nu^+a)
-1982-05-20,1.5578,4.885,1.0,0.08,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1982-06-16,1.6318,1.465,2.12,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.58+/-0.10 (S~nu^+a)
-1982-06-16,1.6318,4.885,1.05,0.08,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1982-07-12,1.7029,1.465,2.11,0.2,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.57+/-0.09 (S~nu^+a)
-1982-07-12,1.7029,4.885,1.05,0.06,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),
-1982-08-24,1.8207,4.885,0.79,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1982-09-23,1.9028,1.465,2.36,0.2,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.71+/-0.08 (S~nu^+a)
-1982-09-23,1.9028,4.885,1.0,0.06,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1982-09-29,1.9192,14.94,0.5,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1982-10-25,1.9904,1.465,1.3,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.71+/-0.21 (S~nu^+a)
-1982-10-25,1.9904,4.885,0.55,0.07,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1982-11-22,2.0671,1.465,2.0,0.7,1,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
-1982-11-22,2.0671,1.465,0.21,0.07,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
-1982-11-22,2.0671,4.885,1.0,0.06,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1982-12-30,2.1711,1.465,2.0,0.7,1,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
-1982-12-30,2.1711,1.465,0.21,0.07,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
-1982-12-30,2.1711,4.885,0.75,0.1,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1983-01-20,2.2286,1.465,2.0,0.7,1,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
-1983-01-20,2.2286,1.465,0.21,0.07,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
-1983-01-20,2.2286,4.885,1.6,0.6,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1983-02-18,2.308,1.465,2.0,0.7,1,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
-1983-02-18,2.308,1.465,0.21,0.07,1,VLA-C,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
-1983-02-18,2.308,4.885,0.74,0.1,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1983-03-14,2.3737,14.94,0.6,,1,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),2cm 3sigma upper limit <0.6
-1983-03-18,2.3847,4.885,1.0,0.2,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1983-04-02,2.4257,1.465,1.2,0.5,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),composite map of 1983 Mar 18 + Apr 2 + May 5 sessions; a20_6=-0.2+/-0.4 (S~nu^+a)
-1983-04-02,2.4257,4.885,0.89,0.17,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1983-05-05,2.5161,4.885,1.09,0.13,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1983-06-17,2.6338,4.885,1.0,0.2,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1983-07-25,2.7379,4.885,1.0,0.2,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1983-08-14,2.7926,1.465,1.7,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.93+/-0.18 (S~nu^+a)
-1983-08-14,2.7926,4.885,0.55,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1983-09-11,2.8693,1.465,1.6,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.66+/-0.15 (S~nu^+a)
-1983-09-11,2.8693,4.885,0.72,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1983-11-10,3.0335,1.465,1.0,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.25+/-0.20 (S~nu^+a)
-1983-11-10,3.0335,4.885,0.74,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
-1983-12-19,3.1403,1.465,2.2,0.4,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.83+/-0.18 (S~nu^+a)
-1983-12-19,3.1403,4.885,0.8,0.1,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),
-1984-01-09,3.1978,1.465,2.0,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.66+/-0.15 (S~nu^+a)
-1984-01-09,3.1978,4.885,0.9,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1984-02-19,3.3101,1.465,1.2,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
-1984-03-07,3.3566,1.465,1.4,0.2,0,VLA-B/C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.40+/-0.15 (S~nu^+a)
-1984-03-07,3.3566,4.885,0.86,0.1,0,VLA-B/C,Weiler+1986 ApJ 301 790 (Table 5),
-1984-03-08,3.3593,14.94,0.21,,1,VLA-B/C,Weiler+1986 ApJ 301 790 (Table 5),2cm 3sigma upper limit <0.21
-1984-05-11,3.5346,1.465,2.0,0.2,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.72+/-0.12 (S~nu^+a)
-1984-05-11,3.5346,4.885,0.84,0.1,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
-1984-08-06,3.7728,4.885,0.55,0.1,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
-1984-11-21,4.0657,1.49,1.21,0.17,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.64+/-0.20 (S~nu^+a)
-1984-11-21,4.0657,4.86,0.57,0.1,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
-1985-03-21,4.3943,1.49,1.14,0.22,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.68+/-0.21 (S~nu^+a)
-1985-03-21,4.3943,4.86,0.51,0.08,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),
-1985-07-05,4.6845,1.49,0.95,0.21,0,VLA-B/C,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.31+/-0.22 (S~nu^+a)
-1985-07-05,4.6845,4.86,0.66,0.1,0,VLA-B/C,Weiler+1992 ApJ 398 248 (Table 3),
-1985-09-23,4.9035,1.49,0.83,,1,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
-1985-09-23,4.9035,4.86,0.55,0.08,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),
-1985-12-22,5.1499,4.86,0.53,0.08,0,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),
-1986-03-27,5.41,1.49,1.16,0.13,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.97+/-0.19 (S~nu^+a)
-1986-03-27,5.41,4.86,0.37,0.07,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
-1986-06-11,5.6181,1.49,0.79,0.18,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.51+/-0.28 (S~nu^+a)
-1986-06-11,5.6181,4.86,0.43,0.1,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),
-1986-12-23,6.152,4.86,0.42,0.15,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),
-1986-12-23,6.152,4.885,0.45,0.15,1,VLA-C,Montes+1998 ApJ 506 874 (Table 2),originally 0.42+/-0.15 in W86; reinterpreted 3sig limit
-1987-03-16,6.3792,4.86,0.29,0.12,0,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),
-1987-03-16,6.3792,4.885,0.36,0.12,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),originally 0.29+/-0.12 in W86; reinterpreted 3sig limit
-1987-06-25,6.6557,1.49,0.5,0.14,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.35+/-0.29 (S~nu^+a)
-1987-06-25,6.6557,4.86,0.33,0.06,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
-1987-09-09,6.8638,1.49,0.6,0.16,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.71+/-0.35 (S~nu^+a)
-1987-09-09,6.8638,4.86,0.26,0.08,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
-1987-12-20,7.1431,1.49,0.75,0.23,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.60+/-0.37 (S~nu^+a)
-1987-12-20,7.1431,4.86,0.37,0.11,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),
-1988-09-16,7.885,4.86,0.44,0.13,0,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),
-1988-12-23,8.1533,1.49,0.44,0.11,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.38+/-0.28 (S~nu^+a)
-1988-12-23,8.1533,4.86,0.28,0.06,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
-1989-04-24,8.4873,1.49,0.59,0.17,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.69+/-0.32 (S~nu^+a)
-1989-04-24,8.4873,4.86,0.26,0.06,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),
-1989-07-23,8.7337,1.49,1.2,,1,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
-1989-07-23,8.7337,4.86,0.34,0.08,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),
-1989-12-23,9.1526,4.86,0.42,,1,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
-1990-02-15,9.3005,4.86,0.24,0.05,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),superseded by Montes+1998: <0.222 (3sig)
-1990-02-15,9.3005,4.885,0.222,0.074,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),remeasured; supersedes Weiler+1992 value 0.24+/-0.05
-1990-05-29,9.5825,4.86,0.25,0.07,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),superseded by Montes+1998: <0.180 (3sig)
-1990-05-29,9.5825,4.885,0.18,0.06,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),remeasured; supersedes Weiler+1992 value 0.25+/-0.07
-1990-08-27,9.8289,4.86,0.15,,1,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit; superseded by Montes+1998: <0.195 (3sig)
-1990-08-27,9.8289,4.885,0.195,0.065,1,VLA-B,Montes+1998 ApJ 506 874 (Table 2),remeasured; supersedes Weiler+1992 limit <0.15
-1990-12-09,10.1136,1.49,1.26,,1,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
-1990-12-09,10.1136,4.86,0.28,0.09,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),superseded by Montes+1998: 0.181+/-0.043
-1990-12-09,10.1136,4.885,0.181,0.043,0,VLA-C,Montes+1998 ApJ 506 874 (Table 2),remeasured detection; supersedes Weiler+1992 value 0.28+/-0.09
-1994-04-01,13.4237,1.45,0.2,0.041,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),from Lacey 1997 / Lacey+1997
-1994-04-10,13.4483,1.425,0.139,0.041,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
-1994-04-10,13.4483,4.86,0.104,0.033,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
-1994-06-16,13.6318,4.86,0.21,0.07,1,VLA-B,Montes+1998 ApJ 506 874 (Table 2),3sig limit; from Lacey 1997
-1995-06-22,14.6475,1.425,0.19,0.031,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
-1996-10-13,15.9589,1.425,0.171,0.028,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
-1996-10-14,15.9617,4.86,0.105,0.017,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn1980k-001,1980-11-03,0.0164,4.885,0.0,0.1,1,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),published as 0+/-0.1 (nondetection); Montes+1998 reinterpret as <0.300 (3sig)
+sn1980k-002,1980-11-03,0.0164,4.885,0.3,0.1,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),originally 0+/-0.1 in W86; reinterpreted 3sig limit
+sn1980k-003,1980-12-04,0.1013,4.885,0.7,0.14,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-004,1981-01-06,0.1916,4.885,1.8,0.16,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-005,1981-01-12,0.2081,4.885,2.07,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-006,1981-02-04,0.271,1.465,0.03,0.12,1,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),published as 0.03+/-0.12 (nondetection)
+sn1980k-007,1981-02-04,0.271,1.465,0.36,0.12,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),originally 0.03+/-0.12 in W86; reinterpreted 3sig limit
+sn1980k-008,1981-02-04,0.271,4.885,1.97,0.15,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-009,1981-02-05,0.2738,10.7,2.2,0.5,0,Effelsberg-100m,Weiler+1986 ApJ 301 790 (Table 5),2.8 cm; orig. Sieber 1981
+sn1980k-010,1981-02-21,0.3176,1.465,0.3,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+1.79+/-0.55 (S~nu^+a)
+sn1980k-011,1981-02-21,0.3176,4.885,2.6,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-012,1981-02-28,0.3368,1.465,0.5,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+1.23+/-0.34 (S~nu^+a)
+sn1980k-013,1981-02-28,0.3368,4.885,2.2,0.21,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-014,1981-03-09,0.3614,1.465,0.5,0.3,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+1.37+/-0.49 (S~nu^+a)
+sn1980k-015,1981-03-09,0.3614,4.885,2.63,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-016,1981-03-09,0.3614,14.94,4.9,1.4,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-017,1981-03-23,0.3997,1.465,1.3,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.55+/-0.13 (S~nu^+a)
+sn1980k-018,1981-03-23,0.3997,4.885,2.55,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-019,1981-04-16,0.4654,1.465,1.9,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.17+/-0.09 (S~nu^+a)
+sn1980k-020,1981-04-16,0.4654,4.885,2.34,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-021,1981-05-08,0.5257,1.465,2.0,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.11+/-0.13 (S~nu^+a)
+sn1980k-022,1981-05-08,0.5257,4.885,2.3,0.16,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-023,1981-06-13,0.6242,1.465,1.7,0.2,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.13+/-0.10 (S~nu^+a)
+sn1980k-024,1981-06-13,0.6242,4.885,2.01,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-025,1981-07-22,0.731,1.465,2.2,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.22+/-0.12 (S~nu^+a)
+sn1980k-026,1981-07-22,0.731,4.885,1.67,0.11,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-027,1981-08-14,0.794,1.465,2.0,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-028,1981-08-28,0.8323,1.465,2.0,0.4,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.10+/-0.18 (S~nu^+a)
+sn1980k-029,1981-08-28,0.8323,4.885,1.76,0.16,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-030,1981-09-15,0.8816,4.885,1.53,0.11,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-031,1981-10-18,0.9719,1.465,1.1,0.4,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=+0.25+/-0.31 (S~nu^+a)
+sn1980k-032,1981-10-18,0.9719,4.885,1.5,0.15,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-033,1981-11-12,1.0404,1.465,2.0,0.4,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.08+/-0.17 (S~nu^+a)
+sn1980k-034,1981-11-12,1.0404,4.885,1.8,0.11,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-035,1981-12-18,1.1389,14.94,0.7,0.5,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-036,1981-12-22,1.1499,1.465,1.5,0.5,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.25+/-0.28 (S~nu^+a)
+sn1980k-037,1981-12-22,1.1499,4.885,1.1,0.1,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-038,1982-01-02,1.18,1.465,2.2,0.4,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.21+/-0.17 (S~nu^+a)
+sn1980k-039,1982-01-02,1.18,4.885,1.7,0.2,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-040,1982-02-09,1.2841,1.465,2.1,0.3,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.55+/-0.15 (S~nu^+a)
+sn1980k-041,1982-02-09,1.2841,4.885,1.07,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-042,1982-03-23,1.399,1.465,1.5,0.3,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.25+/-0.18 (S~nu^+a)
+sn1980k-043,1982-03-23,1.399,4.885,1.1,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-044,1982-04-25,1.4894,1.465,2.2,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.65+/-0.11 (S~nu^+a)
+sn1980k-045,1982-04-25,1.4894,4.885,1.0,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-046,1982-05-20,1.5578,1.465,2.16,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.63+/-0.10 (S~nu^+a)
+sn1980k-047,1982-05-20,1.5578,4.885,1.0,0.08,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-048,1982-06-16,1.6318,1.465,2.12,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.58+/-0.10 (S~nu^+a)
+sn1980k-049,1982-06-16,1.6318,4.885,1.05,0.08,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-050,1982-07-12,1.7029,1.465,2.11,0.2,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.57+/-0.09 (S~nu^+a)
+sn1980k-051,1982-07-12,1.7029,4.885,1.05,0.06,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-052,1982-08-24,1.8207,4.885,0.79,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-053,1982-09-23,1.9028,1.465,2.36,0.2,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.71+/-0.08 (S~nu^+a)
+sn1980k-054,1982-09-23,1.9028,4.885,1.0,0.06,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-055,1982-09-29,1.9192,14.94,0.5,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-056,1982-10-25,1.9904,1.465,1.3,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.71+/-0.21 (S~nu^+a)
+sn1980k-057,1982-10-25,1.9904,4.885,0.55,0.07,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-058,1982-11-22,2.0671,1.465,2.0,0.7,1,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
+sn1980k-059,1982-11-22,2.0671,1.465,0.21,0.07,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
+sn1980k-060,1982-11-22,2.0671,4.885,1.0,0.06,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-061,1982-12-30,2.1711,1.465,2.0,0.7,1,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
+sn1980k-062,1982-12-30,2.1711,1.465,0.21,0.07,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
+sn1980k-063,1982-12-30,2.1711,4.885,0.75,0.1,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-064,1983-01-20,2.2286,1.465,2.0,0.7,1,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
+sn1980k-065,1983-01-20,2.2286,1.465,0.21,0.07,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
+sn1980k-066,1983-01-20,2.2286,4.885,1.6,0.6,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-067,1983-02-18,2.308,1.465,2.0,0.7,1,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),"printed as <2+/-0.7 (confusion-limited); Montes+1998 list <0.210 (3sig, sig=0.070) - factor-10 conflict, see caveats"
+sn1980k-068,1983-02-18,2.308,1.465,0.21,0.07,1,VLA-C,Montes+1998 ApJ 506 874 (Table 2),reinterpreted 3sig limit; conflicts with W86 print <2+/-0.7
+sn1980k-069,1983-02-18,2.308,4.885,0.74,0.1,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-070,1983-03-14,2.3737,14.94,0.6,,1,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),2cm 3sigma upper limit <0.6
+sn1980k-071,1983-03-18,2.3847,4.885,1.0,0.2,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-072,1983-04-02,2.4257,1.465,1.2,0.5,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),composite map of 1983 Mar 18 + Apr 2 + May 5 sessions; a20_6=-0.2+/-0.4 (S~nu^+a)
+sn1980k-073,1983-04-02,2.4257,4.885,0.89,0.17,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-074,1983-05-05,2.5161,4.885,1.09,0.13,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-075,1983-06-17,2.6338,4.885,1.0,0.2,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-076,1983-07-25,2.7379,4.885,1.0,0.2,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-077,1983-08-14,2.7926,1.465,1.7,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.93+/-0.18 (S~nu^+a)
+sn1980k-078,1983-08-14,2.7926,4.885,0.55,0.12,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-079,1983-09-11,2.8693,1.465,1.6,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.66+/-0.15 (S~nu^+a)
+sn1980k-080,1983-09-11,2.8693,4.885,0.72,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-081,1983-11-10,3.0335,1.465,1.0,0.2,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.25+/-0.20 (S~nu^+a)
+sn1980k-082,1983-11-10,3.0335,4.885,0.74,0.1,0,VLA-A,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-083,1983-12-19,3.1403,1.465,2.2,0.4,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.83+/-0.18 (S~nu^+a)
+sn1980k-084,1983-12-19,3.1403,4.885,0.8,0.1,0,VLA-A/B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-085,1984-01-09,3.1978,1.465,2.0,0.3,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.66+/-0.15 (S~nu^+a)
+sn1980k-086,1984-01-09,3.1978,4.885,0.9,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-087,1984-02-19,3.3101,1.465,1.2,0.1,0,VLA-B,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-088,1984-03-07,3.3566,1.465,1.4,0.2,0,VLA-B/C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.40+/-0.15 (S~nu^+a)
+sn1980k-089,1984-03-07,3.3566,4.885,0.86,0.1,0,VLA-B/C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-090,1984-03-08,3.3593,14.94,0.21,,1,VLA-B/C,Weiler+1986 ApJ 301 790 (Table 5),2cm 3sigma upper limit <0.21
+sn1980k-091,1984-05-11,3.5346,1.465,2.0,0.2,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),a20_6=-0.72+/-0.12 (S~nu^+a)
+sn1980k-092,1984-05-11,3.5346,4.885,0.84,0.1,0,VLA-C,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-093,1984-08-06,3.7728,4.885,0.55,0.1,0,VLA-D,Weiler+1986 ApJ 301 790 (Table 5),
+sn1980k-094,1984-11-21,4.0657,1.49,1.21,0.17,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.64+/-0.20 (S~nu^+a)
+sn1980k-095,1984-11-21,4.0657,4.86,0.57,0.1,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-096,1985-03-21,4.3943,1.49,1.14,0.22,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.68+/-0.21 (S~nu^+a)
+sn1980k-097,1985-03-21,4.3943,4.86,0.51,0.08,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-098,1985-07-05,4.6845,1.49,0.95,0.21,0,VLA-B/C,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.31+/-0.22 (S~nu^+a)
+sn1980k-099,1985-07-05,4.6845,4.86,0.66,0.1,0,VLA-B/C,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-100,1985-09-23,4.9035,1.49,0.83,,1,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
+sn1980k-101,1985-09-23,4.9035,4.86,0.55,0.08,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-102,1985-12-22,5.1499,4.86,0.53,0.08,0,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-103,1986-03-27,5.41,1.49,1.16,0.13,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.97+/-0.19 (S~nu^+a)
+sn1980k-104,1986-03-27,5.41,4.86,0.37,0.07,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-105,1986-06-11,5.6181,1.49,0.79,0.18,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.51+/-0.28 (S~nu^+a)
+sn1980k-106,1986-06-11,5.6181,4.86,0.43,0.1,0,VLA-A/B,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-107,1986-12-23,6.152,4.86,0.42,0.15,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-108,1986-12-23,6.152,4.885,0.45,0.15,1,VLA-C,Montes+1998 ApJ 506 874 (Table 2),originally 0.42+/-0.15 in W86; reinterpreted 3sig limit
+sn1980k-109,1987-03-16,6.3792,4.86,0.29,0.12,0,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-110,1987-03-16,6.3792,4.885,0.36,0.12,1,VLA-D,Montes+1998 ApJ 506 874 (Table 2),originally 0.29+/-0.12 in W86; reinterpreted 3sig limit
+sn1980k-111,1987-06-25,6.6557,1.49,0.5,0.14,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.35+/-0.29 (S~nu^+a)
+sn1980k-112,1987-06-25,6.6557,4.86,0.33,0.06,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-113,1987-09-09,6.8638,1.49,0.6,0.16,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.71+/-0.35 (S~nu^+a)
+sn1980k-114,1987-09-09,6.8638,4.86,0.26,0.08,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-115,1987-12-20,7.1431,1.49,0.75,0.23,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.60+/-0.37 (S~nu^+a)
+sn1980k-116,1987-12-20,7.1431,4.86,0.37,0.11,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-117,1988-09-16,7.885,4.86,0.44,0.13,0,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-118,1988-12-23,8.1533,1.49,0.44,0.11,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.38+/-0.28 (S~nu^+a)
+sn1980k-119,1988-12-23,8.1533,4.86,0.28,0.06,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-120,1989-04-24,8.4873,1.49,0.59,0.17,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),a20_6=-0.69+/-0.32 (S~nu^+a)
+sn1980k-121,1989-04-24,8.4873,4.86,0.26,0.06,0,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-122,1989-07-23,8.7337,1.49,1.2,,1,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
+sn1980k-123,1989-07-23,8.7337,4.86,0.34,0.08,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),
+sn1980k-124,1989-12-23,9.1526,4.86,0.42,,1,VLA-D,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
+sn1980k-125,1990-02-15,9.3005,4.86,0.24,0.05,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),superseded by Montes+1998: <0.222 (3sig)
+sn1980k-126,1990-02-15,9.3005,4.885,0.222,0.074,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),remeasured; supersedes Weiler+1992 value 0.24+/-0.05
+sn1980k-127,1990-05-29,9.5825,4.86,0.25,0.07,0,VLA-A,Weiler+1992 ApJ 398 248 (Table 3),superseded by Montes+1998: <0.180 (3sig)
+sn1980k-128,1990-05-29,9.5825,4.885,0.18,0.06,1,VLA-A,Montes+1998 ApJ 506 874 (Table 2),remeasured; supersedes Weiler+1992 value 0.25+/-0.07
+sn1980k-129,1990-08-27,9.8289,4.86,0.15,,1,VLA-B,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit; superseded by Montes+1998: <0.195 (3sig)
+sn1980k-130,1990-08-27,9.8289,4.885,0.195,0.065,1,VLA-B,Montes+1998 ApJ 506 874 (Table 2),remeasured; supersedes Weiler+1992 limit <0.15
+sn1980k-131,1990-12-09,10.1136,1.49,1.26,,1,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),3sigma upper limit
+sn1980k-132,1990-12-09,10.1136,4.86,0.28,0.09,0,VLA-C,Weiler+1992 ApJ 398 248 (Table 3),superseded by Montes+1998: 0.181+/-0.043
+sn1980k-133,1990-12-09,10.1136,4.885,0.181,0.043,0,VLA-C,Montes+1998 ApJ 506 874 (Table 2),remeasured detection; supersedes Weiler+1992 value 0.28+/-0.09
+sn1980k-134,1994-04-01,13.4237,1.45,0.2,0.041,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),from Lacey 1997 / Lacey+1997
+sn1980k-135,1994-04-10,13.4483,1.425,0.139,0.041,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
+sn1980k-136,1994-04-10,13.4483,4.86,0.104,0.033,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
+sn1980k-137,1994-06-16,13.6318,4.86,0.21,0.07,1,VLA-B,Montes+1998 ApJ 506 874 (Table 2),3sig limit; from Lacey 1997
+sn1980k-138,1995-06-22,14.6475,1.425,0.19,0.031,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
+sn1980k-139,1996-10-13,15.9589,1.425,0.171,0.028,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),
+sn1980k-140,1996-10-14,15.9617,4.86,0.105,0.017,0,VLA-A,Montes+1998 ApJ 506 874 (Table 2),

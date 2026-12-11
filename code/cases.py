@@ -30,16 +30,25 @@ SN 1986J (t0 = 1983-03-14 = 1983.2)
 
 CASES = {
     'sn1957d': [
+        # sn1957d-014 is the Stockdale06 re-reduction of the SAME 1990 Oct 14 VLA
+        # observation as sn1957d-010 (CRB94). Until the referee round both entered
+        # the fit; the CRB94 value is kept, as the text above always intended.
         ('6cm+9GHz, 1990-2011 (CRB94/Stockdale06/Long12)',
-         dict(t_min=32.0, t_max=54.0, nu_min=4.0,
+         dict(t_min=32.0, t_max=54.0, nu_min=4.0, exclude_ids=('sn1957d-014',),
+              exclude_notes=('reduction=Maddox06', 'reduction=Russell20',
+                             'stacked', 'reduction=CB85'),
+              sources=('1994ApJ...434..128C', '2006AJ....131..889S',
+                       '2012ApJ...756...18L'))),
+        ('same, with the Stockdale06 reduction of the 1990 observation',
+         dict(t_min=32.0, t_max=54.0, nu_min=4.0, exclude_ids=('sn1957d-010',),
               exclude_notes=('reduction=Maddox06', 'reduction=Russell20',
                              'stacked', 'reduction=CB85'))),
         ('6cm+9GHz, 1984-2011 (adds the 1984 CRB94 point)',
-         dict(t_min=26.0, t_max=54.0, nu_min=4.0,
+         dict(t_min=26.0, t_max=54.0, nu_min=4.0, exclude_ids=('sn1957d-014',),
               exclude_notes=('reduction=Maddox06', 'reduction=Russell20',
                              'stacked', 'reduction=CB85'))),
         ('extended to 2017 with Russell20 peaks (methods mixed - variant)',
-         dict(t_min=32.0, t_max=60.0, nu_min=4.0,
+         dict(t_min=32.0, t_max=60.0, nu_min=4.0, exclude_ids=('sn1957d-014',),
               exclude_notes=('reduction=Maddox06', 'stacked', 'reduction=CB85',
                              'differs from Long12'))),
     ],
@@ -50,13 +59,19 @@ CASES = {
          dict(t_min=19.0, t_max=42.0,
               exclude_notes=('rms 0.02; reduction=CGS91',))),
     ],
+    # sn1986j-118 (Bietenholz+2010 Table 2, listed at 1.7 GHz) is the same
+    # 1998 Jun 5 flux as sn1986j-100 (Bietenholz+2002 Table 3, 1.67 GHz): one
+    # observation, so only the 2002 entry is kept.
     'sn1986j': [
         ('shell-dominated nu<=2 GHz, 12-29.1 yr',
-         dict(t_min=12.0, t_max=29.5, nu_max=2.0, component='total')),
+         dict(t_min=12.0, t_max=29.5, nu_max=2.0, component='total',
+              exclude_ids=('sn1986j-118',))),
         ('same, BB17 fit window 14-29.1 yr',
-         dict(t_min=14.0, t_max=29.5, nu_max=2.0, component='total')),
+         dict(t_min=14.0, t_max=29.5, nu_max=2.0, component='total',
+              exclude_ids=('sn1986j-118',))),
         ('late only, 17-29.1 yr (past any residual curvature)',
-         dict(t_min=17.0, t_max=29.5, nu_max=2.0, component='total')),
+         dict(t_min=17.0, t_max=29.5, nu_max=2.0, component='total',
+              exclude_ids=('sn1986j-118',))),
     ],
     # ---- census additions (tier-1 sample) -------------------------------
     # SN 1993J: thin everywhere by ~2.5 yr at >=1.2 GHz; achromatic break at
@@ -106,14 +121,23 @@ CASES = {
     # day 3000. Spectrum steepens above ~34 GHz (possible cooling) -> nu<=40.
     # RACS survey points are unpublished-as-photometry -> variant only.
     'sn1996cr': [
+        # The RACS catalogue rows are excluded BY SOURCE. (Until the referee
+        # round they were meant to be excluded by an 'UNPUBLISHED' note tag that
+        # these two rows do not carry, so they entered the headline fit.)
+        # sn1996cr-101/-103: two 2.1 GHz entries of 2011 May 9, both listed in
+        # Meunier+13 Table 1 -- see RACS/Meunier notes in
+        # literature/referee_checks_2026-12-10.md.
         ('post-turnover, 15.5-26.5 yr, 1.2-40 GHz (ATCA/MeerKAT)',
          dict(t_min=15.5, t_max=26.5, nu_min=1.2, nu_max=40.0,
-              exclude_notes=('UNPUBLISHED',))),
+              exclude_refs=('RACS',), sources=('Meunier2013', 'Bietenholz2022'),
+              independent=(('sn1996cr-101', 'sn1996cr-103'),))),
         ('from the turnover, 14.0-26.5 yr',
          dict(t_min=14.0, t_max=26.5, nu_min=1.2, nu_max=40.0,
-              exclude_notes=('UNPUBLISHED',))),
+              exclude_refs=('RACS',),
+              independent=(('sn1996cr-101', 'sn1996cr-103'),))),
         ('with RACS survey points (systematics caveat)',
-         dict(t_min=15.5, t_max=26.5, nu_min=1.2, nu_max=40.0)),
+         dict(t_min=15.5, t_max=26.5, nu_min=1.2, nu_max=40.0,
+              independent=(('sn1996cr-101', 'sn1996cr-103'),))),
     ],
     # SN 1979C: 20 cm thin after ~4 yr; flattening/rebrightening 12-19.5 yr
     # (CSM enhancement); renewed steep decline 22-42 yr. The claimed cooling
@@ -143,8 +167,11 @@ CASES = {
     # SN 1994I: thin at >=4.9 GHz after ~day 40; late 1.4 GHz has clumpy-CSM
     # bumps sitting above the model decline -> nu>=4.5 for the clean fit.
     'sn1994i': [
+        # sn1994i-135 (Ryle, 15.2 GHz, 1994 May 27) and sn1994i-139 (VLA,
+        # 14.9 GHz, May 28): different telescopes on different days.
         ('decline, 0.15-2.6 yr, >=4.5 GHz',
-         dict(t_min=0.15, t_max=2.6, nu_min=4.5, nu_max=40.0)),
+         dict(t_min=0.15, t_max=2.6, nu_min=4.5, nu_max=40.0,
+              independent=(('sn1994i-135', 'sn1994i-139'),))),
     ],
     # SN 2001gd: thin at >=4.9 GHz from first epoch; achromatic break at
     # day ~550 (1.5 yr), exponential-like decline after (1993J twin).
@@ -163,8 +190,13 @@ CASES = {
     # SN 2011dh: thin at >=4.9 GHz after ~day 45; survey rows with uncertain
     # epochs excluded.
     'sn2011dh': [
+        # sn2011dh-134 (de Witt+16, 8.5 GHz, 2012 Aug 1) and sn2011dh-148
+        # (de Witt+16, 7.1 GHz, 2014 Jan 31) are band-averaged fluxes of VLA
+        # observations whose sub-band fluxes (Kundu+19; Venkattu+23) are also in
+        # the table. One observation each: the sub-band rows are kept.
         ('decline, 0.15-3.5 yr, >=4.4 GHz',
          dict(t_min=0.15, t_max=3.5, nu_min=4.4, nu_max=40.0,
+              exclude_ids=('sn2011dh-134', 'sn2011dh-148'),
               exclude_notes=('epoch UNCERTAIN', 'epoch approx', 'day approx'))),
     ],
     # SN 1988Z: 20 cm FFA-suppressed until ~day 2000; all bands thin after
@@ -189,3 +221,8 @@ CASES = {
               exclude_notes=('UNPUBLISHED', 'epoch UNCERTAIN'))),
     ],
 }
+
+# Objects added in the census extension (windows and reasons in cases_extension.py).
+from cases_extension import EXTENSION  # noqa: E402
+assert not set(EXTENSION) & set(CASES)
+CASES.update(EXTENSION)

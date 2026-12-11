@@ -1,0 +1,84 @@
+obs_id,date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+sn1995n-001,1995-06-16,0.9506,8.46,3.90,0.29,0,VLA-DnA,2009ApJ...690.1839C,UT day 16.19; paper days since explosion 350.19; map rms 210 uJy
+sn1995n-002,1995-09-15,1.2018,8.46,3.98,0.30,0,VLA-BnA,2009ApJ...690.1839C,UT day 15.96; paper days since explosion 441.96; map rms 220 uJy
+sn1995n-003,1996-05-21,1.8816,1.46,4.37,0.77,0,VLA-CnD,2009ApJ...690.1839C,UT day 21.24; paper days since explosion 688.80; map rms 167 uJy
+sn1995n-004,1996-05-21,1.8815,4.86,4.69,0.12,0,VLA-CnD,2009ApJ...690.1839C,UT day 21.20; paper days since explosion 688.76; map rms 66 uJy
+sn1995n-005,1996-05-21,1.8815,8.46,4.45,0.09,0,VLA-CnD,2009ApJ...690.1839C,UT day 21.20; paper days since explosion 688.76; map rms 58 uJy
+sn1995n-006,1996-05-21,1.8816,14.96,4.15,0.35,0,VLA-CnD,2009ApJ...690.1839C,UT day 21.24; paper days since explosion 689.02; map rms 186 uJy
+sn1995n-007,1996-05-21,1.8816,22.48,3.75,0.35,0,VLA-CnD,2009ApJ...690.1839C,UT day 21.25; paper days since explosion 689.03; map rms 249 uJy
+sn1995n-008,1996-10-24,2.3100,1.46,4.26,0.19,0,VLA-A,2009ApJ...690.1839C,UT day 24.71; paper days since explosion 845.52; map rms 106 uJy
+sn1995n-009,1996-10-24,2.3100,4.86,5.46,0.12,0,VLA-A,2009ApJ...690.1839C,UT day 24.73; paper days since explosion 845.54; map rms 66 uJy
+sn1995n-010,1996-10-24,2.3100,8.46,4.13,0.12,0,VLA-A,2009ApJ...690.1839C,UT day 24.72; paper days since explosion 845.53; map rms 75 uJy
+sn1995n-011,1996-10-24,2.3101,14.96,4.17,0.39,0,VLA-A,2009ApJ...690.1839C,UT day 24.76; paper days since explosion 845.57; map rms 208 uJy
+sn1995n-012,1996-10-24,2.3101,22.48,3.55,0.55,0,VLA-A,2009ApJ...690.1839C,UT day 24.76; paper days since explosion 845.57; map rms 328 uJy
+sn1995n-013,1997-01-23,2.5588,1.46,4.57,0.30,0,VLA-BnA,2009ApJ...690.1839C,UT day 23.61; paper days since explosion 936.42; map rms 178 uJy
+sn1995n-014,1997-01-23,2.5589,4.86,5.03,0.18,0,VLA-BnA,2009ApJ...690.1839C,UT day 23.63; paper days since explosion 937.44; map rms 105 uJy
+sn1995n-015,1997-01-23,2.5589,8.46,3.74,0.16,0,VLA-BnA,2009ApJ...690.1839C,UT day 23.62; paper days since explosion 937.43; map rms 94 uJy
+sn1995n-016,1997-01-23,2.5589,14.96,2.64,0.71,0,VLA-BnA,2009ApJ...690.1839C,UT day 23.64; paper days since explosion 937.45; map rms 408 uJy
+sn1995n-017,1997-01-23,2.5589,22.48,2.46,0.82,0,VLA-BnA,2009ApJ...690.1839C,UT day 23.64; paper days since explosion 937.45; map rms 622 uJy
+sn1995n-018,1997-06-22,2.9705,1.46,4.45,0.96,0,VLA-BnC,2009ApJ...690.1839C,UT day 22.99; paper days since explosion 1087.80; map rms 170 uJy
+sn1995n-019,1997-06-23,2.9706,4.86,4.77,0.09,0,VLA-BnC,2009ApJ...690.1839C,UT day 23.02; paper days since explosion 1087.83; map rms 55 uJy
+sn1995n-020,1997-06-23,2.9706,8.46,2.80,0.04,0,VLA-BnC,2009ApJ...690.1839C,UT day 23.00; paper days since explosion 1087.81; map rms 81 uJy
+sn1995n-021,1997-06-23,2.9707,14.96,2.82,0.26,0,VLA-BnC,2009ApJ...690.1839C,UT day 23.03; paper days since explosion 1087.84; map rms 155 uJy
+sn1995n-022,1997-06-23,2.9707,22.48,1.95,0.63,0,VLA-BnC,2009ApJ...690.1839C,UT day 23.04; paper days since explosion 1087.85; map rms 320 uJy
+sn1995n-023,1998-02-10,3.6057,8.46,3.75,0.13,0,VLA-DnA,2009ApJ...690.1839C,UT day 10.00; paper days since explosion 1320.00; map rms 37 uJy
+sn1995n-024,1998-02-10,3.6057,14.96,2.94,0.32,0,VLA-DnA,2009ApJ...690.1839C,UT day 10.00; paper days since explosion 1320.00; map rms 233 uJy
+sn1995n-025,1998-02-13,3.6150,1.46,5.23,0.27,0,VLA-DnA,2009ApJ...690.1839C,UT day 13.37; paper days since explosion 1323.22; map rms 82 uJy
+sn1995n-026,1998-02-13,3.6153,4.86,3.99,0.21,0,VLA-DnA,2009ApJ...690.1839C,UT day 13.49; paper days since explosion 1323.35; map rms 71 uJy
+sn1995n-027,1998-06-10,3.9347,0.33,25.00,,1,VLA-BnA,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 10.14; paper days since explosion 1439.99; map rms 12504 uJy
+sn1995n-028,1998-06-10,3.9347,1.46,5.21,0.17,0,VLA-BnA,2009ApJ...690.1839C,UT day 10.16; paper days since explosion 1440.01; map rms 101 uJy
+sn1995n-029,1998-06-10,3.9348,4.86,4.75,0.08,0,VLA-BnA,2009ApJ...690.1839C,UT day 10.20; paper days since explosion 1440.05; map rms 44 uJy
+sn1995n-030,1998-06-10,3.9348,8.46,3.91,0.07,0,VLA-BnA,2009ApJ...690.1839C,UT day 10.17; paper days since explosion 1440.03; map rms 41 uJy
+sn1995n-031,1998-06-10,3.9348,14.96,2.96,0.26,0,VLA-BnA,2009ApJ...690.1839C,UT day 10.19; paper days since explosion 1440.04; map rms 160 uJy
+sn1995n-032,1999-06-17,4.9534,1.46,5.41,0.12,0,VLA-DnA,2009ApJ...690.1839C,UT day 17.23; paper days since explosion 1812.08; map rms 58 uJy
+sn1995n-033,1999-06-17,4.9535,4.86,3.61,0.11,0,VLA-DnA,2009ApJ...690.1839C,UT day 17.25; paper days since explosion 1812.10; map rms 66 uJy
+sn1995n-034,1999-06-17,4.9535,8.46,2.58,0.10,0,VLA-DnA,2009ApJ...690.1839C,UT day 17.26; paper days since explosion 1812.11; map rms 60 uJy
+sn1995n-035,1999-06-17,4.9535,14.96,2.2,,1,VLA-DnA,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 17.27; paper days since explosion 1812.12; map rms 195 uJy
+sn1995n-036,1999-10-01,5.2454,8.46,1.11,0.11,0,VLA-BnA,2009ApJ...690.1839C,UT day 01.89; paper days since explosion 1918.74; map rms 46 uJy
+sn1995n-037,2000-11-08,6.3491,1.42,3.87,0.50,0,GMRT,2009ApJ...690.1839C,UT day 08.00; paper days since explosion 2320.85; map rms 290 uJy
+sn1995n-038,2001-03-25,6.7242,0.61,3.26,0.27,0,GMRT,2009ApJ...690.1839C,UT day 25.00; paper days since explosion 2457.85; map rms 130 uJy
+sn1995n-039,2002-01-19,7.5473,1.46,2.37,0.32,0,VLA-D,2009ApJ...690.1839C,UT day 19.65; paper days since explosion 2758.51; map rms 91 uJy
+sn1995n-040,2002-01-19,7.5474,4.86,1.74,0.08,0,VLA-D,2009ApJ...690.1839C,UT day 19.67; paper days since explosion 2758.53; map rms 46 uJy
+sn1995n-041,2002-01-19,7.5474,8.46,1.19,0.07,0,VLA-D,2009ApJ...690.1839C,UT day 19.67; paper days since explosion 2758.53; map rms 39 uJy
+sn1995n-042,2002-04-07,7.7591,1.41,3.05,0.52,0,GMRT,2009ApJ...690.1839C,UT day 07.00; paper days since explosion 2835.86; map rms 310 uJy
+sn1995n-043,2002-05-15,7.8638,14.96,0.70,,1,VLA-A,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 15.24; paper days since explosion 2874.09; map rms 232 uJy
+sn1995n-044,2002-05-19,7.8741,0.61,2.17,0.27,0,GMRT,2009ApJ...690.1839C,UT day 19.00; paper days since explosion 2877.86; map rms 130 uJy
+sn1995n-045,2002-08-16,8.1177,0.33,4.30,,1,GMRT,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 16.00; paper days since explosion 2966.86; map rms 780 uJy
+sn1995n-046,2002-09-16,8.2026,0.61,2.53,0.72,0,GMRT,2009ApJ...690.1839C,UT day 16.00; paper days since explosion 2997.86; map rms 390 uJy
+sn1995n-047,2002-09-21,8.2163,1.41,2.21,0.30,0,GMRT,2009ApJ...690.1839C,UT day 21.00; paper days since explosion 3002.86; map rms 100 uJy
+sn1995n-048,2003-05-26,8.8934,1.46,2.14,0.18,0,VLA-A,2009ApJ...690.1839C,UT day 26.30; paper days since explosion 3250.15; map rms 97 uJy
+sn1995n-049,2003-05-26,8.8934,4.86,1.17,0.08,0,VLA-A,2009ApJ...690.1839C,UT day 26.31; paper days since explosion 3250.16; map rms 51 uJy
+sn1995n-050,2003-05-28,8.8986,8.46,0.64,0.14,0,VLA-A,2009ApJ...690.1839C,UT day 28.22; paper days since explosion 3252.09; map rms 44 uJy
+sn1995n-051,2003-05-28,8.8987,14.96,0.50,,1,VLA-A,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 28.24; paper days since explosion 3252.11; map rms 166 uJy
+sn1995n-052,2003-06-13,8.9418,1.30,1.66,0.47,0,GMRT,2009ApJ...690.1839C,UT day 13.00; paper days since explosion 3267.87; map rms 380 uJy
+sn1995n-053,2003-06-16,8.9500,0.24,5.00,,1,GMRT,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 16.00; paper days since explosion 3270.87; map rms 3030 uJy
+sn1995n-054,2003-06-16,8.9500,0.61,2.29,0.39,0,GMRT,2009ApJ...690.1839C,UT day 16.00; paper days since explosion 3270.87; map rms 190 uJy
+sn1995n-055,2004-01-29,9.5728,1.46,1.53,0.20,0,VLA-BnC,2009ApJ...690.1839C,UT day 29.48; paper days since explosion 3498.23; map rms 115 uJy
+sn1995n-056,2004-01-29,9.5729,4.86,1.17,0.07,0,VLA-BnC,2009ApJ...690.1839C,UT day 29.50; paper days since explosion 3498.25; map rms 43 uJy
+sn1995n-057,2004-01-29,9.5730,8.46,0.77,0.06,0,VLA-BnC,2009ApJ...690.1839C,UT day 29.52; paper days since explosion 3498.27; map rms 36 uJy
+sn1995n-058,2004-01-29,9.5729,14.96,0.65,0.24,0,VLA-BnC,2009ApJ...690.1839C,UT day 29.51; paper days since explosion 3498.26; map rms 134 uJy
+sn1995n-059,2004-02-13,9.6126,1.30,1.59,0.23,0,GMRT,2009ApJ...690.1839C,UT day 13.00; paper days since explosion 3512.75; map rms 210 uJy
+sn1995n-060,2004-03-29,9.7358,1.30,1.61,0.28,0,GMRT,2009ApJ...690.1839C,UT day 29.00; paper days since explosion 3557.75; map rms 140 uJy
+sn1995n-061,2004-04-01,9.7440,0.33,2.4,,1,GMRT,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 01.00; paper days since explosion 3560.75; map rms 840 uJy
+sn1995n-062,2004-04-08,9.7632,0.24,3.50,,1,GMRT,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 08.00; paper days since explosion 3567.75; map rms 1740 uJy
+sn1995n-063,2004-04-08,9.7632,0.61,2.42,,1,GMRT,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 08.00; paper days since explosion 3567.75; map rms 140 uJy
+sn1995n-064,2004-09-06,10.1793,22.460,0.50,,1,VLA-A,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 06.99; paper days since explosion 3720.99; map rms 187 uJy
+sn1995n-065,2004-09-12,10.1956,1.46,1.61,0.14,0,VLA-A,2009ApJ...690.1839C,UT day 12.94; paper days since explosion 3726.94; map rms 60 uJy
+sn1995n-066,2004-09-12,10.1956,4.86,0.96,0.07,0,VLA-A,2009ApJ...690.1839C,UT day 12.95; paper days since explosion 3726.95; map rms 52 uJy
+sn1995n-067,2004-09-12,10.1956,8.46,0.57,0.05,0,VLA-A,2009ApJ...690.1839C,UT day 12.96; paper days since explosion 3726.96; map rms 42 uJy
+sn1995n-068,2004-09-12,10.1957,14.96,0.57,0.19,0,VLA-A,2009ApJ...690.1839C,UT day 12.97; paper days since explosion 3726.97; map rms 189 uJy
+sn1995n-069,2005-06-14,10.9467,1.46,1.98,0.24,0,VLA-BnC,2009ApJ...690.1839C,UT day 14.30; paper days since explosion 4001.30; map rms 184 uJy
+sn1995n-070,2005-06-14,10.9468,4.86,0.74,0.07,0,VLA-BnC,2009ApJ...690.1839C,UT day 14.31; paper days since explosion 4001.31; map rms 56 uJy
+sn1995n-071,2005-06-14,10.9468,8.46,0.56,0.05,0,VLA-BnC,2009ApJ...690.1839C,UT day 14.32; paper days since explosion 4001.32; map rms 44 uJy
+sn1995n-072,2005-06-14,10.9468,14.96,0.50,0.17,0,VLA-BnC,2009ApJ...690.1839C,UT day 14.33; paper days since explosion 4001.33; map rms 166 uJy
+sn1995n-073,2006-01-23,11.5581,1.46,1.51,,1,VLA-D,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 23.60; paper days since explosion 4225.08; map rms 551 uJy
+sn1995n-074,2006-01-23,11.5581,4.86,0.54,0.13,0,VLA-D,2009ApJ...690.1839C,UT day 23.61; paper days since explosion 4225.09; map rms 80 uJy
+sn1995n-075,2006-01-23,11.5582,8.46,0.38,0.08,0,VLA-D,2009ApJ...690.1839C,UT day 23.63; paper days since explosion 4225.11; map rms 55 uJy
+sn1995n-076,2006-01-23,11.5582,14.96,0.46,,1,VLA-D,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 23.65; paper days since explosion 4225.13; map rms 152 uJy
+sn1995n-077,2006-02-02,11.5855,1.46,1.03,0.09,0,VLA-A,2009ApJ...690.1839C,UT day 02.60; paper days since explosion 4234.60; map rms 52 uJy
+sn1995n-078,2006-02-02,11.5855,4.86,0.67,0.06,0,VLA-A,2009ApJ...690.1839C,UT day 02.59; paper days since explosion 4234.59; map rms 47 uJy
+sn1995n-079,2006-02-02,11.5855,8.46,0.55,0.05,0,VLA-A,2009ApJ...690.1839C,UT day 02.62; paper days since explosion 4234.62; map rms 40 uJy
+sn1995n-080,2006-02-02,11.5856,14.96,0.49,0.16,0,VLA-A,2009ApJ...690.1839C,UT day 02.63; paper days since explosion 4234.63; map rms 164 uJy
+sn1995n-081,2006-09-26,12.2300,1.46,1.39,0.29,0,VLA-BnC,2009ApJ...690.1839C,UT day 26.00; paper days since explosion 4470.00; map rms 190 uJy
+sn1995n-082,2006-09-26,12.2300,4.86,0.25,0.08,0,VLA-BnC,2009ApJ...690.1839C,UT day 26.01; paper days since explosion 4470.01; map rms 83 uJy
+sn1995n-083,2006-09-26,12.2300,8.46,0.32,,1,VLA-BnC,2009ApJ...690.1839C,upper limit; sigma level not stated in paper; UT day 26.00; paper days since explosion 4470.00; map rms 40 uJy

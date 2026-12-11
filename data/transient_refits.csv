@@ -1,0 +1,18 @@
+# Published fluxes behind the decline and spectral indices that are computed here
+# (not quoted from the source papers) for Table 3. Errors are 1 sigma, statistical.
+# AT2024wpp: Perley et al. 2026, MNRAS 549, stag678 (arXiv:2601.03337), Table 5; t = MJD - 60578.40.
+# SN 2020eyj: Liu Z.-W. et al. 2026 (arXiv:2611.20669), Table 1; t = MJD - 58915.12.
+object,mjd,t_day,nu_GHz,flux_uJy,err_uJy,use
+at2024wpp,60622.0470,43.65,97.5,1130,22,b_mm;alpha_mm
+at2024wpp,60622.0648,43.66,202.95,465,31,alpha_mm
+at2024wpp,60650.0330,71.63,97.5,344,20,b_mm
+at2024wpp,60691.8814,113.48,97.5,91,25,b_mm
+at2024wpp,60690.1272,111.73,15,469,22,b_cm;alpha_cm
+at2024wpp,60690.0880,111.69,33,211,20,alpha_cm
+at2024wpp,60770.8574,192.46,15,69,7,b_cm;alpha_cm_late
+at2024wpp,60770.8685,192.47,10,132,11,alpha_cm_late
+sn2020eyj,59756.80,841.68,6,73.60,4.6,b
+sn2020eyj,60136.81,1221.69,6,29.04,4.2,b
+sn2020eyj,60198.95,1283.83,6,27.51,4.4,b
+sn2020eyj,60216.57,1301.45,6,25.88,3.7,b
+sn2020eyj,60216.90,1301.78,6,22.57,4.6,b

@@ -106,16 +106,38 @@ for obj, key, a_int, ea_int, cls in [
     mk, c, ms = STYLE[cls]
     ax.errorbar(a_int, r['b'], xerr=ea_int, fmt=mk, ms=ms, mfc='white',
                 mec=c, ecolor=c, capsize=2, lw=0.9, alpha=0.9, zorder=4)
-    # arrow drawn slightly below the points so that it does not hide the
+    # arrow drawn slightly off the points so that it does not hide the
     # horizontal error bars
-    y_arrow = r['b'] - 0.13
+    # (closer to the points for SN 1957D, to stay clear of SN 2004cc)
+    y_arrow = r['b'] + (-0.07 if obj == 'sn1957d' else -0.13)
     ax.annotate('', xy=(a_int, y_arrow), xytext=(r['alpha'], y_arrow),
                 arrowprops=dict(arrowstyle='->', color=c, lw=0.9, alpha=0.7),
                 zorder=3)
 
-for cls, lab in [('violator', 'violates the floor'),
-                 ('conditional', 'conditional violator'),
-                 ('floor', 'at the floor'), ('pass', 'passes')]:
+# Objects added in the census extension: unlabelled unless they lie within
+# 2 sigma of the floor or below it.
+from cases_extension import EXT_HEADLINE, EXT_NAMES  # noqa: E402
+EXT_OFFSETS = {'sn2004cc': (-8, -13), 'sn2001em': (-8, 4), 'sn1995n': (10, -11),
+               'ptf11iqb': (8, 5), 'sn2008fq': (8, 4), 'sn2005ip': (10, 3)}
+for obj, key in EXT_HEADLINE.items():
+    r = next(r for r in results if r['name'] == obj and r['label'] == key)
+    near = r['delta'] < 2 * r['ed'] or obj == 'sn2005ip'
+    # a margin known to worse than 0.6 says little: drawn as a faint point
+    cls = ('conditional' if r['delta'] < -2 * r['ed'] else
+           'floor' if near and r['ed'] < 0.6 else 'pass')
+    mk, c, ms = STYLE[cls]
+    ax.errorbar(r['alpha'], r['b'], xerr=r['ea'], yerr=r['eb'], fmt=mk, ms=ms,
+                color=c, capsize=2, lw=0.8 if cls == 'pass' else 1.1,
+                alpha=0.55 if cls == 'pass' else 1.0, zorder=2 if cls == 'pass' else 4)
+    if near:
+        dx, dy = EXT_OFFSETS.get(obj, (6, 4))
+        ax.annotate(EXT_NAMES[obj].replace('SN ', ''), (r['alpha'], r['b']),
+                    textcoords='offset points', xytext=(dx, dy), fontsize=7.5,
+                    color=c, ha='left' if dx > 0 else 'right')
+
+for cls, lab in [('violator', 'below the floor'),
+                 ('conditional', 'below, qualified'),
+                 ('floor', 'consistent with the floor'), ('pass', 'above, or unconstrained')]:
     mk, c, ms = STYLE[cls]
     ax.plot([], [], mk, ms=ms, color=c, label=lab)
 ax.plot([], [], 'o', ms=6, mfc='white', mec='crimson',

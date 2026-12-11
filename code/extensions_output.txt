@@ -41,11 +41,11 @@ AT2019azh              TDE   [slope]  ~300+ d, model   (Burn+2025 (arXiv:2509.17
    passes   note: implied thin decline of their explicit Sedov fit -- the control case: the gamma_min>1 Sedov branch b = -3(1+a)/(5-k) + 2(p-2)[2/(5-k)-1] at their (k,p) gives -2.35, matching; still above the floor, as S4 of the theory guarantees for p<3.8.
 
 AT2024wpp (mm)         FBOT  [fit]  44-113 d, 97.5 GHz   (Perley+2026 MNRAS accepted (arXiv:2601.03337))
-   b = -2.44+/-0.11   alpha = 1.21+/-0.09   floor = -3.31   margin = +0.88 +/- 0.17
+   b = -2.44+/-0.11   alpha = 1.21+/-0.09   floor = -3.32   margin = +0.88 +/- 0.18
    passes   note: 3-point weighted fit to ALMA 97.5 GHz (43.6, 71.6, 113.5 d); alpha from 97.5-203 GHz at 44 d (1.04+/-0.29 at 72 d); v/c ~ 0.14-0.4 (mildly relativistic).
 
 AT2024wpp (cm, late)   FBOT  [slope]  112-193 d, 15 GHz   (Perley+2026 MNRAS accepted (arXiv:2601.03337))
-   b = -3.52+/-0.21   alpha = 1.01+/-0.13   floor = -3.01   margin = -0.51 +/- 0.29
+   b = -3.52+/-0.21   alpha = 1.01+/-0.13   floor = -3.02   margin = -0.50 +/- 0.29
    VIOLATES (1.8 sigma)   note: two-epoch VLA 15 GHz slope; alpha = 1.01+/-0.13 is the 15-33 GHz index at 112 d; the 10-15 GHz index at 193 d is 1.60+/-0.32, for which the floor is -3.9 and the decline passes: AT THE FLOOR, alpha-dependent. 10 GHz 193-299 d: b < -4.06 (3 sigma), alpha unmeasured.
 
 SN 2020eyj             Ia-CSM [fit]  842-1302 d, 6 GHz   (Liu Z.-W.+2026 (arXiv:2611.20669); Kool+2023 Nature)
@@ -93,7 +93,7 @@ SN candidates considered in review round 10 (not in the census)
   literature/candidate_objects_sweep_2026-12-10.md
 ====================================================================================================
    SN 1987A prompt (843 MHz): b = -1.17 -> passes for any alpha > -0.22
-   AT2024wpp late 15 GHz at the 193 d index alpha = 1.60+/-0.32: margin +0.38 +/- 0.52
+   AT2024wpp late 15 GHz at the 193 d index alpha = 1.60+/-0.32: margin +0.38 +/- 0.53
    AT2024wpp 10 GHz 193-299 d: b < -4.06 (3 sigma) -> compliance needs alpha > 1.71
 
 wrote ../data/transient_results.json

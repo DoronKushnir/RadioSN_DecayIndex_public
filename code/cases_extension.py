@@ -25,6 +25,7 @@ data/candidate_ledger.csv (tools/build_candidate_ledger.py).
 Added in the second referee round, after the eligibility rule was applied by
 code to the Bietenholz et al. (2021) machine-readable table: SN 2008bo (from
 that table) and SN 2020ywx (Baer-Way et al. 2025; outside the compilations).
+Added in the third referee round: SN 2023fyq (Baer-Way et al. 2025b).
 """
 B = lambda lo, hi, a, z: (lo, hi, a, z)
 
@@ -315,6 +316,21 @@ EXTENSION = {
         ('nu >= 8 GHz, last two epochs, 2.5-3.3 yr', dict(t_min=2.4, t_max=3.4, nu_min=8.0)),
         ('nu >= 10 GHz, 1.05-3.3 yr', dict(t_min=1.0, t_max=3.4, nu_min=10.0)),
     ],
+    # Baer-Way et al. (2025b): Type Ibn. Optically thick at 58 d, thin at the
+    # four multi-frequency epochs (125-186 d). Each band enters after its own
+    # maximum: 6-15 GHz after 125 d, 20 GHz after 139 d, 24-35 GHz after 165 d.
+    # The decline steepens after 165 d and the source is undetected at 526 d
+    # (window_ledger.py). Added in the third referee round.
+    'sn2023fyq': [
+        ('6-35 GHz, 0.38-0.51 yr, each band after its maximum',
+         dict(t_min=0.36, t_max=0.52,
+              bands=[B(5, 16, 0.36, 0.52), B(19, 21, 0.40, 0.52), B(23, 36, 0.47, 0.52)])),
+        ('nu >= 15 GHz',
+         dict(t_min=0.36, t_max=0.52, nu_min=15.0,
+              bands=[B(5, 16, 0.36, 0.52), B(19, 21, 0.40, 0.52), B(23, 36, 0.47, 0.52)])),
+        ('all bands at the four epochs 0.34-0.51 yr', dict(t_min=0.33, t_max=0.52)),
+        ('last two epochs, 0.45-0.51 yr', dict(t_min=0.44, t_max=0.52)),
+    ],
     # Srinivasaragavan et al. (2022): Type II-P.
     'sn2020qmp': [
         ('5-15 GHz, 0.14-0.37 yr', dict(t_min=0.13, t_max=0.38, nu_min=4.5,
@@ -337,6 +353,7 @@ EXT_NAMES = {
     'sn2012aw': 'SN 2012aw', 'at2014ge': 'AT 2014ge', 'sn2016x': 'SN 2016X',
     'sn2016coi': 'SN 2016coi', 'sn2016gkg': 'SN 2016gkg', 'sn2018ivc': 'SN 2018ivc',
     'sn2019oys': 'SN 2019oys', 'sn2020oi': 'SN 2020oi', 'sn2020qmp': 'SN 2020qmp', 'sn2020ywx': 'SN 2020ywx',
+    'sn2023fyq': 'SN 2023fyq',
 }
 assert set(EXT_NAMES) == set(EXTENSION)
 EXT_HEADLINE = {k: v[0][0] for k, v in EXTENSION.items()}
@@ -379,6 +396,7 @@ EXT_NOTES = {
     'sn2019oys': 'Ages are counted from the first optical detection because the explosion date is unknown.',
     'sn2020oi': 'VLA bands in the regime that the source papers identify as free of cooling and host contamination.',
     'sn2020qmp': 'Four epochs.',
+    'sn2023fyq': 'Each band enters after its maximum; the decline steepens after 0.45 yr and the source is undetected at 1.44 yr.',
     'sn2020ywx': 'Three VLA epochs; the bands below 8 GHz are still turning over.',
     'sn2008bo': 'The 4.9-GHz band is declining from its first detection.',
 }

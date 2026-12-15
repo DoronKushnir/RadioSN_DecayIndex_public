@@ -343,3 +343,27 @@ print('       fixed-thickness radial upper edge -m(5p+1)/3:',
 print('       band top at m=1 minus interaction floor:',
       sp.factor(b_tangent.subs({shell_s: 0, m: 1}) + 3*(p+1)/4),
       '; the full band lies below the floor only for p>11/5 (alpha>0.6).')
+
+
+# ---------------------------------------------------------------------------
+# Third referee round: domain of the regime ordering (Appendix A4).
+# b = 3m + [(2-k)m - 2](p+5)/4, so db/dm = 3 + (2-k)(p+5)/4. The ordering
+# b_sp < b_ST < b_dw < b_cvl follows the ordering of m and holds only where
+# db/dm > 0, i.e. (k-2)(p+5) < 12; for k < 3 this is guaranteed by p < 7.
+# ---------------------------------------------------------------------------
+_m, _k, _p, _n = sp.symbols('m k p n', real=True)
+_b = 3*_m + ((2 - _k)*_m - 2)*(_p + 5)/4
+_dbdm = sp.simplify(sp.diff(_b, _m))
+assert sp.simplify(_dbdm - (3 + (2 - _k)*(_p + 5)/4)) == 0
+assert sp.simplify((_dbdm.subs(_k, 3)) - (7 - _p)/4) == 0       # sign changes at p = 7 as k -> 3
+_ms = dict(sp=1/(4 - _k), ST=2/(5 - _k), dw=(_n - 3)/(_n - _k), cvl=sp.Integer(1))
+_ex = {_p: 9, _k: sp.Rational(29, 10), _n: 8}
+_vals = [float(_b.subs(_m, _ms[key]).subs(_ex)) for key in ('sp', 'ST', 'dw', 'cvl')]
+assert _vals == sorted(_vals, reverse=True)                      # ordering reversed
+_ex2 = {_p: sp.Rational(5, 2), _k: sp.Rational(29, 10), _n: 8}
+_vals2 = [float(_b.subs(_m, _ms[key]).subs(_ex2)) for key in ('sp', 'ST', 'dw', 'cvl')]
+assert _vals2 == sorted(_vals2)
+print()
+print('Regime ordering: db/dm =', _dbdm, '; > 0 iff (k-2)(p+5) < 12 (for k < 3: p < 7 suffices)')
+print('   p=9, k=2.9, n=8: db/dm = %.2f; b_sp, b_ST, b_dw, b_cvl = %s (ordering reversed)' % (
+    float(_dbdm.subs(_ex)), ', '.join('%.5f' % v for v in _vals)))

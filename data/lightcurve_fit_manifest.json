@@ -1,8 +1,8 @@
 {
-  "objects": 56,
-  "archive_rows": 4561,
-  "usable_detections": 4139,
-  "selected_detections": 1132,
+  "objects": 57,
+  "archive_rows": 4604,
+  "usable_detections": 4170,
+  "selected_detections": 1149,
   "fits": [
     {
       "name": "sn1957d",
@@ -2423,6 +2423,61 @@
         34.99
       ],
       "archive_rows": 88
+    },
+    {
+      "name": "sn2023fyq",
+      "title": "SN 2023fyq",
+      "filename": "fig_lightcurve_sn2023fyq.pdf",
+      "label": "6-35 GHz, 0.38-0.51 yr, each band after its maximum",
+      "selection": {
+        "t_min": 0.36,
+        "t_max": 0.52,
+        "bands": [
+          [
+            5,
+            16,
+            0.36,
+            0.52
+          ],
+          [
+            19,
+            21,
+            0.4,
+            0.52
+          ],
+          [
+            23,
+            36,
+            0.47,
+            0.52
+          ]
+        ]
+      },
+      "N": 17,
+      "b": -1.2927986540619614,
+      "alpha": 0.4900728243590075,
+      "eb": 0.3648162206590629,
+      "ea": 0.07631540942467128,
+      "chi2": 23.438988324687738,
+      "dof": 14,
+      "log_amplitude": -1.4433052102683055,
+      "time_pivot": 0.4585954690551596,
+      "frequency_pivot": 12.429788490399963,
+      "actual_age_range": [
+        0.3806,
+        0.5092
+      ],
+      "selected_frequencies": [
+        6.0,
+        8.1,
+        10.0,
+        15.0,
+        20.0,
+        24.0,
+        31.0,
+        35.0
+      ],
+      "archive_rows": 43
     }
   ]
 }

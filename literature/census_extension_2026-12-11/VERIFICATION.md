@@ -7,11 +7,11 @@ Scope: the 36 objects of the census extension (`code/cases_extension.py`),
 
 1. **Papers with arXiv source (27 papers, 1372 rows; 470 fitted).** The LaTeX
    source of each paper was downloaded again from arXiv, independently of the
-   transcription. `verification/check_rows.py` requires, for every row of
+   transcription. A script (see the last section) requires, for every row of
    `data/<object>.csv`, a line of the paper's tables that carries the flux,
    its error, the frequency, and the date (day of month or tabulated age; the
    date is carried down where the paper leaves it blank on continuation rows).
-   `verification/check_columns.py` checks, for tables with one row per epoch,
+   A second test checks, for tables with one row per epoch,
    that the fluxes follow the same frequency order on every line (guards
    against a flux entered in the wrong band column).
 2. **Publisher tables (3 papers, 156 rows; 68 fitted).** Alberdi et al. 2006
@@ -50,3 +50,35 @@ through the other compilations: 15 are in the census, SN 1998bw is excluded
 as relativistic, SN 1987A is treated separately, and the remaining 12 are
 recorded in the reports as not eligible or not obtainable (SN 1923A, 1950B,
 1968D, 1985L, 1986E, 1992ad, 1996N, 1996cb, 1997X, 1997eg, 1998S, 1999em).
+
+## Scripted check (rebuilt 2026 December 15)
+
+The working scripts of the first check (`check_rows.py`, `check_columns.py`)
+were adapted paper by paper and were not kept as one program. They are
+replaced by `tools/verify_transcription.py`, a single script that reruns the
+comparison for every row whose source paper has a machine-readable table
+(arXiv LaTeX source or a publisher table). Its printed result is
+`code/verify_transcription_output.txt` and its row-by-row result is
+`data/transcription_check.csv`.
+
+Result for the 39 objects of `code/cases_extension.py` (1935 rows): 1675 rows
+have a machine-readable source; 1659 are verified (1366 on a table line that
+carries flux, error, date and frequency; 293 in tables with one column per
+band, by flux, error, date and a consistent column). The 16 others match on
+flux and error but not on a dated table line, or are quoted from running text:
+values quoted in the text of the source (SN 2007gr-003, -017, -028, -029;
+SN 2007uy-002; SN 2008D-081, -115, -116), a table footnote (SN 2004dk-037), a
+co-added epoch dated at its midpoint (SN 2002ap-025), and the table of
+Perez-Torres et al. (2009), whose dates are column headers (SN 2000ft-001,
+-002, -017, -020, -021, -022). Six of the 16 enter headline fits
+(SN 2002ap-025; SN 2008D-115, -116; SN 2000ft-017, -020, -021); they were
+compared by eye. 260 rows have no machine-readable source (the scanned papers
+of item 3 above, 145 rows, read by eye; and the 115 archive-only rows that
+were not checked).
+
+The source papers are not redistributed. `python tools/verify_transcription.py
+--fetch` downloads the arXiv e-prints and the machine-readable table of
+Bietenholz et al. (2021); two publisher tables (Alberdi et al. 2006, Table 1;
+Soderberg et al. 2008, Supplementary Table 6) have to be saved by hand, as
+the script explains. The 18 objects of the first census are not covered by
+the script.

@@ -131,3 +131,6 @@
        fixed-thickness tangential upper edge -m(7p-1)/6: True
        fixed-thickness radial upper edge -m(5p+1)/3: True
        band top at m=1 minus interaction floor: -(5*p - 11)/12 ; the full band lies below the floor only for p>11/5 (alpha>0.6).
+
+Regime ordering: db/dm = -(k - 2)*(p + 5)/4 + 3 ; > 0 iff (k-2)(p+5) < 12 (for k < 3: p < 7 suffices)
+   p=9, k=2.9, n=8: db/dm = -0.15; b_sp, b_ST, b_dw, b_cvl = -7.13636, -7.14286, -7.14706, -7.15000 (ordering reversed)

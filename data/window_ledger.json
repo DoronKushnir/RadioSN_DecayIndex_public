@@ -782,5 +782,19 @@
   "steepest_age": null,
   "steepest_freq": null,
   "steeper_after": false
+ },
+ {
+  "name": "sn2023fyq",
+  "t_min": 0.3806,
+  "t_end": 0.5092,
+  "b": -1.2927986540619614,
+  "n_det_after": 0,
+  "n_lim_after": 3,
+  "steepest": -2.231837291562636,
+  "ratio_to_fit": 0.3902990957786117,
+  "steepest_is_limit": true,
+  "steepest_age": 1.4401,
+  "steepest_freq": 6.0,
+  "steeper_after": true
  }
 ]

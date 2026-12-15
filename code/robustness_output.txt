@@ -141,6 +141,11 @@ sn2020ywx  41 +2.12 +/- 0.07  +2.13 +/- 0.07     --              --           +2
             5 per cent error floor: +2.13 +/- 0.08 (chi2/dof=12.4/38)   limits: 0 (0 of unknown level)
             nu >= 8 GHz, last two epochs, 2.5-3.3 yr             +2.10 +/- 0.18  (N=28, chi2/dof=3.7/25)
             nu >= 10 GHz, 1.05-3.3 yr                            +2.13 +/- 0.10  (N=35, chi2/dof=10.6/32)
+sn2023fyq  17 +0.94 +/- 0.43  +1.05 +/- 0.42     --              --           -0.75..+1.18  10.8 / 13.7 / 7.1
+            5 per cent error floor: +0.94 +/- 0.43 (chi2/dof=20.0/14)   limits: 0 (0 of unknown level)
+            nu >= 15 GHz                                         +0.43 +/- 0.98  (N=8, chi2/dof=8.0/5)
+            all bands at the four epochs 0.34-0.51 yr            +1.10 +/- 0.22  (N=28, chi2/dof=38.4/25)
+            last two epochs, 0.45-0.51 yr                        -1.18 +/- 0.54  (N=16, chi2/dof=11.4/13)
 sn2020qmp  13 +2.72 +/- 0.25  +2.71 +/- 0.26     --              --           +2.64..+2.83  0.9 / 0.2 / 0.3
             5 per cent error floor: +2.72 +/- 0.26 (chi2/dof=2.8/10)   limits: 0 (0 of unknown level)
 wrote data/robustness_results.json

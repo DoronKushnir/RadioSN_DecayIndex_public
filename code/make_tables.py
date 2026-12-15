@@ -104,6 +104,14 @@ for st in ('ok', 'd', 'f', 's'):
     print('%%   status %s: %d  (below %d, within %d, above %d)%s' % (
         st, len(mem), *[sum(1 for n in mem if klass(n, head(n)) == k) for k in range(3)],
         '' if st == 'ok' else ': ' + ', '.join('%s[%s]' % (NAMES[n], KL[klass(n, head(n))]) for n in mem)))
+from scipy.stats import chi2 as _chi2  # noqa: E402
+okfits = [n for n in ORDER if status(n, head(n)) == 'ok']
+pv = {n: float(_chi2.sf(head(n)['chi2'], head(n)['dof'])) for n in okfits}
+lowp = sorted([n for n in okfits if pv[n] < 0.01], key=lambda n: pv[n])
+print('%% fits passing the residual screen: %d; of these with nominal goodness-of-fit probability < 0.01: %d (%s)' % (
+    len(okfits), len(lowp), ', '.join('%s %.1f/%d p=%.1e' % (NAMES[n], head(n)['chi2'], head(n)['dof'], pv[n]) for n in lowp)))
+for n in ('sn1986j', 'sn1996cr', 'sn2001em'):
+    print('%%   %s: chi2/dof = %.1f/%d, p = %.2g' % (NAMES[n], head(n)['chi2'], head(n)['dof'], pv[n]))
 print('% windows of the objects below -2 sigma: ' + ', '.join(
     '%s %.3g-%.3g yr (%.1f sigma)' % (n, head(n)['t_min'], head(n)['t_max'], -nsigma(head(n)))
     for n in ORDER if klass(n, head(n)) == 0))
@@ -249,7 +257,7 @@ BIBKEY = {
     '2022A&A...660A.138S': 'Srinivasaragavan22', '2022A&A...666A..82R': 'RuizCarmona22',
     '2022ApJ...934..186N': 'Nayana22', '2023ApJ...945L...3M': 'Maeda23',
     '2024A&A...686A.129S': 'Sfaradi24', '2026arXiv260516546K': 'Kilpatrick26',
-    '2025ApJ...983..101B': 'BaerWay25',
+    '2025ApJ...983..101B': 'BaerWay25', '2025ApJ...995L..49B': 'BaerWay25b',
 }
 # The 18 objects of the first census carry short source tags in their CSVs;
 # each tag is matched by its leading substring.

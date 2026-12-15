@@ -27,9 +27,9 @@ name,type,parent_compilations,decision,reason,rows,detections,frequencies,counte
 1996cr,IIn:,"Bietenholz21,Sfaradi25b",fitted,window 15.5-26.5 yr,118,93,36,data/sn1996cr.csv,,REPORT_F.md,Bauer+2008 [B21 used 11 C/X-band points]
 1997X,Ib/c,"Bietenholz21,Weiler02",insufficient coverage,too few measurements,2,1,1,Bietenholz21 flux table,fails,REPORT_F.md,Soderberg+2006 (Ib/c sample); B21 re-reduced (3 points)
 1997eg,IIn,"Bietenholz21,Sfaradi25b",insufficient coverage,single frequency,,,,,,REPORT_E.md,Lacey+1998 [B21 used 3 C/X-band points]
-1998S,IIn,"Bietenholz21,Sfaradi25b",no table,early light curves published as figures; one tabulated late epoch,7,4,1,Bietenholz21 flux table,fails,REPORT_E.md,re-reduced archival data; measurements retrieved from the website of the late Kurt W. Weiler; vDyk+IAUC7322 [B21 used 8 C/X-band points]
+1998S,IIn,"Bietenholz21,Sfaradi25b,Kilpatrick26",insufficient coverage,tabulated fluxes do not give two post-maximum detections at each of two frequencies; the early multi-frequency light curves are published as figures,7,4,1,Bietenholz21 flux table,fails,REPORT_E.md,re-reduced archival data; measurements retrieved from the website of the late Kurt W. Weiler; vDyk+IAUC7322 [B21 used 8 C/X-band points]
 1998bw,IcBL,"Bietenholz21,Weiler02,Sfaradi25b",excluded class,"relativistic, engine-driven",88,86,4,data/sn1998bw.csv,,REPORT_F.md,"Kulkarni+1998, WieringaKF1999 [B21 used 31 C/X-band points]"
-1999em,IIP,"Bietenholz21,Sfaradi25b",no table,light curves published as figures,5,4,1,Bietenholz21 flux table,fails,REPORT_D.md,re-reduced archival data; measurements retrieved from the website of the late Kurt W. Weiler; Lacey+IAUC7336 [B21 used 5 C/X-band points]
+1999em,IIP,"Bietenholz21,Sfaradi25b",insufficient coverage,tabulated fluxes do not give two post-maximum detections at each of two frequencies,5,4,1,Bietenholz21 flux table,fails,REPORT_D.md,re-reduced archival data; measurements retrieved from the website of the late Kurt W. Weiler; Lacey+IAUC7336 [B21 used 5 C/X-band points]
 1999gq,IIP,Bietenholz21,insufficient coverage,single measurement,2,2,2,Bietenholz21 flux table,fails,REPORT_F.md,B21 re-reduced archival data (1 point)
 2000ft,II,"Bietenholz21,Sfaradi25b",fitted,window 0.75-4.6 yr,22,16,2,data/sn2000ft.csv,,REPORT_E.md,"Alberdi+2006, Perez-Torres+2009b [B21 used 7 C/X-band points]"
 2001B,Ib,Bietenholz21,insufficient coverage,too few measurements,,,,,,REPORT_F.md,Berger+2003; Soderberg+2006 (3 points)
@@ -48,10 +48,10 @@ name,type,parent_compilations,decision,reason,rows,detections,frequencies,counte
 2004cc,Ic,"Bietenholz21,MatsuokaMaeda25,Sfaradi25b",fitted,window 0.045-0.17 yr,33,26,4,data/sn2004cc.csv,,REPORT_B.md,WellonsSC2012 [B21 used 8 C/X-band points]
 2004dj,IIP,"Bietenholz21,MatsuokaMaeda25,Sfaradi25b",fitted,window 0.4-4.4 yr,113,80,10,data/sn2004dj.csv,,REPORT_D.md,NayanaCR2018 [B21 used 40 C/X-band points]
 2004dk,Ib,"Bietenholz21,MatsuokaMaeda25,Stroh21",fitted,window 0.03-0.23 yr,50,40,8,data/sn2004dk.csv,,REPORT_B.md,WellonsSC2012 [B21 used 10 C/X-band points]
-2004et,IIP,"Bietenholz21,Sfaradi25b",no table,multi-frequency light curves published as figures,13,12,1,Bietenholz21 flux table,fails,REPORT_D.md,measurements retrieved from the website of the late Kurt W. Weiler; Marti-Vidal+2007 [B21 used 19 C/X-band points]
+2004et,IIP,"Bietenholz21,Sfaradi25b",insufficient coverage,post-maximum detections tabulated at one frequency only; the multi-frequency light curves are published as figures,13,12,1,Bietenholz21 flux table,fails,REPORT_D.md,measurements retrieved from the website of the late Kurt W. Weiler; Marti-Vidal+2007 [B21 used 19 C/X-band points]
 2004gq,Ib,"Bietenholz21,MatsuokaMaeda25,Sfaradi25b",fitted,window 0.08-0.83 yr,62,50,4,data/sn2004gq.csv,,REPORT_B.md,WellonsSC2012 [B21 used 21 C/X-band points]
 2005ha,?,Stroh21,insufficient coverage,single frequency,,,,,,REPORT_F.md,Stroh+2021 Table 1 (VLASS 3 GHz; 2 epochs)
-2005ip,IIn,"Bietenholz21,Sfaradi25b",fitted,window 10.2-12.1 yr,36,34,7,data/sn2005ip.csv,,REPORT_E.md,"Smith+2017, and Charles Kilpatrick, private communication [B21 used 3 C/X-band points]"
+2005ip,IIn,"Bietenholz21,Sfaradi25b,Kilpatrick26",fitted,window 10.2-12.1 yr,36,34,7,data/sn2005ip.csv,,REPORT_E.md,"Smith+2017, and Charles Kilpatrick, private communication [B21 used 3 C/X-band points]"
 2005kd,IIn,"Bietenholz21,Sfaradi25b",fitted,window 2.8-6.8 yr,15,10,5,data/sn2005kd.csv,fails,REPORT_E.md,re-reduced archival data; measurements retrieved from the website of the late Kurt W. Weiler; ChandraS_ATel1182; Dwarkadas+2016 [B21 used 4 C/X-band points]
 2006aj,IcBL,Bietenholz21,excluded class,relativistic (also too few post-maximum detections),,,,,,REPORT_F.md,Soderberg et al. 2006 Nature 442 1014 Table 1 (VLA 1.43/4.86/8.46/22.5 GHz; Ryle 15 GHz)
 2006jd,IIn,"Bietenholz21,Sfaradi25b",fitted,window 2.8-5.5 yr,43,37,8,data/sn2006jd.csv,,REPORT_F.md,Chandra+2012a [B21 used 11 C/X-band points]
@@ -114,3 +114,4 @@ SDSS-II SN 8524,?,Stroh21,insufficient coverage,single frequency,,,,,,REPORT_F.m
 PTF11iqb,IIn,Kilpatrick26,fitted,window 4.5-6.4 yr,11,7,4,data/ptf11iqb.csv,,REPORT_E.md,
 2018ivc,II-L,none (recent literature),fitted,window 0.045-0.85 yr,24,24,7,data/sn2018ivc.csv,,REPORT_C.md,
 2020ywx,IIn,none (recent literature),fitted,window 1.0-3.4 yr,88,80,53,data/sn2020ywx.csv,,REPORT_F.md,
+2023fyq,Ibn,none (recent literature),fitted,window 0.36-0.52 yr,43,31,10,data/sn2023fyq.csv,,REPORT_F.md,

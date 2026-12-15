@@ -619,6 +619,27 @@ sn2020ywx
      floor = -2.716;  b - floor = +2.129 +/- 0.095  -> passes (margin 2.13 +/- 0.10)
 
 ========================================================================================
+sn2023fyq
+========================================================================================
+  table: 31 detections
+  6-35 GHz, 0.38-0.51 yr, each band after its maximum: N=17 pts, 4 epochs, chi2/dof=23.4/14  [errors inflated x1.29]
+     b     = -1.293 +/- 0.365 (boot 1.006 [too few epochs; do not quote])
+     alpha = +0.490 +/- 0.076 (boot 0.153 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.235;  b - floor = +0.942 +/- 0.426  -> passes (margin 0.94 +/- 0.43)
+  nu >= 15 GHz: N=8 pts, 3 epochs, chi2/dof=8.0/5  [errors inflated x1.27]
+     b     = -2.106 +/- 0.737 (boot 0.000 [too few epochs; do not quote])
+     alpha = +0.691 +/- 0.234 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.536;  b - floor = +0.431 +/- 0.979  -> passes (margin 0.43 +/- 0.98)
+  all bands at the four epochs 0.34-0.51 yr: N=28 pts, 5 epochs, chi2/dof=38.4/25  [errors inflated x1.24]
+     b     = -1.066 +/- 0.193 (boot 0.391 [too few epochs; do not quote])
+     alpha = +0.442 +/- 0.051 (boot 0.076 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.163;  b - floor = +1.097 +/- 0.218  -> passes (margin 1.10 +/- 0.22)
+  last two epochs, 0.45-0.51 yr: N=16 pts, 3 epochs, chi2/dof=11.4/13
+     b     = -3.349 +/- 0.530 (boot 0.000 [too few epochs; do not quote])
+     alpha = +0.447 +/- 0.051 (boot 0.000 [too few epochs; do not quote])   [S ~ nu^-alpha]
+     floor = -2.170;  b - floor = -1.178 +/- 0.540  -> VIOLATED by 1.18  (2.2 sigma)
+
+========================================================================================
 sn2020qmp
 ========================================================================================
   table: 22 detections
@@ -627,4 +648,4 @@ sn2020qmp
      alpha = +1.187 +/- 0.123 (boot 0.041 [too few epochs; do not quote])   [S ~ nu^-alpha]
      floor = -3.280;  b - floor = +2.721 +/- 0.247  -> passes (margin 2.72 +/- 0.25)
 
-wrote data/census_results.json (85 fits)
+wrote data/census_results.json (89 fits)

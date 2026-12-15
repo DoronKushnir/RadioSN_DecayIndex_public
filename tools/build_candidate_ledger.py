@@ -1,6 +1,10 @@
 """Candidate ledger of the census: one row per supernova considered.
 
-    python tools/build_candidate_ledger.py
+    python tools/build_candidate_ledger.py [--fetch]
+
+--fetch downloads the publisher's machine-readable flux table of Bietenholz et
+al. (2021) if it is absent (URL and SHA-256 below); the file is not
+redistributed here.
 
 Writes data/candidate_ledger.csv from
   - the list of radio-detected supernovae in the parent compilations
@@ -37,6 +41,11 @@ EXT = ROOT / 'literature' / 'census_extension_2026-12-11'
 COMP = {'B21': 'Bietenholz21', 'W00': 'Weiler02', 'CF06': 'ChevalierFransson06',
         'M25': 'MatsuokaMaeda25', 'S21': 'Stroh21', 'Sf25': 'Sfaradi25b'}
 
+# Flux table of Bietenholz et al. (2021): publisher's machine-readable file.
+MRT_URL = ('https://content.cld.iop.org/journals/0004-637X/908/1/75/revision3/'
+           'apjabccd9t1_mrt.txt')
+MRT_SHA256 = '7371347cc2345516003c6d1c578f8ddff5d250b9c4edc0ff61d6d042a1bc2480'
+
 X, C, T, W, N = ('excluded class', 'insufficient coverage', 'no table',
                  'no usable window', 'table not obtained')
 DECISION = {
@@ -51,15 +60,15 @@ DECISION = {
     '1996N': (C, 'three measurements'), '1996cb': (C, 'too few measurements'),
     '1997X': (C, 'too few measurements'),
     '1997eg': (C, 'single frequency'),
-    '1998S': (T, 'early light curves published as figures; one tabulated late epoch'),
+    '1998S': (C, 'tabulated fluxes do not give two post-maximum detections at each of two frequencies; the early multi-frequency light curves are published as figures'),
     '1998bw': (X, 'relativistic, engine-driven'),
-    '1999em': (T, 'light curves published as figures'),
+    '1999em': (C, 'tabulated fluxes do not give two post-maximum detections at each of two frequencies'),
     '1999gq': (C, 'single measurement'), '2001B': (C, 'too few measurements'),
     '2001ci': (C, 'too few measurements'), '2002cj': (C, 'too few measurements'),
     '2002hh': (C, 'too few post-maximum detections'),
     '2002hi': (C, 'single frequency and epoch'),
     '2003ed': (T, 'circulars only'),
-    '2004et': (T, 'multi-frequency light curves published as figures'),
+    '2004et': (C, 'post-maximum detections tabulated at one frequency only; the multi-frequency light curves are published as figures'),
     '2005ha': (C, 'single frequency'),
     '2006aj': (X, 'relativistic (also too few post-maximum detections)'),
     '2007C': (C, 'too few measurements'), '2008jb': (C, 'single measurement'),
@@ -95,10 +104,13 @@ DECISION = {
     'PSN J22460504-1059484': (T, 'telegram only'),
     'SDSS-II SN 12882': (C, 'single frequency'), 'SDSS-II SN 8524': (C, 'single frequency'),
 }
+# Detections of Kilpatrick et al. (2026) that are also in the other compilations.
+ALSO_K26 = ('1998S', '2005ip')
 # Objects outside the union of the first six compilations.
 OUTSIDE = [('2008fq', 'IIn', 'Kilpatrick26'), ('PTF11iqb', 'IIn', 'Kilpatrick26'),
            ('2018ivc', 'II-L', 'none (recent literature)'),
-           ('2020ywx', 'IIn', 'none (recent literature)')]
+           ('2020ywx', 'IIn', 'none (recent literature)'),
+           ('2023fyq', 'Ibn', 'none (recent literature)')]
 
 
 def key(sn):
@@ -119,8 +131,17 @@ def b21_table():
     out = defaultdict(list)
     path = EXT / 'compilations' / 'apjabccd9t1_mrt.txt'
     if not path.exists():
-        sys.exit('The machine-readable Table 1 of Bietenholz et al. (2021, ApJ 908, 75; '
-                 'apjabccd9t1_mrt.txt, from the journal page) is needed at\n  %s' % path)
+        if '--fetch' not in sys.argv:
+            sys.exit('The machine-readable Table 1 of Bietenholz et al. (2021, ApJ 908, 75) is '
+                     'needed at\n  %s\nRun with --fetch to download it from\n  %s\n'
+                     '(sha256 %s).' % (path, MRT_URL, MRT_SHA256))
+        import urllib.request
+        path.parent.mkdir(parents=True, exist_ok=True)
+        req = urllib.request.Request(MRT_URL, headers={'User-Agent': 'Mozilla/5.0'})
+        path.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+    import hashlib
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    assert digest == MRT_SHA256, 'unexpected content of %s (sha256 %s)' % (path, digest)
     for l in path.read_text().split('\n')[29:]:
         if len(l) < 50 or not l[:2].isalpha():
             continue
@@ -151,7 +172,8 @@ def main():
             break
         c = [x.strip() for x in l.strip().strip('|').split('|')]
         if l.startswith('| ') and len(c) >= 8 and c[0] not in ('SN', '') and not c[0].startswith('---'):
-            cand.append((c[0], c[1], ','.join(COMP[k] for k in c[2].split(',')), c[4]))
+            comp = [COMP[k] for k in c[2].split(',')] + (['Kilpatrick26'] if c[0] in ALSO_K26 else [])
+            cand.append((c[0], c[1], ','.join(comp), c[4]))
     assert len(cand) == 111, len(cand)
     cand += [(n, t, comp, '') for n, t, comp in OUTSIDE]
     section = {}
@@ -192,7 +214,7 @@ def main():
     for r in out:
         count[r[3]] += 1
     print('candidates: %d (%d in the first six compilations, %d from Kilpatrick26 only, %d outside)' % (
-        len(out), 111, 2, 2))
+        len(out), 111, 2, len(OUTSIDE) - 2))
     for k_, v in sorted(count.items(), key=lambda x: -x[1]):
         print('  %-22s %d' % (k_, v))
     bad = [r[0] for r in out if r[9] == 'passes' and r[3] not in ('fitted', X, W)]

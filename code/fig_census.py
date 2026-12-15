@@ -155,7 +155,7 @@ for obj, key in EXT_HEADLINE.items():
                     textcoords='offset points', xytext=(dx, dy), fontsize=7.5,
                     color=c, ha='left' if dx > 0 else 'right')
 
-for cls, lab in [('violator', r'below $-2\sigma$, adequate fit'),
+for cls, lab in [('violator', r'below $-2\sigma$, passes residual screen'),
                  ('conditional', r'below $-2\sigma$, qualified'),
                  ('floor', r'within $2\sigma$ of the floor'), ('pass', r'above $+2\sigma$')]:
     mk, c, ms = STYLE[cls]

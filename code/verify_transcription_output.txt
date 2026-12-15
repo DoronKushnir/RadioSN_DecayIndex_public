@@ -72,6 +72,7 @@ rows of the headline fits (marked * above): verified 600, no source 106, partial
 
 negative controls: perturbed rows still accepted / rows perturbed (of those verified)
    errors x 10                                          0 / 1487
+   constructed error with one tabulated term used twice 0 / 75
    year + 1, tables without a printed year (not detectable) 454 / 454
    year + 1 (age unchanged)                             0 / 1200
    two band labels exchanged, band matched as a number on the line 13 / 94

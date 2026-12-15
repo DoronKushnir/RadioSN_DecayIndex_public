@@ -87,12 +87,25 @@ MRT = ('b21mrt', 'https://content.cld.iop.org/journals/0004-637X/908/1/75/revisi
 
 
 def _ywx(f, lim, nums):
-    """SN 2020ywx: err = imfit error, image rms (both micro-Jy) and 10 per cent
-    of the flux in quadrature; for a limit, err = image rms."""
+    """SN 2020ywx: the two columns after the flux are the image-fit error and
+    the image rms (both micro-Jy). err = fit error, rms and 10 per cent of the
+    flux in quadrature, each term once; for a limit, err = image rms (the last
+    of the terms that are printed)."""
     mu = [n / 1000.0 for n in nums]
     if lim:
-        return set(mu)
-    return {float('%.4g' % (a * a + b * b + (0.1 * f) ** 2) ** 0.5) for a in mu for b in mu}
+        return set(mu[-1:])
+    if len(mu) < 2:
+        return set()
+    return {float('%.4g' % (mu[0] ** 2 + mu[1] ** 2 + (0.1 * f) ** 2) ** 0.5)}
+
+
+def _ywx_wrong(f, nums):
+    """Negative control: one of the two tabulated terms used twice."""
+    mu = [n / 1000.0 for n in nums[:2]]
+    return [float('%.4g' % (2 * a * a + (0.1 * f) ** 2) ** 0.5) for a in mu]
+
+
+WRONG_RECIPE = {'2025ApJ...983..101B': _ywx_wrong}
 
 
 def _fyq(f, lim, nums):
@@ -292,14 +305,18 @@ def check_row(r, lines, scales=(1.0, 1000.0, 1e-3)):
             idx = [i for i, c in enumerate(L['cells']) if near(numbers(c), f * sc)] if L['cells'] else [None]
             for i in idx or [None]:
                 fld = dict(flux='ok', error='', date='', band='', limit='')
+                fld_terms = None
                 # error
                 if e is None:
                     fld['error'] = 'none'
                 elif ref in CONSTRUCTED:
-                    cand = set()            # the terms follow the flux on the line
+                    terms = None            # the terms follow the flux on the line
                     for k in [j for j, n in enumerate(L['nums']) if near([n], f * sc)]:
-                        cand |= CONSTRUCTED[ref](f, lim, [n / sc for n in L['nums'][k + 1:k + 3]])
-                    fld['error'] = 'recomputed' if any(abs(c - e) <= 2e-3 * e for c in cand) else ''
+                        t = [n / sc for n in L['nums'][k + 1:k + 3]]
+                        if any(abs(c - e) <= 2e-3 * e for c in CONSTRUCTED[ref](f, lim, t)):
+                            terms = t
+                    fld['error'] = 'recomputed' if terms is not None else ''
+                    fld_terms = terms
                 elif i is not None:
                     own = numbers(L['cells'][i])
                     own.remove(min(own, key=lambda n: abs(abs(n) - abs(f * sc))))
@@ -343,9 +360,9 @@ def check_row(r, lines, scales=(1.0, 1000.0, 1e-3)):
                     fld['date'] = fld['band'] = fld['limit'] = ''
                 score = sum(1 for v in fld.values() if v)
                 if best is None or score > best[0]:
-                    best = (score, dict(fld, unit=sc))
+                    best = (score, dict(fld, unit=sc, terms=fld_terms))
                 if score == 5:
-                    return dict(fld, unit=sc)
+                    return dict(fld, unit=sc, terms=fld_terms)
     return best[1] if best else None
 
 
@@ -404,6 +421,18 @@ def selftest(names, src, cache):
         ok = {k for k, x in base.items() if x[1] == 'verified'}
         tests = {}
         tests['errors x 10'] = [dict(r, err_mJy='%.6g' % (10 * float(r['err_mJy']))) if r['err_mJy'] else None for r in rows]
+        wrong = []
+        for r in rows:
+            fld = base[r['obs_id']][2]
+            new = None
+            if fld and fld.get('terms') and r['reference'] in WRONG_RECIPE and not int(r['limit_flag'] or 0):
+                e0 = float(r['err_mJy'])
+                alt = [w for w in WRONG_RECIPE[r['reference']](float(r['flux_mJy']), fld['terms'])
+                       if abs(w - e0) > 2.5e-3 * e0]
+                if alt:
+                    new = dict(r, err_mJy='%.4g' % max(alt, key=lambda w: abs(w - e0)))
+            wrong.append(new)
+        tests['constructed error with one tabulated term used twice'] = wrong
         tests['year + 1 (age unchanged)'] = [dict(r, date_iso=str(int(r['date_iso'][:4]) + 1) + r['date_iso'][4:])
                                              if not r['date_iso'].endswith('02-29') else None for r in rows]
         swapped = []

@@ -64,7 +64,7 @@ source paper that carries the flux, and tests five fields separately:
 | field | test | weaker outcomes that still pass |
 |---|---|---|
 | flux | value on the line, in the unit used by the rest of that paper | |
-| error | quoted error next to the flux; for SN 2020ywx and SN 2023fyq, whose archived errors we construct, recomputed from the tabulated terms | |
+| error | quoted error next to the flux; for SN 2020ywx and SN 2023fyq, whose archived errors we construct, recomputed from the tabulated terms, each term taken once from its own column | |
 | date | day, month and year printed on the line (or carried down inside the table) | `no year`: the table prints day and month only; `age`: the table gives no calendar date, and a tabulated age, (M)JD or epoch is matched, so the calendar date rests on the adopted explosion or discovery date |
 | band | the column header of the source names the frequency (`header`), or the frequency column of the table holds it (`column`) | `line`: the frequency is a number on the line, column not identified |
 | limit | the source marks the flux as an upper limit if and only if the row is flagged as one | |
@@ -98,6 +98,7 @@ the verified rows are tested again). Perturbed rows still accepted:
 | perturbation | accepted / perturbed |
 |---|---|
 | every error multiplied by ten | 0 / 1487 |
+| constructed error (SN 2020ywx) with one of its two tabulated terms used twice | 0 / 75 |
 | calendar year increased by one, age unchanged; tables that print the year | 0 / 1200 |
 | the same; tables without a printed year (not detectable from the source) | 454 / 454 |
 | the two commonest band labels of a paper exchanged; band from a header or a frequency column | 2 / 625 |

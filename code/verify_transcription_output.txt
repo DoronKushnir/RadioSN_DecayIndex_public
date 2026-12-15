@@ -3,57 +3,78 @@ sn1983n
 sn1984l    
 sn1990b    
 sn1982aa   
-sn2002ap   2002ApJ...577L...5B: 22 column, 3 full, 1 value
-     value  * sn2002ap-025 2002-03-08 1.43 GHz  0.157 +/- 0.034  limit=0  co-added epochs Mar 4.85 and 11.83; date is midpoint
-sn2001em   2020ApJ...902...55C: 81 full
-sn2004dk   2012ApJ...752...17W: 40 column, 2 full, 1 value
-     value    sn2004dk-037 2009-04-19 1.4 GHz  0.18 +/- 0.09  limit=0  from table footnote; S/N<3
-sn2004gq   2012ApJ...752...17W: 50 column, 12 full
-sn2004cc   2012ApJ...752...17W: 29 column, 4 full
-sn2007bg   2013MNRAS.428.1207S: 92 column, 4 full
-sn2007gr   2010ApJ...725..922S: 24 column, 3 value, 4 full, 1 absent
-     value    sn2007gr-003 2007-08-17 8.46 GHz  0.610 +/- 0.040  limit=0  initial report value quoted in text (Soderberg 2007 ATel); s
-     value    sn2007gr-017 2007-09-06 4.9 GHz  0.235 +/- 0.060  limit=0  e-VLBI integrated flux from text Sect 5.1; obs began Sep 6; 
-     value    sn2007gr-028 2007-11-05 4.9 GHz  0.064 +/- 0.013  limit=0  VLBI integrated flux approx 64 uJy without GBT and Hh; err i
-     absent   sn2007gr-029 2007-11-05 4.9 GHz  0.259 +/- 0.040  limit=0  quoted in text from Paragi+2010; Soderberg+ argue host conta
-sn2007uy   2013MNRAS.434.2032R: 36 full, 1 value; 2011ApJ...726...99V: 51 full
-     value    sn2007uy-002 2008-01-06 8.46 GHz  0.290 +/- 0.030  limit=0  quoted in text from Soderberg 2008 ATel 1350; same obs as fi
-sn2008d    2008Natur.453..469S: 89 full; 2011ApJ...726...99V: 51 full; 2009ApJ...694L...6B: 2 value, 1 absent
-     value    sn2008d-081 2008-02-08 8.4 GHz  1.5 +/- -  limit=0  text: total flux density ~1.5 mJy; image rms 0.090 mJy/beam;
-     absent * sn2008d-115 2008-05-21 5 GHz  0.320 +/- 0.021  limit=0  text: total flux density 320 uJy; err is image rms per beam;
-     value  * sn2008d-116 2008-05-21 8.4 GHz  0.160 +/- 0.022  limit=0  text: total flux density 160 uJy; err is image rms per beam;
-sn2008ax   2021ApJ...908...75B: 52 full
-sn2011ei   2013ApJ...767...71M: 31 full
-sn2011hs   2014MNRAS.439.1807B: 25 column, 6 full
-sn2012au   2014ApJ...797....2K: 18 full
-sn2016coi  2019ApJ...883..147T: 19 full
-sn2016gkg  2022ApJ...934..186N: 69 full
-ptf11qcj   2019ApJ...872..201P: 31 full
-sn2020oi   2020ApJ...903..132H: 84 full
-sn2018ivc  2023ApJ...945L...3M: 14 full
-sn2019oys  2024A&A...686A.129S: 115 full
-sn2004dj   2018ApJ...863..163N: 113 full
-sn2012aw   2014ApJ...782...30Y: 35 full
-sn2016x    2022A&A...666A..82R: 36 full
-sn1995n    2009ApJ...690.1839C: 83 full
-sn2005kd   2016MNRAS.462.1101D: 15 full
-sn2005ip   2026arXiv260516546K: 32 full
-sn2000ft   2009MNRAS.399.1641P: 6 value, 1 column; 2006ApJ...638..938A: 10 column, 5 full
-     value    sn2000ft-001 1998-04-08 8.4 GHz  0.028 +/- -  limit=1  upper limit (lsim) sigma level not stated; map rms 25 uJy/be
-     value    sn2000ft-002 1999-09-08 8.4 GHz  0.029 +/- -  limit=1  upper limit (lsim) sigma level not stated; map rms 25 uJy/be
-     value  * sn2000ft-017 2002-02-08 8.4 GHz  0.412 +/- 0.032  limit=0  background-subtracted peak (background 96 uJy removed); err 
-     value  * sn2000ft-020 2003-06-19 8.4 GHz  0.116 +/- 0.033  limit=0  background-subtracted peak (background 88 uJy removed); err 
-     value  * sn2000ft-021 2004-11-11 8.4 GHz  0.075 +/- 0.027  limit=0  background-subtracted peak (background 100 uJy removed); err
-     value    sn2000ft-022 2006-02-05 8.4 GHz  0.036 +/- 0.027  limit=0  background-subtracted peak (background 99 uJy removed); err 
-sn2008fq   2026arXiv260516546K: 11 full
-ptf11iqb   2026arXiv260516546K: 11 full
-at2014ge   2019ApJ...877...79C: 59 full
-sn2010p    2014MNRAS.440.1067R: 21 full
-sn2008bo   2021ApJ...908...75B: 16 full
-sn2020ywx  2025ApJ...983..101B: 88 full
-sn2023fyq  2025ApJ...995L..49B: 43 full
-sn2020qmp  2022A&A...660A.138S: 22 full
+sn2002ap   2002ApJ...577L...5B: 25 verified, 1 partial
+     partial* sn2002ap-025 2002-03-08 1.43 GHz  0.157 +/- 0.034  limit=0  [not matched: date]  co-added epochs Mar 4.85 and 11.83; date is midpoi
+sn2001em   2020ApJ...902...55C: 81 verified
+sn2004dk   2012ApJ...752...17W: 42 verified, 1 partial
+     partial  sn2004dk-037 2009-04-19 1.4 GHz  0.18 +/- 0.09  limit=0  [not matched: error, date, band]  from table footnote; S/N<3
+sn2004gq   2012ApJ...752...17W: 62 verified
+sn2004cc   2012ApJ...752...17W: 33 verified
+sn2007bg   2013MNRAS.428.1207S: 96 verified
+sn2007gr   2010ApJ...725..922S: 28 verified, 4 partial
+     partial  sn2007gr-003 2007-08-17 8.46 GHz  0.610 +/- 0.040  limit=0  [not matched: date, band, limit]  initial report value quoted in text (Soderberg 200
+     partial  sn2007gr-017 2007-09-06 4.9 GHz  0.235 +/- 0.060  limit=0  [not matched: date, band, limit]  e-VLBI integrated flux from text Sect 5.1; obs beg
+     partial  sn2007gr-028 2007-11-05 4.9 GHz  0.064 +/- 0.013  limit=0  [not matched: error, date]  VLBI integrated flux approx 64 uJy without GBT and
+     partial  sn2007gr-029 2007-11-05 4.9 GHz  0.259 +/- 0.040  limit=0  [not matched: error, date, band, limit]  quoted in text from Paragi+2010; Soderberg+ argue 
+sn2007uy   2013MNRAS.434.2032R: 36 verified, 1 partial; 2011ApJ...726...99V: 51 verified
+     partial  sn2007uy-002 2008-01-06 8.46 GHz  0.290 +/- 0.030  limit=0  [not matched: date, band, limit]  quoted in text from Soderberg 2008 ATel 1350; same
+sn2008d    2008Natur.453..469S: 89 verified; 2011ApJ...726...99V: 51 verified; 2009ApJ...694L...6B: 3 partial
+     partial  sn2008d-081 2008-02-08 8.4 GHz  1.5 +/- -  limit=0  [not matched: date, band, limit]  text: total flux density ~1.5 mJy; image rms 0.090
+     partial* sn2008d-115 2008-05-21 5 GHz  0.320 +/- 0.021  limit=0  [not matched: error, date, band, limit]  text: total flux density 320 uJy; err is image rms
+     partial* sn2008d-116 2008-05-21 8.4 GHz  0.160 +/- 0.022  limit=0  [not matched: date, band, limit]  text: total flux density 160 uJy; err is image rms
+sn2008ax   2021ApJ...908...75B: 52 verified
+sn2011ei   2013ApJ...767...71M: 31 verified
+sn2011hs   2014MNRAS.439.1807B: 29 verified, 2 partial
+     partial  sn2011hs-003 2011-11-24 5.5 GHz  0.17 +/- 0.05  limit=0  [not matched: date]  days since discovery=12; table prints 2011 Dec 24 
+     partial  sn2011hs-004 2011-11-24 9.0 GHz  0.65 +/- 0.13  limit=0  [not matched: date]  days since discovery=12; table prints 2011 Dec 24 
+sn2012au   2014ApJ...797....2K: 18 verified
+sn2016coi  2019ApJ...883..147T: 19 verified
+sn2016gkg  2022ApJ...934..186N: 69 verified
+ptf11qcj   2019ApJ...872..201P: 31 verified
+sn2020oi   2020ApJ...903..132H: 84 verified
+sn2018ivc  2023ApJ...945L...3M: 14 verified
+sn2019oys  2024A&A...686A.129S: 2 partial, 113 verified
+     partial  sn2019oys-001 2019-04-22 3 GHz  0.39 +/- -  limit=1  [not matched: date, band, limit]  VLASS epoch 1.2 (from text); 3sigma; PRE-DISCOVERY
+     partial  sn2019oys-106 2021-12-03 3 GHz  3.4 +/- 0.4  limit=0  [not matched: date, band, limit]  VLASS epoch 2.2 (from text); 823 d after discovery
+sn2004dj   2018ApJ...863..163N: 113 verified
+sn2012aw   2014ApJ...782...30Y: 35 verified
+sn2016x    2022A&A...666A..82R: 36 verified
+sn1995n    2009ApJ...690.1839C: 83 verified
+sn2005kd   2016MNRAS.462.1101D: 15 verified
+sn2005ip   2026arXiv260516546K: 32 verified
+sn2000ft   2009MNRAS.399.1641P: 7 partial; 2006ApJ...638..938A: 15 verified
+     partial  sn2000ft-001 1998-04-08 8.4 GHz  0.028 +/- -  limit=1  [not matched: band]  upper limit (lsim) sigma level not stated; map rms
+     partial  sn2000ft-002 1999-09-08 8.4 GHz  0.029 +/- -  limit=1  [not matched: band]  upper limit (lsim) sigma level not stated; map rms
+     partial  sn2000ft-005 2000-10-27 8.4 GHz  1.762 +/- 0.051  limit=0  [not matched: band]  background-subtracted peak (background 123 uJy rem
+     partial* sn2000ft-017 2002-02-08 8.4 GHz  0.412 +/- 0.032  limit=0  [not matched: band]  background-subtracted peak (background 96 uJy remo
+     partial* sn2000ft-020 2003-06-19 8.4 GHz  0.116 +/- 0.033  limit=0  [not matched: band]  background-subtracted peak (background 88 uJy remo
+     partial* sn2000ft-021 2004-11-11 8.4 GHz  0.075 +/- 0.027  limit=0  [not matched: band]  background-subtracted peak (background 100 uJy rem
+     partial  sn2000ft-022 2006-02-05 8.4 GHz  0.036 +/- 0.027  limit=0  [not matched: error]  background-subtracted peak (background 99 uJy remo
+sn2008fq   2026arXiv260516546K: 11 verified
+ptf11iqb   2026arXiv260516546K: 11 verified
+at2014ge   2019ApJ...877...79C: 59 verified
+sn2010p    2014MNRAS.440.1067R: 21 verified
+sn2008bo   2021ApJ...908...75B: 16 verified
+sn2020ywx  2025ApJ...983..101B: 88 verified
+sn2023fyq  2025ApJ...995L..49B: 43 verified
+sn2020qmp  2022A&A...660A.138S: 22 verified
 
-rows: 1935;  full 1366, column 293, no source 260, value 14, absent 2
-verified (full or column): 1659 of 1675 rows with a source
-rows of the headline fits (marked * above): full 503, no source 106, column 97, value 5, absent 1
+rows: 1935;  verified 1654, no source 260, partial 21
+verified in all five fields: 1654 of 1675 rows with a source
+   of which date: day, month and year printed: 1200
+   of which date: day and month printed, no year: 124
+   of which date: tabulated age or epoch only (calendar date rests on the adopted explosion or discovery date): 330
+   of which band: column header names the frequency: 330
+   of which band: frequency column of the table: 1167
+   of which band: a number on the line (column not identified): 157
+   of which error: recomputed from tabulated terms: 131
+rows of the headline fits (marked * above): verified 600, no source 106, partial 6
+
+negative controls: perturbed rows still accepted / rows perturbed (of those verified)
+   errors x 10                                          0 / 1487
+   year + 1, tables without a printed year (not detectable) 454 / 454
+   year + 1 (age unchanged)                             0 / 1200
+   two band labels exchanged, band matched as a number on the line 13 / 94
+   two band labels exchanged                            2 / 625
+   limit flags inverted                                 0 / 1654
+wrote data/transcription_check.csv

@@ -69,7 +69,7 @@ results in `data/*.json`, figures in `figures/`.
 | Section 7: SN 1979C forecast and what a new epoch decides | `proposal_sn1979c.py` | `proposal_sn1979c_output.txt`, `data/proposal_results.json` |
 | Section 7, last paragraph: what a new epoch adds for the other objects near the floor | `followup_candidates.py` | `followup_candidates_output.txt`, `data/followup_candidates.json` |
 | Section 3.1: the candidate ledger (116 objects, one recorded decision each) | `tools/build_candidate_ledger.py` (`--fetch` downloads the flux table of Bietenholz et al. 2021 from the publisher and checks its SHA-256) | `data/candidate_ledger.csv`; search reports and transcribed tables in `literature/census_extension_2026-12-11/` |
-| Appendix B: comparison of the transcribed fluxes with the tables of the source papers (`--fetch` downloads the sources that can be downloaded) | `tools/verify_transcription.py` | `code/verify_transcription_output.txt`, `data/transcription_check.csv` |
+| Appendix B: field-by-field comparison of the transcribed fluxes with the tables of the source papers (`--fetch` downloads the sources that can be downloaded; `--selftest` runs negative controls) | `tools/verify_transcription.py` | `code/verify_transcription_output.txt`, `data/transcription_check.csv` |
 | Section 3.1: data at the fitted frequencies after each window | `window_ledger.py` | `window_ledger_output.txt`, `data/window_ledger.csv` |
 | Section 3.1: source manifest of the headline fits (checked by `robustness.py`) | `headline_sources.py` | |
 | Section 4: expansion-informed margins for the alternative selections | `vlbi_test.py` | `vlbi_test_output.txt`, `data/vlbi_variants.json` |

@@ -12,9 +12,19 @@ responds to the choices that the formal error does not cover:
 
   log        headline fit (reproduced from bound_test.py)
   flux       Gaussian likelihood in flux (not log flux) for the same points
-  flux+lim   the same, with the upper limits inside the window added as
-             F = 0 +/- sigma (sigma = quoted error, or limit/3 for the
-             3-sigma limits tabulated without one)
+  flux+lim   the same, with the non-detections inside the window added through
+             a censored likelihood: a limit L = n sigma contributes
+             Phi((L - F_model)/sigma) (referee round 2; it replaces the earlier
+             F = 0 +/- sigma treatment, which pulled the model towards zero).
+             n is taken from the source where stated; where it is not, the fit
+             is run for n = 3 and for n = 2 and both are reported. Rows
+             published as a formal flux with an error (for example
+             0.03 +/- 0.12 mJy) enter as Gaussian measurements.
+  cal5       headline fit with 5 per cent of the flux added in quadrature to
+             every error (sensitivity to a missing calibration term)
+  forced     for tables cut at a signal-to-noise ratio: flux-space fit of all
+             formal fluxes in the window, including those below the cut and
+             negative ones (the cut selects on the dependent variable)
   hi         only frequencies >= 4.5 GHz (where the selection reaches lower)
   jackknife  range of Delta when each observing date is removed in turn
   curvature  decrease of chi2 when ONE extra term is added to the log model:
@@ -27,13 +37,16 @@ and a printed summary (code/robustness_output.txt via run_all.py).
 """
 import csv
 import json
+import re
 from pathlib import Path
 
 import numpy as np
-from scipy.optimize import least_squares
+from scipy.optimize import least_squares, minimize
+from scipy.special import log_ndtr
 
 from bound_test import DATA, bound_margin, fit_joint, read_table, select
 from cases import CASES
+from headline_sources import SOURCES
 
 HEADLINE = {   # object -> substring of the headline label in cases.py
     'sn1957d': '1990-2011 (CRB94', 'sn1970g': 'cliff only',
@@ -79,15 +92,16 @@ def log_fit(rows):
     return out
 
 
-def flux_fit(rows, limits=()):
-    """Weighted least squares in flux; limits enter as F = 0 +/- sigma."""
-    t = np.array([r['t'] for r in rows] + [l['t'] for l in limits])
-    nu = np.array([r['nu'] for r in rows] + [l['nu'] for l in limits])
-    f = np.array([r['f'] for r in rows] + [0.0] * len(limits))
-    e = np.array([r['e'] for r in rows] + [l['e'] for l in limits])
-    p0, *_ = fit_joint(rows)
-    tp = np.exp(np.mean(np.log([r['t'] for r in rows])))
-    nup = np.exp(np.mean(np.log([r['nu'] for r in rows])))
+def flux_fit(rows):
+    """Weighted least squares in flux (Gaussian likelihood in flux)."""
+    t = np.array([r['t'] for r in rows])
+    nu = np.array([r['nu'] for r in rows])
+    f = np.array([r['f'] for r in rows])
+    e = np.array([r['e'] for r in rows])
+    pos = [r for r in rows if r['f'] > 0]
+    p0, *_ = fit_joint(pos)
+    tp = np.exp(np.mean(np.log([r['t'] for r in pos])))
+    nup = np.exp(np.mean(np.log([r['nu'] for r in pos])))
 
     def model(p):
         return np.exp(p[0]) * (t / tp) ** p[1] * (nu / nup) ** (-p[2])
@@ -100,8 +114,61 @@ def flux_fit(rows, limits=()):
     return out
 
 
+def censored_fit(rows, limits, n_unknown=3.0):
+    """Flux-space fit with censored non-detections.
+
+    -2 ln L = sum ((F - M)/sigma)^2 - 2 sum ln Phi((L - M)/sigma_L),
+    where a limit quoted at n sigma has sigma_L = L/n. Limits whose level the
+    source does not state use n = n_unknown. The covariance is the inverse
+    Hessian of -ln L, scaled by max(1, chi2/dof) of the detections.
+    """
+    t = np.array([r['t'] for r in rows]); nu = np.array([r['nu'] for r in rows])
+    f = np.array([r['f'] for r in rows]); e = np.array([r['e'] for r in rows])
+    lt = np.array([l['t'] for l in limits]); lnu = np.array([l['nu'] for l in limits])
+    L = np.array([l['L'] for l in limits])
+    sL = np.array([l['L'] / (l['n'] or n_unknown) for l in limits])
+    pos = [r for r in rows if r['f'] > 0]
+    p0, *_ = fit_joint(pos)
+    tp = np.exp(np.mean(np.log([r['t'] for r in pos])))
+    nup = np.exp(np.mean(np.log([r['nu'] for r in pos])))
+
+    def m(p, t_, nu_):
+        return np.exp(p[0]) * (t_ / tp) ** p[1] * (nu_ / nup) ** (-p[2])
+
+    def chi2_det(p):
+        return float(np.sum(((m(p, t, nu) - f) / e) ** 2))
+
+    def nll(p):
+        return 0.5 * chi2_det(p) - float(np.sum(log_ndtr((L - m(p, lt, lnu)) / sL)))
+
+    sol = minimize(nll, p0, method='Nelder-Mead',
+                   options=dict(xatol=1e-7, fatol=1e-10, maxiter=20000, maxfev=20000))
+    sol = minimize(nll, sol.x, method='BFGS')
+    p = sol.x
+    H = np.empty((3, 3))
+    h = 1e-4 * np.maximum(1.0, np.abs(p))
+    for i in range(3):
+        for j in range(3):
+            ei, ej = np.eye(3)[i] * h[i], np.eye(3)[j] * h[j]
+            H[i, j] = (nll(p + ei + ej) - nll(p + ei - ej) - nll(p - ei + ej)
+                       + nll(p - ei - ej)) / (4 * h[i] * h[j])
+    V = np.linalg.inv(H)
+    out = summary(p, V, chi2_det(p), len(f) - 3)
+    out['N'] = len(f)
+    return out
+
+
+LEVEL = re.compile(r'(\d(?:\.\d)?)\s*-?\s*sigma')
+
+
 def read_limits(name, sel):
-    out = []
+    """Non-detections inside the window of a selection.
+
+    Returns (limits, formal): limits are dicts t, nu, L, n (n = None when the
+    source does not state the confidence level); formal are rows published as
+    flux +/- error without a stated level, which enter as measurements.
+    """
+    limits, formal = [], []
     with open(DATA / f'{name}.csv') as fh:
         for r in csv.DictReader(fh):
             if not int(r.get('limit_flag') or 0):
@@ -120,12 +187,46 @@ def read_limits(name, sel):
                 continue
             if any(tag in r['notes'] for tag in sel.get('exclude_notes', ())):
                 continue
+            lev = LEVEL.search(r['notes'].lower())
+            flux = float(r['flux_mJy'])
+            err = float(r['err_mJy']) if r['err_mJy'] else None
+            if err and flux / err >= 1.9:
+                # limit tabulated together with its 1 sigma: the level is their ratio
+                limits.append(dict(t=t, nu=nu, L=flux, n=flux / err))
+            elif err:
+                # published as a formal flux (e.g. 0.03 +/- 0.12 mJy)
+                formal.append(dict(t=t, nu=nu, f=flux, e=err))
+            elif lev:
+                limits.append(dict(t=t, nu=nu, L=flux, n=float(lev.group(1))))
+            else:
+                limits.append(dict(t=t, nu=nu, L=flux, n=None))
+    return limits, formal
+
+
+def read_forced(name, sel):
+    """All formal fluxes of a selection that has a signal-to-noise cut,
+    including the rows below the cut and non-positive fluxes."""
+    rows = []
+    with open(DATA / f'{name}.csv') as fh:
+        for r in csv.DictReader(fh):
+            if int(r.get('limit_flag') or 0):
+                continue
             try:
-                sig = float(r['err_mJy'])
-            except ValueError:
-                sig = float(r['flux_mJy']) / 3.0       # tabulated 3-sigma limit
-            out.append(dict(t=t, nu=nu, e=sig))
-    return out
+                f_, e_ = float(r['flux_mJy']), float(r['err_mJy'])
+            except (ValueError, TypeError):
+                continue
+            if e_ <= 0:
+                continue
+            rows.append(dict(id=r['obs_id'], date=r['date_iso'], t=float(r['age_yr']),
+                             nu=float(r['freq_GHz']), f=1.0, e=1.0, f_true=f_, e_true=e_,
+                             comp=(r.get('component') or 'total').strip() or 'total',
+                             ref=r.get('reference', ''), notes=r.get('notes', '')))
+    s2 = dict(sel, min_snr=None, sources=None)
+    return [dict(r, f=r['f_true'], e=r['e_true']) for r in select(rows, **s2)]
+
+
+def cal_fit(rows, frac=0.05):
+    return log_fit([dict(r, e=float(np.hypot(r['e'], frac * r['f']))) for r in rows])
 
 
 def curvature(rows):
@@ -233,10 +334,21 @@ if __name__ == '__main__':
         sel = headline(name)
         allrows = read_table(name)
         rows = select(allrows, **sel)
-        lims = read_limits(name, sel)
-        res = dict(log=log_fit(rows), flux=flux_fit(rows),
-                   flux_lim=flux_fit(rows, lims) if lims else None, n_limits=len(lims),
-                   snr_min=min(r['f'] / r['e'] for r in rows))
+        got = tuple(sorted({r['ref'] for r in rows}))
+        assert got == SOURCES[name], f'{name}: sources of the headline fit changed: {got}'
+        lims, formal = read_limits(name, sel)
+        n_unk = sum(1 for l in lims if l['n'] is None)
+        res = dict(log=log_fit(rows), flux=flux_fit(rows), n_limits=len(lims) + len(formal),
+                   n_unknown=n_unk, snr_min=min(r['f'] / r['e'] for r in rows))
+        both = rows + formal
+        res['flux_lim'] = censored_fit(both, lims, 3.0) if (lims or formal) else None
+        res['flux_lim2'] = censored_fit(both, lims, 2.0) if n_unk else None
+        res['cal5'] = cal_fit(rows)
+        res['forced'] = None
+        if sel.get('min_snr'):
+            fr = read_forced(name, sel)
+            res['n_forced'] = len(fr) - len(rows)
+            res['forced'] = flux_fit(fr) if len(fr) > len(rows) else None
         hi = [r for r in rows if r['nu'] >= NU_HI]
         res['hi'] = log_fit(hi) if 0 < len(hi) < len(rows) else None
         res['jackknife'] = jackknife(rows)
@@ -249,6 +361,10 @@ if __name__ == '__main__':
             name, len(rows), fmt(res['log']), fmt(res['flux']), fmt(res['flux_lim']),
             fmt(res['hi']), ('%+.2f..%+.2f' % jk) if jk else '   --',
             ' / '.join('--' if cv[k] is None else '%.1f' % cv[k] for k in ('tt', 'tnu', 'nunu'))))
+        print('            5 per cent error floor: %s (chi2/dof=%.1f/%d)   limits: %d (%d of unknown level%s)%s' % (
+            fmt(res['cal5']), res['cal5']['chi2'], res['cal5']['dof'], res['n_limits'], n_unk,
+            (', 2 sigma assumed: ' + fmt(res['flux_lim2'])) if n_unk else '',
+            ('   all formal fluxes (+%d): %s' % (res['n_forced'], fmt(res['forced']))) if res['forced'] else ''))
         for lab, v in res['extra'].items():
             print('            %-52s %s  (N=%s, chi2/dof=%s)' % (
                 lab, fmt(v), v and v['N'], v and '%.1f/%d' % (v['chi2'], v['dof'])))

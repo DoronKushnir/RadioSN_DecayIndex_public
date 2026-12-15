@@ -1,0 +1,12 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2016-02-09,4.5476,4.999,0.1374,0.0291,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 1662 d after discovery; Table 2 epoch 1661.0 d
+2016-02-09,4.5476,7.400,0.0836,0.0145,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 1662 d after discovery; Table 2 epoch 1661.0 d
+2016-02-09,4.5476,9.775,0.0586,0.0084,0,VLA-C,2026arXiv260516546K,date from age; Table A1 epoch 1662 d after discovery; Table 2 epoch 1661.0 d
+2017-11-18,6.3220,6.050,0.0298,0.0066,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 2309 d after discovery; Table 2 epoch 2309.1 d
+2017-11-18,6.3220,9.775,0.0169,0.0052,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 2309 d after discovery; Table 2 epoch 2309.1 d
+2017-11-26,6.3436,2.988,0.3948,,1,VLASS,2026arXiv260516546K,3sigma upper limit; VLASS Quick Look forced photometry; table Config column reads A; date from age; epoch 2317 d after discovery
+2017-12-14,6.3929,6.050,0.0247,0.0067,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 2335 d after discovery; Table 2 epoch 2335.0 d
+2017-12-14,6.3929,9.775,0.0174,0.0054,0,VLA-B,2026arXiv260516546K,date from age; Table A1 epoch 2335 d after discovery; Table 2 epoch 2335.0 d
+2020-10-20,9.2430,2.988,0.5053,,1,VLASS,2026arXiv260516546K,3sigma upper limit; VLASS Quick Look forced photometry; table Config column reads B; date from age; epoch 3376 d after discovery
+2023-03-26,11.6715,2.988,0.5317,,1,VLASS,2026arXiv260516546K,3sigma upper limit; VLASS Quick Look forced photometry; table Config column reads C; date from age; epoch 4263 d after discovery
+2025-10-07,14.2067,2.988,0.4975,,1,VLASS,2026arXiv260516546K,3sigma upper limit; VLASS Quick Look forced photometry; table Config column reads D; date from age; epoch 5189 d after discovery

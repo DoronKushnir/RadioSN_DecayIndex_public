@@ -1,0 +1,23 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+1998-04-08,-2.0890,8.4,0.028,,1,VLA-A,2009MNRAS.399.1641P,upper limit (lsim) sigma level not stated; map rms 25 uJy/beam; pre-explosion
+1999-09-08,-0.6708,8.4,0.029,,1,VLA-A,2009MNRAS.399.1641P,upper limit (lsim) sigma level not stated; map rms 25 uJy/beam; pre-explosion; same obs as 2006ApJ...638..938A (dated 9 Sep there)
+1999-09-09,-0.6680,8.4,0.10,,1,VLA-A,2006ApJ...638..938A,upper limit; sigma level not stated; pre-explosion; same obs as 2009MNRAS.399.1641P (dated 8 Sep there)
+2000-10-27,0.4654,8.4,1.60,0.03,0,VLA-A,2006ApJ...638..938A,discovery epoch; 2009MNRAS.399.1641P states 1.60 was a mistake and 1.70 should have been reported; same obs as 2009MNRAS.399.1641P
+2000-10-27,0.4654,8.4,1.762,0.051,0,VLA-A,2009MNRAS.399.1641P,background-subtracted peak (background 123 uJy removed); err = rms and 2 per cent in quadrature plus 13 uJy background term linearly; same obs as 2006ApJ...638..938A
+2000-11-17,0.5229,1.6,0.39,,1,MERLIN,2006ApJ...638..938A,3sigma; text says marginally detected at 3sigma level but tabulated as upper limit
+2001-02-13,0.7639,8.4,1.56,0.08,0,VLA-A/B,2006ApJ...638..938A,lower resolution A/B configuration; ring structure not resolved; not re-measured in 2009MNRAS.399.1641P
+2001-02-23,0.7912,5,1.77,0.10,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out
+2001-05-14,1.0103,5,1.48,0.12,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out
+2001-06-02,1.0623,5,1.33,0.12,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out; table gives June 2; text gives June 1
+2001-06-04,1.0678,5,1.28,0.10,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out
+2001-09-11,1.3388,5,0.84,0.13,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out
+2001-09-24,1.3744,5,0.88,0.12,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out
+2001-11-06,1.4921,5,0.71,0.14,0,MERLIN,2006ApJ...638..938A,50 mas resolution; diffuse emission resolved out
+2002-01-24,1.7084,1.6,0.34,,1,MERLIN,2006ApJ...638..938A,3sigma; text says marginally detected at 3sigma level but tabulated as upper limit
+2002-02-08,1.7495,8.4,0.44,0.05,0,VLA-A,2006ApJ...638..938A,same obs as 2009MNRAS.399.1641P
+2002-02-08,1.7495,8.4,0.412,0.032,0,VLA-A,2009MNRAS.399.1641P,background-subtracted peak (background 96 uJy removed); err = rms and 2 per cent in quadrature plus 13 uJy background term linearly; same obs as 2006ApJ...638..938A
+2002-03-13,1.8398,1.6,0.50,,1,MERLIN,2006ApJ...638..938A,3sigma upper limit; not detected
+2003-06-19,3.1075,8.4,0.13,0.03,0,VLA-A,2006ApJ...638..938A,same obs as 2009MNRAS.399.1641P
+2003-06-19,3.1075,8.4,0.116,0.033,0,VLA-A,2009MNRAS.399.1641P,background-subtracted peak (background 88 uJy removed); err = rms and 2 per cent in quadrature plus 13 uJy background term linearly; same obs as 2006ApJ...638..938A
+2004-11-11,4.5065,8.4,0.075,0.027,0,VLA-A,2009MNRAS.399.1641P,background-subtracted peak (background 100 uJy removed); err = rms and 2 per cent in quadrature plus 13 uJy background term linearly
+2006-02-05,5.7413,8.4,0.036,0.027,0,VLA-A,2009MNRAS.399.1641P,background-subtracted peak (background 99 uJy removed); err = rms and 2 per cent in quadrature plus 13 uJy background term linearly; only 1.3sigma significance

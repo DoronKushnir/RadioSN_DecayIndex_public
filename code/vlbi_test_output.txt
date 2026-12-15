@@ -68,3 +68,17 @@ SN 2011dh  [decline, 0.15-3.5 yr, >=4.4 GHz]
    physical-branch solution: k = 1.66 (+0.13/-0.20), n = 14.1 (+19.3/-4.8)
 
 wrote ../data/vlbi_results.json
+
+========================================================================================
+m-informed margin for alternative selections
+========================================================================================
+sn1993j   nu >= 1.2 GHz (headline)                     N=34 chi2/dof= 156.8/31  Delta=-0.82+/-0.25 (3.2 sigma)  Delta_m=-1.35 (+0.25/-0.25)  5.4 sigma
+sn1993j   nu >= 4.5 GHz                                N=23 chi2/dof=  64.8/20  Delta=-0.50+/-0.25 (2.1 sigma)  Delta_m=-1.11 (+0.24/-0.24)  4.7 sigma
+sn1993j   nu >= 8 GHz                                  N=16 chi2/dof=  47.6/13  Delta=-0.39+/-0.36 (1.1 sigma)  Delta_m=-0.99 (+0.34/-0.34)  2.9 sigma
+sn1993j   later half, 10.5-13.6 yr                     N=18 chi2/dof=  44.7/15  Delta=-2.38+/-0.56 (4.2 sigma)  Delta_m=-2.92 (+0.56/-0.56)  5.2 sigma
+sn1986j   headline                                     N=19 chi2/dof=  31.6/16  Delta=-1.17+/-0.22 (5.3 sigma)  Delta_m=-1.93 (+0.18/-0.18)  10.8 sigma
+sn1986j   nu >= 1.2 GHz (without the 0.32 GHz flux)    N=17 chi2/dof=  26.0/14  Delta=-0.90+/-0.42 (2.1 sigma)  Delta_m=-1.72 (+0.32/-0.32)  5.4 sigma
+sn1996cr  headline                                     N=11 chi2/dof=   2.4/8   Delta=-0.82+/-0.13 (6.5 sigma)  Delta_m=-1.75 (+0.35/-0.35)  5.1 sigma
+sn1996cr  one of the two same-day 2.1 GHz fluxes       N=10 chi2/dof=   2.3/7   Delta=-0.80+/-0.14 (5.7 sigma)  Delta_m=-1.73 (+0.35/-0.35)  4.9 sigma
+sn1996cr  with the two RACS catalogue fluxes           N=13 chi2/dof=  10.3/10  Delta=-0.80+/-0.10 (8.2 sigma)  Delta_m=-1.73 (+0.34/-0.34)  5.1 sigma
+wrote ../data/vlbi_variants.json

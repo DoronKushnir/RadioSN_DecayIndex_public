@@ -1,0 +1,60 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2014-10-31,0.0972,4.799,2.938,0.151,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Oct 31.5; tabulated age 35.5 d; error is map rms plus 5 per cent in quadrature
+2014-10-31,0.0972,7.099,2.213,0.117,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Oct 31.5; tabulated age 35.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,1.515,1.420,0.123,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,4.799,2.520,0.131,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,7.099,1.858,0.097,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,13.499,0.886,0.046,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,15.999,0.696,0.040,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,19.199,0.583,0.038,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-12,0.1300,24.499,0.429,0.039,0,VLA-C,2019ApJ...877...79C,Table 2 (VLA); UT 2014 Nov 12.5; tabulated age 47.5 d; error is map rms plus 5 per cent in quadrature
+2014-11-26,0.1673,1.39,1.54,0.17,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2014 Nov 26.1; tabulated age 61.1 d; error is JMFIT plus 10 per cent in quadrature
+2014-12-03,0.1862,0.61,0.47,0.12,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2014 Dec 03.0; tabulated age 68.0 d; error is JMFIT plus 10 per cent in quadrature
+2014-12-14,0.2163,1.39,1.63,0.18,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2014 Dec 14.0; tabulated age 79.0 d; error is JMFIT plus 10 per cent in quadrature
+2014-12-21,0.2379,0.61,0.53,0.11,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2014 Dec 21.9; tabulated age 86.9 d; error is JMFIT plus 10 per cent in quadrature
+2015-01-08,0.2858,1.515,2.404,0.142,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,2.529,3.238,0.165,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,3.469,2.707,0.137,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,4.799,2.151,0.109,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,7.099,1.495,0.076,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,13.499,0.781,0.041,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,15.999,0.622,0.032,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,19.199,0.495,0.036,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-08,0.2858,24.499,0.367,0.030,0,VLA-CnB,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Jan 08.4; tabulated age 103.4 d; error is map rms plus 5 per cent in quadrature
+2015-01-29,0.3444,1.39,3.18,0.33,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jan 29.8; tabulated age 125.8 d; error is JMFIT plus 10 per cent in quadrature
+2015-02-03,0.3562,0.61,1.00,0.18,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Feb 03.1; tabulated age 130.1 d; error is JMFIT plus 10 per cent in quadrature
+2015-03-14,0.4649,0.61,1.56,0.19,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Mar 14.8; tabulated age 169.8 d; error is JMFIT plus 10 per cent in quadrature
+2015-04-22,0.5697,1.515,1.793,0.111,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,2.529,1.186,0.064,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,3.469,0.886,0.051,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,4.799,0.683,0.038,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,7.099,0.476,0.028,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,13.499,0.224,0.021,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,15.999,0.162,0.024,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,19.199,0.181,0.018,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-04-22,0.5697,24.499,0.124,0.019,0,VLA-B,2019ApJ...877...79C,Table 2 (VLA); UT 2015 Apr 22.1; tabulated age 207.1 d; error is map rms plus 5 per cent in quadrature
+2015-05-01,0.5958,0.61,1.98,0.25,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 May 01.6; tabulated age 217.6 d; error is JMFIT plus 10 per cent in quadrature
+2015-05-30,0.6746,1.39,1.65,0.19,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 May 30.4; tabulated age 246.4 d; error is JMFIT plus 10 per cent in quadrature
+2015-06-06,0.6938,0.61,2.48,0.28,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jun 06.4; tabulated age 253.4 d; error is JMFIT plus 10 per cent in quadrature
+2015-07-04,0.7704,1.39,1.33,0.17,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jul 04.4; tabulated age 281.4 d; error is JMFIT plus 10 per cent in quadrature
+2015-07-10,0.7877,0.61,2.21,0.37,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jul 10.7; tabulated age 287.7 d; error is JMFIT plus 10 per cent in quadrature
+2015-07-13,0.7953,0.33,1.086,,1,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jul 13.5; tabulated age 290.5 d; 3sigma (limit equals 3x tabulated map rms 362 uJy/beam)
+2015-07-17,0.8063,1.39,1.14,0.13,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jul 17.5; tabulated age 294.5 d; error is JMFIT plus 10 per cent in quadrature
+2015-07-26,0.8318,0.61,2.26,0.27,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Jul 26.8; tabulated age 303.8 d; error is JMFIT plus 10 per cent in quadrature
+2015-07-31,0.8435,1.515,1.010,0.130,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-07-31,0.8435,2.529,0.500,0.036,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-07-31,0.8435,3.469,0.466,0.038,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-07-31,0.8435,4.799,0.452,0.032,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-07-31,0.8435,7.099,0.241,0.019,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-07-31,0.8435,8.599,0.193,0.017,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-07-31,0.8435,10.999,0.181,0.014,0,VLA-A,2019ApJ...877...79C,Table 2 (VLA); UT 2015 July 31.1; tabulated age 307.1 d; error is map rms plus 5 per cent in quadrature
+2015-08-17,0.8912,1.39,0.90,0.11,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Aug 17.5; tabulated age 325.5 d; error is JMFIT plus 10 per cent in quadrature
+2015-08-21,0.9024,1.39,1.01,0.15,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Aug 21.6; tabulated age 326.6 d; error is JMFIT plus 10 per cent in quadrature; tabulated age 326.6 inconsistent with date (329.6)
+2015-09-18,0.9788,1.39,0.85,0.17,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Sep 18.5; tabulated age 357.5 d; error is JMFIT plus 10 per cent in quadrature
+2015-09-21,0.9864,0.33,3.87,,1,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Sep 21.3; tabulated age 360.3 d; 3sigma (limit equals 3x tabulated map rms 1290 uJy/beam)
+2015-09-25,0.9974,0.61,1.92,0.23,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2015 Sep 25.3; tabulated age 364.3 d; error is JMFIT plus 10 per cent in quadrature
+2016-10-21,2.0698,0.33,1.85,0.45,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2016 Oct 21.0; tabulated age 756.0 d; error is JMFIT plus 15 per cent in quadrature
+2017-04-21,2.5697,1.39,0.22,0.06,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2017 Apr 21.6; tabulated age 938.6 d; error is JMFIT plus 10 per cent in quadrature
+2017-04-27,2.5859,0.33,0.72,0.31,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2017 Apr 27.5; tabulated age 944.5 d; error is JMFIT plus 15 per cent in quadrature
+2017-04-29,2.5916,0.61,0.57,0.11,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2017 Apr 29.6; tabulated age 946.6 d; error is JMFIT plus 10 per cent in quadrature
+2017-11-27,3.1704,0.33,0.89,0.38,0,GMRT,2019ApJ...877...79C,Table 1 (GMRT); UT 2017 Nov 27.0; tabulated age 1158.0 d; error is JMFIT plus 15 per cent in quadrature

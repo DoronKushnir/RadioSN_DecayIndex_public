@@ -15,13 +15,33 @@ DATA = Path(__file__).resolve().parent.parent / 'data'
 results = json.load(open(DATA / 'census_results.json'))
 
 # (object, label substring) -> (plot label, class)
-# classes: violator / conditional / floor / pass
+# The class of a headline fit is computed (second referee round) by the rule of
+# Table 1: 'violator' = below -2 sigma with an adequate fit; 'conditional' =
+# below -2 sigma with a qualification (fewer than 3 degrees of freedom,
+# chi2/dof > 5, an evolving spectrum, or the low-frequency absorption of
+# SN 1988Z); 'floor' = within 2 sigma; 'pass' = above +2 sigma. The class
+# written in the list is used only for the earlier, non-headline windows.
+QUALIFIED = {'sn2004cc', 'sn1988z'}
+EARLIER = {'1993J early', '1979C early', '1980K', '2001gd'}
+
+
+def klass(obj, r):
+    x = r['delta'] / r['ed']
+    if x > 2:
+        return 'pass'
+    if x >= -2:
+        return 'floor'
+    ok = r['dof'] >= 3 and r['chi2'] / r['dof'] <= 5 and obj not in QUALIFIED
+    return 'violator' if ok else 'conditional'
+
+
+
 HEADLINE = [
     ('sn1986j', 'BB17 fit window',      '1986J shell',        'violator'),
     ('sn1957d', '1990-2011 (CRB94',     '1957D',              'violator'),
     ('sn1993j', 'post-break, 8.6',      '1993J post-break',   'violator'),
     ('sn1996cr', 'post-turnover',       '1996cr',             'violator'),
-    ('sn1970g', 'cliff only',           '1970G (cond.)',      'conditional'),
+    ('sn1970g', 'cliff only',           '1970G',      'conditional'),
     ('sn1988z', 'late decline, 5.4',    '1988Z',              'floor'),
     ('sn1979c', 'late decline, 21.5-42 yr, >=1.2', '1979C late', 'floor'),
     ('sn1993j', 'interacting phase',    '1993J early',        'pass'),
@@ -79,7 +99,7 @@ ax.text(1.11, -5.05, 'fossil band', rotation=-31, fontsize=9,
         color='steelblue')
 
 OFFSETS = {'1986J shell': (-9, -15), '1957D': (-8, 6), '1993J post-break': (9, 6),
-           '1996cr': (-8, -14), '1970G (cond.)': (8, -13), '1988Z': (7, -13),
+           '1996cr': (-8, -14), '1970G': (8, -13), '1988Z': (7, -13),
            '1979C late': (8, 3), '1993J early': (6, 4), '1979C early': (6, -12),
            '1980K': (-6, -13), '1980K step': (-7, -13), '1978K': (6, 4),
            '1994I': (8, 3), '2001gd': (-8, 3), '2001gd post': (7, 2),
@@ -88,6 +108,8 @@ OFFSETS = {'1986J shell': (-9, -15), '1957D': (-8, 6), '1993J post-break': (9, 6
            '2011dh': (6, -11)}
 for obj, key, lab, cls in HEADLINE:
     r = next(r for r in results if r['name'] == obj and key in r['label'])
+    if lab not in EARLIER:
+        cls = klass(obj, r)
     mk, c, ms = STYLE[cls]
     ax.errorbar(r['alpha'], r['b'], xerr=r['ea'], yerr=r['eb'], fmt=mk, ms=ms,
                 color=c, capsize=2, lw=1.1, zorder=4 if cls != 'pass' else 3)
@@ -100,7 +122,7 @@ for obj, key, lab, cls in HEADLINE:
 # (formerly the separate fig_fossil.py): (label, measured-fit key, alpha, ea).
 #   SN 1957D: best intrinsic estimate; SN 1970G: 2011 two-frequency index.
 for obj, key, a_int, ea_int, cls in [
-        ('sn1957d', '1990-2011 (CRB94', 0.55, 0.10, 'violator'),
+        ('sn1957d', '1990-2011 (CRB94', 0.55, 0.10, 'conditional'),
         ('sn1970g', 'cliff only', 0.79, 0.20, 'conditional')]:
     r = next(r for r in results if r['name'] == obj and key in r['label'])
     mk, c, ms = STYLE[cls]
@@ -121,10 +143,8 @@ EXT_OFFSETS = {'sn2004cc': (-8, -13), 'sn2001em': (-8, 4), 'sn1995n': (10, -11),
                'ptf11iqb': (8, 5), 'sn2008fq': (8, 4), 'sn2005ip': (10, 3)}
 for obj, key in EXT_HEADLINE.items():
     r = next(r for r in results if r['name'] == obj and r['label'] == key)
-    near = r['delta'] < 2 * r['ed'] or obj == 'sn2005ip'
-    # a margin known to worse than 0.6 says little: drawn as a faint point
-    cls = ('conditional' if r['delta'] < -2 * r['ed'] else
-           'floor' if near and r['ed'] < 0.6 else 'pass')
+    near = r['delta'] <= 2 * r['ed'] or obj == 'sn2005ip'
+    cls = klass(obj, r)
     mk, c, ms = STYLE[cls]
     ax.errorbar(r['alpha'], r['b'], xerr=r['ea'], yerr=r['eb'], fmt=mk, ms=ms,
                 color=c, capsize=2, lw=0.8 if cls == 'pass' else 1.1,
@@ -135,12 +155,12 @@ for obj, key in EXT_HEADLINE.items():
                     textcoords='offset points', xytext=(dx, dy), fontsize=7.5,
                     color=c, ha='left' if dx > 0 else 'right')
 
-for cls, lab in [('violator', 'below the floor'),
-                 ('conditional', 'below, qualified'),
-                 ('floor', 'consistent with the floor'), ('pass', 'above, or unconstrained')]:
+for cls, lab in [('violator', r'below $-2\sigma$, adequate fit'),
+                 ('conditional', r'below $-2\sigma$, qualified'),
+                 ('floor', r'within $2\sigma$ of the floor'), ('pass', r'above $+2\sigma$')]:
     mk, c, ms = STYLE[cls]
     ax.plot([], [], mk, ms=ms, color=c, label=lab)
-ax.plot([], [], 'o', ms=6, mfc='white', mec='crimson',
+ax.plot([], [], 'D', ms=6, mfc='white', mec='darkorange',
         label=r'intrinsic-$\alpha$ estimate')
 ax.legend(fontsize=8, loc='lower left', frameon=True, framealpha=0.95)
 

@@ -1,0 +1,152 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2018-06-21,0.0136,215.5,15.14,0.56,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 5.39 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-21,0.0136,231.5,16.19,0.65,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 5.39 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-22,0.0161,215.5,31.17,0.87,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 6.31 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-22,0.0161,231.5,31.36,0.97,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 6.31 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-23,0.0190,215.5,40.19,0.56,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 7.37 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-23,0.0190,231.5,41.92,0.66,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 7.37 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-23,0.0191,330.8,36.39,2.25,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 7.41 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-23,0.0191,346.8,30.7,1.99,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 7.41 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-24,0.0217,215.5,41.19,0.47,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 8.37 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-24,0.0217,231.5,41.44,0.56,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 8.37 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-24,0.0217,344.8,26.74,1.42,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 8.38 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-24,0.0217,360.8,22.79,1.63,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 8.38 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-25,0.0241,243.3,35.21,0.75,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 9.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-25,0.0241,259.3,36.1,1.0,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 9.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-25,0.0242,341.5,22.85,1.53,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 9.28 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-25,0.0242,357.5,25.84,2.5,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 9.28 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-26,0.0275,5.5,0.15,,1,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 10.48 d from MJD 58285.0; formal error only; systematic about 10 per cent; limit level not stated in table (figure caption says non-detections are 3sigma)
+2018-06-26,0.0275,9.0,0.27,0.06,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 10.48 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-26,0.0275,34.0,5.6,0.16,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 10.48 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-26,0.0269,243.3,36.6,0.81,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 10.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-26,0.0269,259.3,31.21,0.92,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 10.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-26,0.0269,341.5,19.49,1.47,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 10.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-26,0.0269,357.5,17.42,2.8,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 10.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-27,0.0312,1.25,0.075,,1,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Jun 27.83; published age 11.39 d; sigma level of limit not stated in the table
+2018-06-27,0.0296,243.3,22.14,1.05,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 11.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-27,0.0296,259.3,20.02,1.28,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 11.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-29,0.0357,5.5,0.22,0.05,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 13.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-29,0.0357,9.0,0.52,0.04,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 13.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-29,0.0357,16.7,1.5,0.1,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 13.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-29,0.0357,21.2,2.3,0.3,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 13.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-29,0.0357,34.0,7.6,0.5,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 13.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-06-29,0.0352,215.5,35.67,0.81,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 13.3 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-29,0.0352,231.5,32.94,1.01,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 13.3 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-30,0.0381,215.5,42.05,0.5,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 14.37 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-30,0.0381,231.5,38.71,0.58,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 14.37 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-30,0.0372,336.5,29.4,2.94,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.03 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0372,338.5,29.1,2.91,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.03 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0381,344.8,26.85,2.22,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 14.36 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-30,0.0372,348.5,28.49,2.85,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.03 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0372,350.5,28.29,2.83,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.03 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0381,360.8,26.13,2.77,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 14.36 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-06-30,0.0375,398.0,26.46,2.65,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.14 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0375,400.0,26.21,2.62,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.14 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0375,410.0,25.69,2.57,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.14 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-06-30,0.0375,412.0,25.95,2.6,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 14.14 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-01,0.0405,225.0,30.82,2.41,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 15.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-01,0.0405,233.0,28.64,4.0,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 15.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-01,0.0405,241.0,27.41,3.21,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 15.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-01,0.0405,249.0,15.4,4.74,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 15.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-03,0.0466,5.5,0.41,0.04,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 17.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-07-03,0.0466,9.0,0.99,0.03,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 17.47 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-07-03,0.0461,234.6,36.57,1.55,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 17.29 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-03,0.0461,250.6,34.04,1.81,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 17.29 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-04,0.0492,217.5,52.52,0.55,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 18.4 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-04,0.0492,233.5,49.32,0.65,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 18.4 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-05,0.0531,1.25,0.069,,1,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Jul 05.83; published age 19.39 d; sigma level of limit not stated in the table
+2018-07-05,0.0525,34.0,14.26,0.21,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 19.615 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-07-05,0.0515,193.5,59.27,1.49,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 19.25 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-05,0.0515,202.0,56.03,1.5,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 19.25 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-05,0.0515,209.5,55.09,1.39,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 19.25 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-05,0.0515,218.0,54.54,1.33,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 19.25 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-06,0.0543,215.5,50.6,1.69,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 20.28 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-06,0.0543,231.5,49.16,1.84,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 20.28 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-06,0.0543,267.0,41.69,1.62,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 20.28 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-06,0.0543,283.0,37.84,1.63,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 20.28 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-08,0.0590,22.3,5.85,0.61,0,VLBI,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-07-08; published phase 21.6 d; bandwidth 0.3 GHz; uncertainty includes systematics
+2018-07-08,0.0591,90.5,91.18,4.6,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.02 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,92.5,92.31,4.6,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.02 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,102.5,93.97,4.7,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.02 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,104.5,93.57,4.7,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.02 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,138.0,85.1,4.3,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.04 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,140.0,84.58,4.2,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.04 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,150.0,80.62,4.0,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.04 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-08,0.0591,152.0,79.71,4.0,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 22.04 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-09,0.0619,671.0,31.5,6.3,0,ALMA,2019ApJ...871...73H,Table 1; date from age; published age 23.06 d from MJD 58285.0; ALMA systematic about 5 per cent (Bands 3-4) or 10 per cent (Bands 7-8) or 20 per cent (Band 9) per caption
+2018-07-10,0.0656,215.5,55.57,0.53,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 24.39 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-10,0.0656,231.5,53.2,0.6,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 24.39 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-10,0.0656,333.0,23.98,1.39,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 24.4 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-10,0.0656,349.0,28.46,1.37,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 24.4 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-12,0.0707,215.6,38.83,1.2,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 26.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-12,0.0707,231.6,34.1,1.33,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 26.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-14,0.0767,34.0,30.59,0.2,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 28.44 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-07-16,0.0822,1.25,0.110,0.020,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Jul 16.47; published age 30.03 d; statistical error only; systematic 10 per cent not included
+2018-07-17,0.0842,230.6,36.76,1.12,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 31.2 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent; flagged a: systematic uncertainty 20 per cent due to uncertain flux calibration
+2018-07-17,0.0842,246.6,31.41,1.42,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 31.2 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent; flagged a: systematic uncertainty 20 per cent due to uncertain flux calibration
+2018-07-20,0.0931,34.0,42.68,0.19,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 34.43 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-07-21,0.0956,215.5,21.59,0.89,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 35.34 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-21,0.0956,231.5,20.63,1.04,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 35.34 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-22,0.0983,215.5,24.32,1.19,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 36.34 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-22,0.0983,231.5,20.79,1.42,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 36.34 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-25,0.1063,217.0,18.34,1.65,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 39.25 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-25,0.1063,233.0,19.74,1.76,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 39.25 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-25,0.1063,264.0,17.61,2.79,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 39.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-25,0.1063,280.0,8.27,2.93,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 39.26 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-27,0.1117,217.0,12.58,1.5,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 41.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-27,0.1117,225.0,8.91,1.9,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 41.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-27,0.1117,233.0,15.08,1.73,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 41.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-27,0.1117,241.0,9.64,2.13,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 41.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-30,0.1199,230.6,9.42,1.61,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 44.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-30,0.1199,234.6,8.04,2.51,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 44.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-30,0.1199,246.3,10.43,2.13,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 44.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-30,0.1199,250.6,10.06,3.24,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 44.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-31,0.1226,217.0,8.28,2.24,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 45.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-31,0.1226,233.0,10.55,2.39,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 45.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-31,0.1226,264.0,8.35,3.27,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 45.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-07-31,0.1226,280.0,5.7,3.49,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 45.23 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-02,0.1281,230.6,11.47,2.81,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 47.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-02,0.1281,234.6,10.81,4.39,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 47.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-02,0.1281,246.6,11.65,3.76,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 47.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-02,0.1281,250.6,5.6,5.37,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 47.24 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-03,0.1311,217.5,7.63,1.11,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 48.31 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-03,0.1311,233.5,5.73,1.32,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 48.31 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-12,0.1568,1.25,0.350,0.082,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Aug 12.71; published age 57.27 d; statistical error only; systematic 10 per cent not included
+2018-08-31,0.2076,215.5,1.33,0.55,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 76.27 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-31,0.2076,231.5,0.61,0.63,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 76.27 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-31,0.2076,335.0,-2.27,1.87,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 76.27 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-08-31,0.2076,351.0,-0.32,1.76,0,SMA,2019ApJ...871...73H,Table 1; date from age; published age 76.27 d from MJD 58285.0; formal error only; night-to-night systematics 10-15 per cent
+2018-09-05,0.2216,34.0,6.97,0.09,0,ATCA,2019ApJ...871...73H,Table 1; date from age; published age 81.37 d from MJD 58285.0; formal error only; systematic about 10 per cent
+2018-09-06,0.2233,5.0,5.04,0.04,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-06; published phase 82.51 d; bandwidth 1.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-06,0.2233,7.1,7.76,0.09,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-06; published phase 82.51 d; bandwidth 1.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-07,0.2276,1.25,0.810,0.065,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Sep 07.58; published age 83.14 d; statistical error only; systematic 10 per cent not included
+2018-09-07,0.2260,1.3,0.80,0.26,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-07; published phase 83.52 d; bandwidth 0.5 GHz; statistical error only (systematic about 5 per cent)
+2018-09-07,0.2260,1.8,1.40,0.13,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-07; published phase 83.52 d; bandwidth 0.5 GHz; statistical error only (systematic about 5 per cent)
+2018-09-07,0.2260,2.5,2.25,0.11,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-07; published phase 83.52 d; bandwidth 1.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-07,0.2260,3.5,3.24,0.06,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-07; published phase 83.52 d; bandwidth 1.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-07,0.2260,9.0,9.10,0.30,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-07; published phase 83.51 d; bandwidth 2.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-07,0.2260,11.0,9.80,0.40,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-07; published phase 83.51 d; bandwidth 2.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-16,0.2507,19,8.62,0.06,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-16; published phase 91.61 d; bandwidth 2.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-16,0.2507,21,7.52,0.09,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-16; published phase 91.61 d; bandwidth 2.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-16,0.2507,23,6.81,0.11,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-16; published phase 91.61 d; bandwidth 2.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-16,0.2507,25,6.10,0.07,0,VLA-D,2019ApJ...872...18M,radio table (label Tab:Radio); start date 2018-09-16; published phase 91.61 d; bandwidth 2.0 GHz; statistical error only (systematic about 5 per cent)
+2018-09-24,0.2747,1.25,0.872,0.058,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Sep 24.77; published age 100.33 d; statistical error only; systematic 10 per cent not included
+2018-09-30,0.2899,0.75,0.453,0.021,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Sep 30.34; published age 105.90 d; statistical error only; systematic 10 per cent not included
+2018-11-02,0.3805,0.75,0.572,0.019,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Nov 02.42; published age 138.98 d; statistical error only; systematic 10 per cent not included
+2018-11-02,0.3801,1.25,2.882,0.069,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Nov 02.26; published age 138.82 d; statistical error only; systematic 10 per cent not included
+2018-11-04,0.3859,0.40,0.342,0.070,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Nov 04.39; published age 140.95 d; statistical error only; systematic 15 per cent not included
+2018-12-06,0.4746,1.25,0.992,0.034,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Dec 06.77; published age 173.33 d; statistical error only; systematic 10 per cent not included
+2018-12-07,0.4759,0.40,0.518,0.050,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Dec 07.25; published age 173.81 d; statistical error only; systematic 15 per cent not included
+2018-12-08,0.4800,0.75,0.755,0.027,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2018 Dec 08.77; published age 175.33 d; statistical error only; systematic 10 per cent not included
+2019-01-29,0.6224,0.75,0.626,0.033,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Jan 29.77; published age 227.33 d; statistical error only; systematic 10 per cent not included
+2019-02-04,0.6388,1.25,0.882,0.026,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Feb 04.77; published age 233.33 d; statistical error only; systematic 10 per cent not included
+2019-02-05,0.6416,0.40,0.564,0.065,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Feb 05.77; published age 234.33 d; statistical error only; systematic 15 per cent not included
+2019-04-21,0.8469,1.25,0.438,0.023,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Apr 21.77; published age 309.33 d; statistical error only; systematic 10 per cent not included
+2019-04-22,0.8496,0.40,0.532,0.065,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Apr 22.77; published age 310.33 d; statistical error only; systematic 15 per cent not included
+2019-04-22,0.8496,0.75,0.458,0.035,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Apr 22.77; published age 310.33 d; statistical error only; systematic 10 per cent not included
+2019-09-14,1.2466,0.40,0.410,0.040,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Sep 14.77; published age 455.33 d; statistical error only; systematic 15 per cent not included
+2019-09-14,1.2466,0.75,0.303,0.039,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Sep 14.77; published age 455.33 d; statistical error only; systematic 10 per cent not included
+2019-09-14,1.2466,1.25,0.169,0.020,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2019 Sep 14.77; published age 455.33 d; statistical error only; systematic 10 per cent not included
+2020-01-06,1.5575,1.25,0.093,0.030,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2020 Jan 06.33; published age 568.89 d; statistical error only; systematic 10 per cent not included
+2020-01-07,1.5595,0.40,0.304,0.059,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2020 Jan 07.06; published age 569.62 d; statistical error only; systematic 15 per cent not included
+2020-01-07,1.5600,0.75,0.131,0.029,0,uGMRT,2021ApJ...912L...9N,Table 1 (uGMRT); UT 2020 Jan 07.23; published age 569.79 d; statistical error only; systematic 10 per cent not included

@@ -1,0 +1,61 @@
+object    window [yr]    b_fit  det  lim  nominal index after the window (row furthest below the fit, or steepest)
+at2014ge  0.286-2.59    -1.58    0    0  --
+ptf11iqb   4.55-6.39    -3.91    0    0  --
+ptf11qcj   3.19-5.17    -0.91    1    0  -3.78 at 7.56 yr, 15.4 GHz (0.30 of the extrapolated fit)   STEEPER AFTER THE WINDOW
+sn1957d    32.8-53.3    -3.59    0    0  --
+sn1970g    30.3-41.1    -4.20    0    0  --
+sn1978k    14.1-39.8    -1.63    2    0  -7.18 at 42.7 yr, 1.37 GHz (0.85 of the extrapolated fit)
+sn1979c    21.9-41.6    -2.32    0    0  --
+sn1980k    8.73-16      -1.63    0    0  --
+sn1981k    0.46-8.83    -0.51    0    0  --
+sn1982aa   6.95-12.4    -0.68    0    0  --
+sn1983n    0.12-0.874   -1.48    0    2  <-3.00 at 1.39 yr, 4.88 GHz (<0.76 of the extrapolated fit)
+sn1984l    0.14-0.537   -1.47    0    0  --
+sn1986j    15.2-29.1    -3.62    0    0  --
+sn1988z    5.42-12.2    -2.60    0    0  --
+sn1990b   0.164-0.537   -1.14    0    3  <+0.09 at 0.69 yr, 1.49 GHz (<1.33 of the extrapolated fit)
+sn1993j    8.66-13.3    -3.43    0    2  <-15.10 at 13.5 yr, 4.9 GHz (<0.66 of the extrapolated fit)
+sn1994i   0.156-2.52    -1.46    1    0  -1.25 at 9.77 yr, 4.86 GHz (1.28 of the extrapolated fit)
+sn1995n    7.55-12.2    -2.09    0    0  --
+sn1996cr   15.7-24.4    -3.19    0    0  --
+sn2000ft  0.764-4.51    -1.58    1    0  -3.03 at 5.74 yr, 8.4 GHz (0.57 of the extrapolated fit)
+sn2001em   3.91-7.05    -2.28    2    0  -1.52 at 15 yr, 8.55 GHz (1.36 of the extrapolated fit)
+sn2001gd   1.59-3.02    -2.06    0    9  <-2.64 at 3.78 yr, 4.9 GHz (<0.74 of the extrapolated fit)
+sn2001ig  0.789-1.93    -1.53    3    0  +0.18 at 19.4 yr, 9 GHz (44.03 of the extrapolated fit)
+sn2002ap  0.011-0.108   -0.77    2    1  -4.10 at 0.138 yr, 1.43 GHz (0.41 of the extrapolated fit)
+sn2003bg   1.73-2.68    -0.74    0    0  --
+sn2003l   0.558-1.57    -1.09    0    0  --
+sn2004c    2.23-7.65    -1.68    0    0  --
+sn2004cc  0.0608-0.131   -3.74    2    1  -2.95 at 0.167 yr, 22.5 GHz (1.74 of the extrapolated fit)
+sn2004dj  0.407-4.32    -0.65    0    1  <-0.74 at 12.3 yr, 1.39 GHz (<0.72 of the extrapolated fit)
+sn2004dk  0.0383-0.218   -0.73    8    5  <-1.12 at 0.54 yr, 8.5 GHz (<0.47 of the extrapolated fit)   STEEPER AFTER THE WINDOW
+sn2004gq  0.0854-0.815   -1.05    2    5  <-4.29 at 1.3 yr, 4.9 GHz (<0.22 of the extrapolated fit)   STEEPER AFTER THE WINDOW
+sn2005ip   10.2-12      -1.95    0    0  --
+sn2005kd   2.88-6.77    -0.82    0    0  --
+sn2006jd   2.82-5.49    -0.13    0    0  --
+sn2007bg   1.55-2.37    -0.26    0    0  --
+sn2007gr  0.012-0.4     -0.75    0    0  --
+sn2007uy  0.133-0.727   -1.54    9    0  -2.15 at 0.891 yr, 2.3 GHz (0.85 of the extrapolated fit)
+sn2008ax  0.0375-0.224   -0.82    0    0  --
+sn2008bo  0.0602-0.159   -1.71    0    0  --
+sn2008d   0.0318-1.68    -1.21    0    0  --
+sn2008fq   7.68-9.26    -2.15    0    0  --
+sn2008iz   1.14-3.96    -1.03   10    0  +0.32 at 4.52 yr, 4.8 GHz (1.50 of the extrapolated fit)
+sn2010p    1.43-2.96    -0.94    0    0  --
+sn2011dh  0.159-3.38    -0.77    1    0  -1.10 at 12 yr, 10 GHz (0.38 of the extrapolated fit)   STEEPER AFTER THE WINDOW
+sn2011ei  0.214-0.629   -0.70    0    0  --
+sn2011hs  0.157-0.494   -1.09    0    0  --
+sn2012au  0.0569-0.305   -1.19    0    0  --
+sn2012aw  0.175-0.367   -0.96    0    0  --
+sn2016coi 0.125-0.759   -1.26    1    0  -1.27 at 2.94 yr, 3 GHz (1.00 of the extrapolated fit)
+sn2016gkg 0.235-1.35    -0.98    4    0  -0.96 at 1.73 yr, 1.39 GHz (0.82 of the extrapolated fit)
+sn2016x   0.0754-0.208   -1.36    0    0  --
+sn2018ivc 0.0468-0.838   -1.32    3    0  +0.45 at 3.74 yr, 250 GHz (34.21 of the extrapolated fit)
+sn2019oys  1.07-3.9     -0.74    0    0  --
+sn2020oi  0.0956-0.257   -1.03    0    0  --
+sn2020qmp  0.14-0.372   -0.56    0    0  --
+sn2020ywx  1.05-3.3     -0.55    0    0  --
+
+objects with unused rows at the fitted frequencies after the window: 21 of 56
+of these, with a later detection or limit below half the extrapolated fit: 4 (ptf11qcj, sn2004dk, sn2004gq, sn2011dh)
+wrote data/window_ledger.csv, data/window_ledger.json

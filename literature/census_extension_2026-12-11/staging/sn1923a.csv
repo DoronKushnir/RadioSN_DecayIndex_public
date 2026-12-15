@@ -1,0 +1,21 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+1983-12-15,60.5859,1.446,0.57,,1,VLA-BnA,1998ApJ...508..664E,3sigma; Table 2 western source (SN 1923A?)
+1983-12-15,60.5859,1.446,0.59,,1,VLA-BnA,2006AJ....132..310M,3sigma; generic map limit stated in text (source 53 has no tabulated value); same obs as 1998ApJ...508..664E
+1984-03-13,60.8296,4.873,0.19,0.05,0,VLA-CnB,1998ApJ...508..664E,Table 2 western source (SN 1923A?); peak flux; 3.8 sigma
+1984-03-15,60.8350,4.873,0.14,,1,VLA-CnB,2006AJ....132..310M,3sigma; generic map limit stated in text (source 53 has no tabulated value); text says reprocessed data hint at a source; same obs as 1998ApJ...508..664E (0.19+-0.05 there)
+1990-06-30,67.1266,1.452,0.22,,1,VLA-BnA,2006AJ....132..310M,3sigma; generic map limit stated in text (source 53 has no tabulated value)
+1990-10-14,67.4168,4.848,0.093,0.03,0,VLA-CnB,1998ApJ...508..664E,Table 2 western source (SN 1923A?); peak flux; abstract gives +-0.028
+1990-10-14,67.4168,4.848,0.21,0.03,0,VLA-CnB,2006AJ....131..889S,Table 1 column 1990-1992; re-reduction of earlier data; date assigned from Cowan et al. 1994 (6 cm = 1990 Oct 14); same obs as 1998ApJ...508..664E (0.093+-0.03 there)
+1990-10-14,67.4168,4.873,0.28,0.04,0,VLA-CnB,2006AJ....132..310M,Table 2 source 53; peak flux; same obs as 1998ApJ...508..664E (0.093+-0.03 there)
+1992-01-04,68.6407,1.515,0.30,0.05,0,VLA-B,1998ApJ...508..664E,Table 2 western source (SN 1923A?); peak flux; same obs as the 1994ApJ...434..128C upper limit
+1992-01-04,68.6407,1.515,0.2,,1,VLA-B,1994ApJ...434..128C,3sigma; Table 3 and sec 3.1.7 (no emission at the optical position); same obs as 1998ApJ...508..664E detection
+1992-01-04,68.6407,1.515,0.17,0.05,0,VLA-B,2006AJ....131..889S,Table 1 column 1990-1992; re-reduction of earlier data; date assigned from Cowan et al. 1994 (20 cm = 1992 Jan 4); same obs as 1998ApJ...508..664E (0.30+-0.05 there)
+1998-06-13,75.0801,1.450,0.15,,1,VLA-BnA,2006AJ....131..889S,Table 1 upper limit; sigma level not stated (map rms 0.040 mJy/beam); same obs as 2006AJ....132..310M (0.22+-0.06 there)
+1998-06-13,75.0801,1.465,0.22,0.06,0,VLA-BnA,2006AJ....132..310M,Table 2 source 53; peak flux; obs 1998 Jun 13 and 15; same obs as 2006AJ....131..889S (upper limit there)
+1998-10-31,75.4634,4.860,0.21,0.04,0,VLA-CnB,2006AJ....131..889S,Table 1; obs 1998 Oct 31 and Nov 1; same obs as 2006AJ....132..310M
+1998-10-31,75.4634,4.885,0.19,0.05,0,VLA-CnB,2006AJ....132..310M,Table 2 source 53; peak flux; obs 1998 Oct 31 and Nov 1; same obs as 2006AJ....131..889S
+2011-04-29,87.9562,5.5,0.05,0.02,0,ATCA-6A,2014ApJS..212...21L,Table 2 source A096 (SN1923A?); aperture flux; 2.5 sigma; obs 2011 Apr 28-30 (mid date); same obs as 2020MNRAS.495..479R (0.115+-0.02 peak there)
+2011-04-29,87.9562,5.5,0.115,0.02,0,ATCA-6A,2020MNRAS.495..479R,Table of historical SNe; peak flux mJy/beam of source A096 1.6 arcsec east of reconstructed SN position; obs 2011 Apr 28-30 (mid date)
+2011-04-29,87.9562,9.0,0.05,0.02,0,ATCA-6A,2014ApJS..212...21L,Table 2 source A096 (SN1923A?); aperture flux; 2.5 sigma; obs 2011 Apr 28-30 (mid date)
+2015-06-25,92.1123,5.5,0.078,0.008,0,ATCA-6D,2020MNRAS.495..479R,Table of historical SNe; peak flux mJy/beam of source A096; obs 2015 Jun 24-26 (mid date)
+2017-11-21,94.5216,5.5,0.105,0.015,0,ATCA-1.5A,2020MNRAS.495..479R,Table of historical SNe; peak flux mJy/beam of source A096; obs 2017 Nov 20-22 (mid date); more compact array

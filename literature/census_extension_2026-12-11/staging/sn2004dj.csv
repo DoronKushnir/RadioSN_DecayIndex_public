@@ -1,0 +1,114 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2004-08-01,0.0955,8.46,1.28,0.046,0,VLA-D,2018ApJ...863..163N,map rms 0.046 mJy/beam
+2004-08-01,0.0956,22.46,0.429,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.169 mJy/beam
+2004-08-02,0.0982,8.46,1.6,0.090,0,VLA-D,2018ApJ...863..163N,map rms 0.09 mJy/beam
+2004-08-02,0.0983,22.46,1.095,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.416 mJy/beam
+2004-08-02,0.0983,43.32,0.956,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.478 mJy/beam
+2004-08-05,0.1041,4.86,2.070,0.322,0,VLA-D,2018ApJ...863..163N,map rms 0.247 mJy/beam
+2004-08-05,0.1054,4.99,1.8,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-05,0.1040,8.46,1.780,0.289,0,VLA-D,2018ApJ...863..163N,map rms 0.228 mJy/beam
+2004-08-05,0.1043,14.94,0.870,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.290 mJy/beam
+2004-08-05,0.1041,22.46,1.593,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.531 mJy/beam
+2004-08-08,0.1144,4.99,1.8,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-09,0.1173,4.86,2.133,0.277,0,VLA-D,2018ApJ...863..163N,map rms 0.177 mJy/beam
+2004-08-09,0.1172,8.46,1.217,0.188,0,VLA-D,2018ApJ...863..163N,map rms 0.143 mJy/beam
+2004-08-11,0.1216,4.99,2.1,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-12,0.1239,1.39,0.39,0.17,0,GMRT,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2004-08-13,0.1281,4.86,2.258,0.299,0,VLA-D,2018ApJ...863..163N,map rms 0.196 mJy/beam
+2004-08-13,0.1281,8.46,1.349,0.192,0,VLA-D,2018ApJ...863..163N,map rms 0.137 mJy/beam
+2004-08-13,0.1281,14.94,0.799,0.206,0,VLA-D,2018ApJ...863..163N,map rms 0.19 mJy/beam
+2004-08-13,0.1282,22.46,1.551,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.517 mJy/beam
+2004-08-14,0.1300,4.99,1.88,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-20,0.1469,4.86,1.72,0.089,0,VLA-D,2018ApJ...863..163N,map rms 0.089 mJy/beam
+2004-08-20,0.1469,8.46,1.8,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.644 mJy/beam
+2004-08-22,0.1506,1.06,0.26,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.13 mJy/beam
+2004-08-22,0.1506,1.39,0.67,0.23,0,GMRT,2018ApJ...863..163N,map rms 0.10 mJy/beam
+2004-08-23,0.1544,4.994,1.75,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-26,0.1630,4.86,1.282,0.083,0,VLA-D,2018ApJ...863..163N,map rms 0.083 mJy/beam
+2004-08-26,0.1632,4.99,1.125,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-26,0.1630,8.46,0.839,0.262,0,VLA-D,2018ApJ...863..163N,map rms 0.065 mJy/beam
+2004-08-29,0.1716,4.86,1.26,0.088,0,VLA-D,2018ApJ...863..163N,map rms 0.088 mJy/beam
+2004-08-29,0.1714,4.99,1.25,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN (Beswick et al. 2005 monitoring) as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-08-29,0.1716,8.46,0.83,0.079,0,VLA-D,2018ApJ...863..163N,map rms 0.079 mJy/beam
+2004-08-29,0.1715,14.94,0.5,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.158 mJy/beam
+2004-08-29,0.1716,22.46,0.450,,1,VLA-D,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.149 mJy/beam
+2004-09-01,0.1780,1.06,0.41,0.12,0,GMRT,2018ApJ...863..163N,map rms 0.12 mJy/beam
+2004-09-01,0.1780,1.39,0.72,0.22,0,GMRT,2018ApJ...863..163N,map rms 0.075 mJy/beam
+2004-09-02,0.1823,4.99,0.78,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-04,0.1886,4.99,0.94,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-08,0.1988,4.99,0.96,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-10,0.2037,1.46,1.164,0.180,0,VLA-A,2018ApJ...863..163N,map rms 0.138 mJy/beam
+2004-09-10,0.2040,4.88,1.184,0.086,0,VLA-A,2018ApJ...863..163N,map rms 0.062 mJy/beam
+2004-09-10,0.2040,8.44,0.644,0.062,0,VLA-A,2018ApJ...863..163N,map rms 0.05 mJy/beam
+2004-09-10,0.2041,14.94,0.753,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.251 mJy/beam
+2004-09-11,0.2062,4.99,1.15,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-14,0.2155,4.99,0.8,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-17,0.2226,4.99,1.08,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-19,0.2297,4.99,1.02,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN (Beswick et al. 2005 monitoring) as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-20,0.2320,1.425,1.555,0.158,0,VLA-A,2018ApJ...863..163N,map rms 0.087 mJy/beam
+2004-09-20,0.2320,4.86,0.838,0.137,0,VLA-A,2018ApJ...863..163N,map rms 0.069 mJy/beam
+2004-09-20,0.2320,8.46,0.302,0.073,0,VLA-A,2018ApJ...863..163N,map rms 0.051 mJy/beam
+2004-09-20,0.2320,14.94,0.835,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.3 mJy/beam
+2004-09-26,0.2488,1.425,1.285,0.187,0,VLA-A,2018ApJ...863..163N,map rms 0.098 mJy/beam
+2004-09-26,0.2487,4.86,0.824,0.128,0,VLA-A,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2004-09-26,0.2487,8.46,0.374,0.095,0,VLA-A,2018ApJ...863..163N,map rms 0.059 mJy/beam
+2004-09-26,0.2487,14.94,0.708,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.236 mJy/beam
+2004-09-29,0.2557,4.99,1.11,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN (Beswick et al. 2005 monitoring) as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-09-30,0.2574,1.39,1.78,0.58,0,GMRT,2018ApJ...863..163N,map rms 0.23 mJy/beam
+2004-10-02,0.2628,4.99,0.88,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-10-03,0.2675,4.994,0.90,0.3,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.3 mJy/beam
+2004-10-05,0.2727,1.425,1.498,0.169,0,VLA-A,2018ApJ...863..163N,map rms 0.078 mJy/beam
+2004-10-05,0.2727,4.86,1.091,0.104,0,VLA-A,2018ApJ...863..163N,map rms 0.089 mJy/beam
+2004-10-05,0.2727,8.46,0.524,0.076,0,VLA-A,2018ApJ...863..163N,map rms 0.072 mJy/beam
+2004-10-05,0.2728,22.46,0.429,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.143 mJy/beam
+2004-11-16,0.3874,4.99,0.820,0.4,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.4 mJy/beam
+2004-11-23,0.4066,1.425,1.402,0.182,0,VLA-A,2018ApJ...863..163N,map rms 0.075 mJy/beam
+2004-11-23,0.4067,4.86,0.649,0.125,0,VLA-A,2018ApJ...863..163N,map rms 0.104 mJy/beam
+2004-11-23,0.4066,4.99,0.68,0.2,0,MERLIN,2018ApJ...863..163N,MERLIN (Beswick et al. 2005 monitoring) as tabulated by Nayana et al.; map rms 0.2 mJy/beam
+2004-11-23,0.4067,8.46,0.401,0.11,0,VLA-A,2018ApJ...863..163N,map rms 0.109 mJy/beam
+2004-11-23,0.4067,22.46,0.918,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.306 mJy/beam
+2004-11-26,0.4148,4.99,0.39,0.2,0,MERLIN,2018ApJ...863..163N,MERLIN value from Beswick et al. 2005 and priv. comm. with M. Argo as tabulated by Nayana et al.; map rms 0.2 mJy/beam
+2004-11-30,0.4258,1.425,1.24,0.154,0,VLA-A,2018ApJ...863..163N,map rms 0.091 mJy/beam
+2004-11-30,0.4258,4.86,0.435,0.059,0,VLA-A,2018ApJ...863..163N,map rms 0.055 mJy/beam
+2004-11-30,0.4258,8.46,0.278,0.045,0,VLA-A,2018ApJ...863..163N,map rms 0.043 mJy/beam
+2004-11-30,0.4258,22.46,0.282,0.094,0,VLA-A,2018ApJ...863..163N,map rms 0.094 mJy/beam
+2004-12-09,0.4490,1.39,1.44,0.18,0,GMRT,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2004-12-10,0.4517,1.06,1.74,0.35,0,GMRT,2018ApJ...863..163N,map rms 0.15 mJy/beam
+2004-12-30,0.5071,1.425,0.979,0.132,0,VLA-A,2018ApJ...863..163N,map rms 0.081 mJy/beam
+2004-12-30,0.5071,4.86,0.255,0.084,0,VLA-A,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2004-12-30,0.5072,8.46,0.180,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.059 mJy/beam
+2004-12-30,0.5072,22.46,0.567,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.189 mJy/beam
+2005-01-01,0.5120,1.06,1.62,0.20,0,GMRT,2018ApJ...863..163N,map rms 0.14 mJy/beam; published age 187.24 d inconsistent with published date; age here from date
+2005-01-01,0.5120,1.39,1.10,0.14,0,GMRT,2018ApJ...863..163N,map rms 0.05 mJy/beam
+2005-01-16,0.5537,1.425,1.16,0.281,0,VLA-BnA,2018ApJ...863..163N,map rms 0.164 mJy/beam
+2005-01-16,0.5537,4.86,0.461,0.09,0,VLA-BnA,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2005-01-16,0.5537,8.46,0.129,,1,VLA-BnA,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.045 mJy/beam
+2005-02-08,0.6165,1.425,1.2,0.295,0,VLA-BnA,2018ApJ...863..163N,map rms 0.125 mJy/beam; published age 225.43 d inconsistent with published date; age here from date
+2005-02-08,0.6166,4.86,0.339,0.079,0,VLA-BnA,2018ApJ...863..163N,map rms 0.065 mJy/beam; published age 225.44 d inconsistent with published date; age here from date
+2005-02-08,0.6166,8.46,0.255,0.063,0,VLA-BnA,2018ApJ...863..163N,map rms 0.044 mJy/beam; published age 225.45 d inconsistent with published date; age here from date
+2005-02-18,0.6434,0.61,1.92,0.28,0,GMRT,2018ApJ...863..163N,map rms 0.17 mJy/beam; published age 235.24 d inconsistent with published date; age here from date
+2005-03-15,0.7118,1.39,0.92,0.2,0,GMRT,2018ApJ...863..163N,map rms 0.07 mJy/beam; published age 260.24 d inconsistent with published date; age here from date
+2005-03-26,0.7446,1.425,0.93,0.2,0,VLA-B,2018ApJ...863..163N,map rms 0.125 mJy/beam; published age 272.20 d inconsistent with published date; age here from date
+2005-03-26,0.7446,4.86,0.341,,1,VLA-B,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.07 mJy/beam; published age 272.21 d inconsistent with published date; age here from date
+2005-03-26,0.7446,8.46,0.16,0.058,0,VLA-B,2018ApJ...863..163N,map rms 0.036 mJy/beam; published age 272.22 d inconsistent with published date; age here from date
+2005-04-01,0.7584,0.61,1.79,0.16,0,GMRT,2018ApJ...863..163N,map rms 0.243 mJy/beam; published age 277.24 d inconsistent with published date; age here from date
+2005-06-12,0.9577,1.425,1.750,,1,VLA-CnB,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.487 mJy/beam
+2005-06-12,0.9578,4.86,0.317,0.07,0,VLA-C,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2005-06-12,0.9578,8.44,0.149,,1,VLA-C,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.050 mJy/beam
+2005-06-13,0.9605,1.425,0.896,,1,VLA-CnB,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.30 mJy/beam
+2005-06-13,0.9605,4.885,0.322,0.058,0,VLA-CnB,2018ApJ...863..163N,map rms 0.056 mJy/beam
+2005-06-13,0.9604,8.44,0.184,0.048,0,VLA-C,2018ApJ...863..163N,map rms 0.047 mJy/beam
+2005-06-13,0.9605,14.94,0.489,,1,VLA-CnB,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.163 mJy/beam
+2005-06-13,0.9604,22.485,0.314,,1,VLA-CnB,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.105 mJy/beam
+2005-09-11,1.2071,8.46,0.111,,1,VLA-CnB,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.037 mJy/beam
+2006-09-25,2.2438,1.425,0.507,0.162,0,VLA-CnB,2018ApJ...863..163N,map rms 0.162 mJy/beam
+2006-09-25,2.2438,4.86,0.192,,1,VLA-CnB,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.063 mJy/beam
+2007-05-15,2.8781,0.244,10.47,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 3.949 mJy/beam
+2007-05-18,2.8868,1.39,0.510,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.169 mJy/beam
+2007-05-22,2.8977,0.325,3.549,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 1.183 mJy/beam
+2007-05-28,2.9154,1.425,0.375,0.102,0,VLA-A,2018ApJ...863..163N,map rms 0.058 mJy/beam
+2008-10-24,4.3244,1.425,0.228,0.077,0,VLA-A,2018ApJ...863..163N,map rms 0.07 mJy/beam
+2008-10-24,4.3244,4.86,0.109,,1,VLA-A,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.046 mJy/beam
+2016-10-25,12.3283,0.610,0.210,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.050 mJy/beam; published age 4180.16 d inconsistent with published date; age here from date
+2016-11-02,12.3478,1.39,0.105,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.035 mJy/beam; published age 4187.28 d inconsistent with published date; age here from date
+2016-11-05,12.3560,0.325,0.615,,1,GMRT,2018ApJ...863..163N,upper limit as published (3sigma per figure caption); map rms 0.095 mJy/beam; published age 4190.28 d inconsistent with published date; age here from date

@@ -1,0 +1,9 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2020-02-09,0.0157,230,0.250,,1,SMA,2020ApJ...902...86H,Table (radio); UTC start Feb 09.42 2020; published age 5.8 d (t0 = 2020 Feb 03.67); on-source 4.7 hr; 1sigma (caption: upper limit given as 1 sigma RMS of 0.25 mJy)
+2020-02-16,0.0356,10,0.063,0.006,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Feb 16.67 2020; published age 13.0 d (t0 = 2020 Feb 03.67); on-source 0.4 hr
+2020-02-20,0.0465,6,0.083,0.006,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Feb 20.64 2020; published age 17.0 d (t0 = 2020 Feb 03.67); on-source 0.4 hr
+2020-02-27,0.0656,3,0.111,0.010,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Feb 27.64 2020; published age 24.0 d (t0 = 2020 Feb 03.67); on-source 0.4 hr
+2020-03-02,0.0766,15,0.033,0.004,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Mar 02.63 2020; published age 28.0 d (t0 = 2020 Feb 03.67); on-source 0.4 hr
+2020-03-09,0.0956,10,0.050,0.005,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Mar 09.60 2020; published age 35.0 d (t0 = 2020 Feb 03.67); on-source 0.4 hr
+2020-03-13,0.1066,3,0.106,0.010,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Mar 13.59 2020; published age 39.0 d (t0 = 2020 Feb 03.67); on-source 0.4 hr
+2020-03-17,0.1168,6,0.063,0.006,0,VLA-C,2020ApJ...902...86H,Table (radio); UTC start Mar 17.33 2020; published age 42.7 d (t0 = 2020 Feb 03.67); on-source 0.4 hr

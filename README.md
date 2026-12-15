@@ -11,7 +11,7 @@ electron-injection cutoff, the decline cannot be steeper than
 $$b \ge -\tfrac32\,(1+\alpha).$$
 
 The repository contains everything needed to reproduce every number, table
-and figure of the paper: the archived photometry of 54 core-collapse radio
+and figure of the paper: the archived photometry of 56 core-collapse radio
 supernovae, the fitting and inversion scripts, the symbolic checks of the
 analytic results, and the figure scripts.
 
@@ -56,8 +56,8 @@ results in `data/*.json`, figures in `figures/`.
 | Section 2.3: cooling, moving injection cutoff, absorption, varying microphysics | `cooling_injection_checks.py`, `escape_route_checks.py` | `data/cooling_injection_checks.json`, `data/escape_route_checks.json` |
 | Section 2.3: fossil (post-interaction) fading band | `fossil_model.py`, `fossil_homology_checks.py` | `data/fossil_geometry_results.json` |
 | Section 2.4, Fig. 1: regime map | `fig_regimes.py` | `figures/fig_regimes.pdf` |
-| Section 3, Table 1: census of 54 core-collapse radio SNe | `bound_test.py` with the fit windows in `cases.py` and `cases_extension.py` | `run_output.txt`, `data/census_results.json` |
-| Section 3.2, Tables B1-B2 (robustness of all 54 fits; sources of the photometry): dependence of each census fit on likelihood, upper limits, frequency range and single dates | `robustness.py` | `robustness_output.txt`, `data/robustness_results.json` |
+| Section 3, Table 1: census of 56 core-collapse radio SNe | `bound_test.py` with the fit windows in `cases.py` and `cases_extension.py` | `run_output.txt`, `data/census_results.json` |
+| Section 3.2, Tables B1-B2 (robustness of all 56 fits; sources of the photometry): dependence of each census fit on likelihood, censored upper limits, a 5 per cent error floor, frequency range and single dates | `robustness.py` | `robustness_output.txt`, `data/robustness_results.json` |
 | Tables 1, 2 and B1 as LaTeX rows | `make_tables.py` | `tables_output.tex` |
 | Fig. 2: census on the $(\alpha,b)$ plane | `fig_census.py` | `figures/fig_census.pdf` |
 | Section 4, Table 2: VLBI over-determined test | `vlbi_test.py` | `vlbi_test_output.txt`, `data/vlbi_results.json` |
@@ -68,9 +68,13 @@ results in `data/*.json`, figures in `figures/`.
 | Fig. 4 | `fig_transients.py` | `figures/fig_transients.pdf` |
 | Section 7: SN 1979C forecast and what a new epoch decides | `proposal_sn1979c.py` | `proposal_sn1979c_output.txt`, `data/proposal_results.json` |
 | Section 7, last paragraph: what a new epoch adds for the other objects near the floor | `followup_candidates.py` | `followup_candidates_output.txt`, `data/followup_candidates.json` |
+| Section 3.1: the candidate ledger (115 objects, one recorded decision each) | `tools/build_candidate_ledger.py` | `data/candidate_ledger.csv`; search reports and transcribed tables in `literature/census_extension_2026-12-11/` |
+| Section 3.1: data at the fitted frequencies after each window | `window_ledger.py` | `window_ledger_output.txt`, `data/window_ledger.csv` |
+| Section 3.1: source manifest of the headline fits (checked by `robustness.py`) | `headline_sources.py` | |
+| Section 4: expansion-informed margins for the alternative selections | `vlbi_test.py` | `vlbi_test_output.txt`, `data/vlbi_variants.json` |
 | Section 7: SN 1979C in VLASS | `vlass_sn1979c.py` | `vlass_sn1979c_output.txt`, `data/vlass_sn1979c.json` |
 | Fig. 5 | `fig_proposal.py` | `figures/fig_proposal.pdf` |
-| Appendix: light curves and fit windows of all 54 objects | `fig_lightcurves.py` | `figures/fig_lightcurve_*.pdf`, `data/lightcurve_fit_manifest.json` |
+| Appendix: light curves and fit windows of all 56 objects | `fig_lightcurves.py` | `figures/fig_lightcurve_*.pdf`, `data/lightcurve_fit_manifest.json` |
 
 `plot_style.py` sets the figure fonts.
 

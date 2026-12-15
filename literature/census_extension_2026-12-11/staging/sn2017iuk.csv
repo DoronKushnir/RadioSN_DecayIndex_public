@@ -1,0 +1,91 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2017-12-09,0.0117,5.0,2.41,0.12,0,VLA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 09.58; published age 4.31 d; compiled by Leung et al. from Urata2019 and LaskarGCN22216
+2017-12-09,0.0117,7.1,4.32,0.05,0,VLA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 09.58; published age 4.31 d; compiled by Leung et al. from Urata2019 and LaskarGCN22216
+2017-12-09,0.0117,8.5,5.71,0.05,0,VLA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 09.58; published age 4.31 d; compiled by Leung et al. from Urata2019 and LaskarGCN22216
+2017-12-09,0.0117,11.0,8.42,0.06,0,VLA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 09.58; published age 4.31 d; compiled by Leung et al. from Urata2019 and LaskarGCN22216
+2017-12-09,0.0117,13.5,11.26,0.09,0,VLA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 09.58; published age 4.31 d; compiled by Leung et al. from Urata2019 and LaskarGCN22216
+2017-12-09,0.0117,16.0,14.01,0.11,0,VLA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 09.58; published age 4.31 d; compiled by Leung et al. from Urata2019 and LaskarGCN22216
+2017-12-10,0.0131,1.255,0.07,,1,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2017 Dec 10.10; published age 4.79 d; map rms 24 uJy/beam; sigma level of limit not stated in table (about 3x map rms)
+2017-12-10,0.0130,1.4,0.180,,1,GMRT,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 10.07; published age 4.76 d; compiled by Leung et al. from ChandraGCN22222; 3sigma
+2017-12-11,0.0156,0.648,0.06,,1,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2017 Dec 11.02; published age 5.71 d; map rms 20 uJy/beam; sigma level of limit not stated in table (about 3x map rms)
+2017-12-12,0.0200,4.7,3,,1,RATAN-600,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 12.61; published age 7.30 d; compiled by Leung et al. from TrushkinGCN22258; 3sigma
+2017-12-12,0.0183,5.5,4.00,0.18,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 12.00; published age 6.70 d; this paper
+2017-12-12,0.0200,8.2,10,3,0,RATAN-600,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 12.61; published age 7.30 d; compiled by Leung et al. from TrushkinGCN22258
+2017-12-12,0.0183,9.0,5.98,0.45,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 12.00; published age 6.70 d; this paper
+2017-12-12,0.0183,44.0,18.5,2.1,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 12.00; published age 6.70 d; this paper
+2017-12-15,0.0280,4.4,2.3,,0,VLBA,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 15.53; published age 10.22 d; compiled by Leung et al. from PTGCN22302; no error given in source table
+2017-12-19,0.0400,1.265,0.64,0.05,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2017 Dec 19.91; published age 14.60 d; map rms 17 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2017-12-19,0.0377,1.4,0.782,0.057,0,GMRT,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 19.07; published age 13.76 d; compiled by Leung et al. from ChandraGCN22264
+2017-12-20,0.0404,5.1,7.9,0.4,0,eMERLIN,2021MNRAS.503.1847L,Table 2; UT 2017 Dec 20.06; published age 14.75 d; compiled by Leung et al. from PTGCN22350
+2017-12-26,0.0591,1.265,1.00,0.07,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2017 Dec 26.90; published age 21.59 d; map rms 17 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2017-12-28,0.0646,0.607,0.39,,1,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2017 Dec 28.91; published age 23.60 d; map rms 130 uJy/beam; sigma level of limit not stated in table (about 3x map rms)
+2018-01-10,0.0996,4.7,7.48,0.47,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,5.2,7.88,0.12,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,5.5,8.07,0.13,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,5.8,8.15,0.14,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,6.3,8.47,0.14,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,8.2,8.50,0.15,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,8.7,8.61,0.16,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,9.0,8.78,0.16,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,9.3,8.69,0.17,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,9.8,8.65,0.16,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-10,0.0996,44.0,15.4,1.2,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Jan 10.70; published age 36.40 d; this paper
+2018-01-16,0.1167,1.265,1.75,0.05,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Jan 16.94; published age 42.63 d; map rms 17 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-02-01,0.1589,3.0,5.80,0.46,0,VLA-VLASS,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 01.35; published age 58.04 d; compiled by Leung et al. from Lacy2020; error includes about 8 per cent systematic
+2018-02-12,0.1904,1.370,3.04,0.09,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Feb 12.85; published age 68.54 d; map rms 41 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-02-17,0.2041,0.607,1.37,0.15,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Feb 17.85; published age 73.54 d; map rms 115 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-02-19,0.2089,4.7,7.28,0.27,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,5.2,7.54,0.20,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,5.5,7.70,0.21,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,5.8,8.21,0.41,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,6.3,8.02,0.32,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,8.2,8.63,0.25,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,8.7,8.73,0.28,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,9.0,8.90,0.27,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,9.3,8.94,0.29,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-02-19,0.2089,9.8,9.15,0.33,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2018 Feb 19.61; published age 76.00 d; this paper
+2018-03-20,0.2885,1.352,5.79,0.08,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Mar 20.68; published age 105.37 d; map rms 34 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-06-08,0.5069,0.402,2.94,0.41,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2018 Jun 08.44; published age 185.13 d; map rms 106 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-06-10,0.5130,1.255,3.07,0.11,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Jun 10.68; published age 187.37 d; map rms 26 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-06-11,0.5150,0.745,2.46,0.49,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Jun 11.42; published age 188.11 d; map rms 141 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-07-13,0.6028,1.250,3.55,0.12,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Jul 13.47; published age 220.16 d; map rms 17 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-07-15,0.6079,0.610,3.13,0.18,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Jul 15.35; published age 222.04 d; map rms 66 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-07-23,0.6298,0.402,2.30,0.22,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2018 Jul 23.35; published age 230.04 d; map rms 64 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-07-26,0.6386,1.265,2.60,0.08,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Jul 26.57; published age 233.26 d; map rms 26 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-07-28,0.6435,0.750,2.92,0.31,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Jul 28.35; published age 235 d; map rms 62 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-08-24,0.7174,1.265,3.32,0.06,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Aug 24.32; published age 262.01 d; map rms 33 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-08-25,0.7198,0.607,1.06,0.16,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Aug 25.22; published age 262.91 d; map rms 81 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-09-21,0.7941,1.265,3.03,0.10,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Sep 21.35; published age 290.04 d; map rms 59 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-09-23,0.7991,0.402,2.01,0.15,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2018 Sep 23.16; published age 291.85 d; map rms 63 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-10-20,0.8733,1.250,3.18,0.13,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Oct 20.28; published age 319 d; map rms 52 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-10-26,0.8892,0.400,1.77,0.27,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2018 Oct 26.09; published age 324.78 d; map rms 131 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-10-26,0.8899,0.607,2.61,0.26,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Oct 26.33; published age 325.02 d; map rms 143 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-12-21,1.0447,0.402,1.61,0.31,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2018 Dec 21.88; published age 381.57 d; map rms 49 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-12-22,1.0454,0.610,1.52,0.17,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2018 Dec 22.14; published age 381.83 d; map rms 52 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2018-12-22,1.0451,1.255,2.83,0.06,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2018 Dec 22.02; published age 381.71 d; map rms 21 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-02-26,1.2276,0.402,1.05,0.16,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2019 Feb 26.70; published age 448.39 d; map rms 40 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-02-26,1.2284,0.610,1.52,0.21,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2019 Feb 26.98; published age 448.67 d; map rms 79 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-02-26,1.2281,1.250,1.87,0.06,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2019 Feb 26.87; published age 448.56 d; map rms 17 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-04-30,1.3993,0.8875,2.51,0.76,0,ASKAP-RACS,2021MNRAS.503.1847L,Table 2; UT 2019 Apr 30.39; published age 511.08 d; this paper; RACSe1; error includes about 30 per cent systematic
+2019-05-13,1.4355,0.402,1.43,0.26,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2019 May 13.62; published age 524.31 d; map rms 79 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-05-13,1.4359,0.607,2.09,0.18,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2019 May 13.77; published age 524.46 d; map rms 81 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-05-13,1.4351,1.250,1.74,0.04,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2019 May 13.49; published age 524.18 d; map rms 17 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-09-10,1.7632,0.402,1.67,0.21,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2019 Sep 10.31; published age 644.00 d; map rms 50 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-09-10,1.7635,0.750,1.93,0.10,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2019 Sep 10.43; published age 644.12 d; map rms 30 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-09-10,1.7628,1.250,1.74,0.03,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2019 Sep 10.16; published age 643.85 d; map rms 19 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-12-09,2.0112,0.647,1.38,0.12,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2019 Dec 09.91; published age 734.60 d; map rms 37 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-12-10,2.0120,0.402,1.30,0.17,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2019 Dec 10.19; published age 734.88 d; map rms 59 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2019-12-10,2.0115,1.265,1.71,0.04,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2019 Dec 10.02; published age 734.71 d; map rms 20 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2020-03-26,2.3062,0.8875,1.94,0.70,0,ASKAP-RACS,2021MNRAS.503.1847L,Table 2; UT 2020 Mar 26.63; published age 842.31 d; this paper; RACSe2; error includes about 30 per cent systematic
+2020-04-12,2.3522,2.1,0.71,0.25,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 Apr 12.46; published age 859.15 d; this paper
+2020-04-12,2.3522,5.5,0.41,0.05,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 Apr 12.46; published age 859.15 d; this paper
+2020-04-12,2.3522,9.0,0.25,0.03,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 Apr 12.46; published age 859.15 d; this paper
+2020-04-12,2.3522,16.7,0.11,0.04,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 Apr 12.46; published age 859.15 d; this paper
+2020-04-12,2.3522,21.2,0.09,,1,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 Apr 12.46; published age 859.15 d; this paper; 3sigma
+2020-05-07,2.4201,2.1,0.82,0.29,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 May 07.26; published age 883.95 d; this paper
+2020-05-07,2.4201,5.5,0.44,0.05,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 May 07.26; published age 883.95 d; this paper
+2020-05-07,2.4201,9.0,0.24,0.03,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 May 07.26; published age 883.95 d; this paper
+2020-05-07,2.4201,16.7,0.13,0.05,0,ATCA,2021MNRAS.503.1847L,Table 2; UT 2020 May 07.26; published age 883.95 d; this paper
+2020-06-26,2.5573,0.648,1.29,0.11,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 4); UT 2020 June 26.37; published age 934.06 d; map rms 20 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2020-06-26,2.5577,1.255,1.23,0.04,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 5); UT 2020 June 26.49; published age 934.18 d; map rms 21 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)
+2020-06-29,2.5657,0.402,1.12,0.16,0,uGMRT,2021ApJ...907...60M,Table 1 (uGMRT band 3); UT 2020 June 29.44; published age 937.13 d; map rms 55 uJy/beam; statistical error only (authors add 15 per cent in quadrature when fitting)

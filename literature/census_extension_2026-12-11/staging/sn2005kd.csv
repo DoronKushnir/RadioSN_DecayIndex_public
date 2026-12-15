@@ -1,0 +1,16 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2007-08-14,1.7577,8.46,0.21106,0.04371,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 632.5; rms 42.42 uJy/beam
+2007-08-18,1.7687,4.86,0.33113,,1,VLA,2016MNRAS.462.1101D,3sigma upper limit; peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 636.4; rms 82.41 uJy/beam
+2007-09-10,1.8316,4.86,0.34657,0.0873,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 659.1; rms 85.56 uJy/beam
+2007-09-10,1.8316,8.46,0.25585,,1,VLA,2016MNRAS.462.1101D,3sigma upper limit; peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 659.1; rms 80.19 uJy/beam
+2008-09-27,2.8802,8.46,0.11509,0.03669,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1036.4; rms 36.24 uJy/beam
+2008-12-13,3.0910,4.86,0.30091,0.06578,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1112.3; rms 64.04 uJy/beam
+2008-12-13,3.0910,8.46,0.14747,,1,VLA,2016MNRAS.462.1101D,3sigma upper limit; peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1112.3; rms 47.88 uJy/beam
+2008-12-28,3.1321,1.42,0.19357,,1,VLA,2016MNRAS.462.1101D,3sigma upper limit; peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1127.1; rms 47.71 uJy/beam
+2008-12-28,3.1321,4.86,0.20254,0.03505,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1127.1; rms 33.56 uJy/beam
+2008-12-28,3.1321,8.46,0.15536,0.03719,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1127.1; rms 36.37 uJy/beam
+2009-01-02,3.1458,1.42,0.20994,0.0361,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 1132.0; rms 34.54 uJy/beam
+2012-08-16,6.7652,4.49,0.1328,0.0332,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 2434.4; rms 32.53 uJy/beam; paper also quotes this point extrapolated to 4.86 GHz as 125.37+/-31.35 uJy
+2012-08-16,6.7652,7.91,0.09492,,1,VLA,2016MNRAS.462.1101D,3sigma upper limit; peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 2434.4; rms 31.10 uJy/beam
+2012-08-22,6.7817,1.41,0.45804,0.08239,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 2440.3; rms 79.14 uJy/beam
+2012-08-22,6.7817,1.78,0.2694,0.05331,0,VLA,2016MNRAS.462.1101D,peak intensity uJy/beam (point source); err includes rms and 5 per cent calibration; paper rest-frame day 2440.3; rms 51.70 uJy/beam

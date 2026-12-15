@@ -16,6 +16,15 @@ Candidates examined and not fitted (data kept in the staging directory there):
                 H II confusion, re-reductions differ by up to 45 per cent
   SN 2009bb, SN 2017iuk, SN 2020bvc   relativistic / engine-driven (as SN 1998bw)
   AT 2018cow    not a classified supernova (see extensions.py for the FBOT class)
+  SN 2016bas    passes the letter of the rule in the Bietenholz et al. (2021)
+                table, but neither band declines consistently (5.5 GHz: 3.40,
+                2.86, 4.26, 3.10, 4.00 mJy after 2016 June)
+The decision for every candidate of the parent compilations is recorded in
+data/candidate_ledger.csv (tools/build_candidate_ledger.py).
+
+Added in the second referee round, after the eligibility rule was applied by
+code to the Bietenholz et al. (2021) machine-readable table: SN 2008bo (from
+that table) and SN 2020ywx (Baer-Way et al. 2025; outside the compilations).
 """
 B = lambda lo, hi, a, z: (lo, hi, a, z)
 
@@ -259,6 +268,9 @@ EXTENSION = {
         ('5 GHz 0.79-1.49 yr, 8.4 GHz 0.76-4.5 yr',
          dict(t_min=0.75, t_max=4.6, min_snr=2.0, nu_min=4.5,
               exclude_ids=('sn2000ft-016', 'sn2000ft-019'))),
+        ('same, signal-to-noise ratio >= 3',
+         dict(t_min=0.75, t_max=4.6, min_snr=3.0, nu_min=4.5,
+              exclude_ids=('sn2000ft-016', 'sn2000ft-019'))),
     ],
     'sn2008fq': [
         ('6+10 GHz, 7.7-9.3 yr', dict(t_min=7.6, t_max=9.3, nu_min=4.5)),
@@ -282,6 +294,26 @@ EXTENSION = {
               exclude_ids=('sn2010p-005', 'sn2010p-007', 'sn2010p-009',
                            'sn2010p-013', 'sn2010p-016', 'sn2010p-018',
                            'sn2010p-020'))),
+        ('same, signal-to-noise ratio >= 3',
+         dict(t_min=1.4, t_max=3.0, nu_min=4.5, nu_max=9.0, min_snr=3.0,
+              exclude_ids=('sn2010p-005', 'sn2010p-007', 'sn2010p-009',
+                           'sn2010p-013', 'sn2010p-016', 'sn2010p-018',
+                           'sn2010p-020'))),
+    ],
+    # Bietenholz et al. (2021) machine-readable table (values from the Weiler
+    # website): 8.46 GHz after its maximum of 2008 Apr 18, 4.86 GHz from its
+    # first detection on Apr 25 (already declining).
+    'sn2008bo': [
+        ('4.9 GHz 0.079-0.16 yr, 8.5 GHz 0.060-0.10 yr',
+         dict(t_min=0.059, t_max=0.17,
+              bands=[B(4.5, 5.0, 0.078, 0.17), B(8.0, 9.0, 0.059, 0.17)])),
+    ],
+    # Baer-Way et al. (2025): the 10 and 15 GHz light curves are optically
+    # thin at all VLA epochs (their section 4); the 5 GHz band turns over.
+    'sn2020ywx': [
+        ('nu >= 8 GHz, 1.05-3.3 yr', dict(t_min=1.0, t_max=3.4, nu_min=8.0)),
+        ('nu >= 8 GHz, last two epochs, 2.5-3.3 yr', dict(t_min=2.4, t_max=3.4, nu_min=8.0)),
+        ('nu >= 10 GHz, 1.05-3.3 yr', dict(t_min=1.0, t_max=3.4, nu_min=10.0)),
     ],
     # Srinivasaragavan et al. (2022): Type II-P.
     'sn2020qmp': [
@@ -298,12 +330,13 @@ EXT_NAMES = {
     'sn2004cc': 'SN 2004cc', 'sn2004dj': 'SN 2004dj', 'sn2004dk': 'SN 2004dk',
     'sn2004gq': 'SN 2004gq', 'sn2005ip': 'SN 2005ip', 'sn2005kd': 'SN 2005kd',
     'sn2007bg': 'SN 2007bg', 'sn2007gr': 'SN 2007gr', 'sn2007uy': 'SN 2007uy',
-    'sn2008d': 'SN 2008D', 'sn2008ax': 'SN 2008ax', 'sn2008fq': 'SN 2008fq',
+    'sn2008d': 'SN 2008D', 'sn2008ax': 'SN 2008ax', 'sn2008bo': 'SN 2008bo',
+    'sn2008fq': 'SN 2008fq',
     'sn2010p': 'SN 2010P', 'sn2011ei': 'SN 2011ei', 'sn2011hs': 'SN 2011hs',
     'ptf11iqb': 'PTF11iqb', 'ptf11qcj': 'PTF11qcj', 'sn2012au': 'SN 2012au',
     'sn2012aw': 'SN 2012aw', 'at2014ge': 'AT 2014ge', 'sn2016x': 'SN 2016X',
     'sn2016coi': 'SN 2016coi', 'sn2016gkg': 'SN 2016gkg', 'sn2018ivc': 'SN 2018ivc',
-    'sn2019oys': 'SN 2019oys', 'sn2020oi': 'SN 2020oi', 'sn2020qmp': 'SN 2020qmp',
+    'sn2019oys': 'SN 2019oys', 'sn2020oi': 'SN 2020oi', 'sn2020qmp': 'SN 2020qmp', 'sn2020ywx': 'SN 2020ywx',
 }
 assert set(EXT_NAMES) == set(EXTENSION)
 EXT_HEADLINE = {k: v[0][0] for k, v in EXTENSION.items()}
@@ -346,5 +379,7 @@ EXT_NOTES = {
     'sn2019oys': 'Ages are counted from the first optical detection because the explosion date is unknown.',
     'sn2020oi': 'VLA bands in the regime that the source papers identify as free of cooling and host contamination.',
     'sn2020qmp': 'Four epochs.',
+    'sn2020ywx': 'Three VLA epochs; the bands below 8 GHz are still turning over.',
+    'sn2008bo': 'The 4.9-GHz band is declining from its first detection.',
 }
 assert set(EXT_NOTES) == set(EXTENSION)

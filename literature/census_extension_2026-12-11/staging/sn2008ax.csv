@@ -1,0 +1,56 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2008-03-07,0.0101,8.46,1.19,0.069,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-07,0.0101,22.46,5.802,0.593,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-10,0.0183,8.46,3.940,0.231,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-10,0.0183,22.46,6.742,0.698,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-11,0.0211,4.86,2.082,0.154,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-11,0.0211,8.46,4.278,0.235,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-12,0.0238,4.86,3.016,0.183,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-12,0.0238,8.46,4.630,0.271,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-13,0.0266,4.86,2.934,0.176,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-13,0.0266,8.46,4.934,0.273,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-17,0.0375,4.86,3.993,0.233,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-17,0.0375,8.46,4.807,0.262,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-17,0.0375,22.46,2.370,0.320,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-18,0.0402,4.86,3.646,0.217,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-18,0.0402,8.46,4.040,0.226,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-18,0.0402,22.46,1.159,0.186,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-19,0.0430,4.86,4.130,0.248,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-19,0.0430,22.46,1.643,0.203,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-21,0.0485,4.86,3.449,0.241,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-21,0.0485,8.46,2.631,0.211,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-26,0.0621,4.86,3.448,0.277,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-26,0.0621,8.46,2.748,0.186,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-03-26,0.0621,22.46,1.052,0.152,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-01,0.0786,4.86,2.492,0.193,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-01,0.0786,8.46,1.396,0.116,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-01,0.0786,22.46,0.48,0.12,0,VLA,2009A&A...499..649M,quoted in text from Stockdale et al 2008; same obs as 2021ApJ...908...75B
+2008-04-01,0.0786,22.46,0.479,0.120,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-02,0.0813,23,0.8,0.3,0,VLBA,2009A&A...499..649M,total flux recovered from VLBI image; marginal detection; alternative shell-model fit to northern peak gives 0.48+-0.12
+2008-04-03,0.0841,4.86,1.960,0.175,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-03,0.0841,8.46,1.130,0.101,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-03,0.0841,22.46,0.45,0.10,0,VLA,2009A&A...499..649M,quoted in text from Stockdale et al 2008; same obs as 2021ApJ...908...75B
+2008-04-03,0.0841,22.46,0.445,0.096,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-07,0.0950,4.86,1.706,0.173,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-07,0.0950,8.46,0.875,0.088,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-07,0.0950,22.46,0.249,,1,VLA-C,2021ApJ...908...75B,3sigma; table lists 1sigma=0.083; value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-12,0.1087,4.86,1.978,0.202,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-12,0.1087,8.46,1.023,0.077,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-16,0.1196,4.86,1.694,0.144,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-16,0.1196,8.46,1.040,0.083,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-21,0.1333,4.86,1.814,0.174,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-21,0.1333,8.46,0.927,0.081,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-27,0.1498,4.86,2.680,0.301,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-04-27,0.1498,8.46,1.382,0.117,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-01,0.1607,4.86,2.771,0.232,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-01,0.1607,8.46,1.028,0.103,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-01,0.1607,22.46,0.341,0.094,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-08,0.1799,4.86,1.936,0.250,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-08,0.1799,8.46,0.812,0.103,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-08,0.1799,22.46,0.671,,1,VLA-C,2021ApJ...908...75B,3sigma; table lists 1sigma=0.224; value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-16,0.2018,4.86,1.170,0.103,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-16,0.2018,8.46,0.453,0.088,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-21,0.2155,4.86,1.581,0.205,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-21,0.2155,8.46,0.511,0.077,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-24,0.2237,4.86,0.980,0.121,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00
+2008-05-24,0.2237,8.46,0.493,0.062,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; err includes 5 per cent calibration; day given to 0.01 as .00

@@ -1,0 +1,27 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2012-03-20,0.0457,5.0,4.596,0.025,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-20,0.0457,6.75,7.294,0.019,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-24,0.0569,4.55,5.658,0.036,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-24,0.0569,7.45,10.113,0.020,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-24,0.0569,13.3,9.709,0.049,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-24,0.0569,16.0,8.408,0.058,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-24,0.0569,29.0,3.778,0.072,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-03-24,0.0569,37.0,2.772,0.098,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-04-23,0.1385,2.5,7.900,0.142,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-04-23,0.1385,3.5,9.886,0.053,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-04-23,0.1385,4.55,9.569,0.052,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-04-23,0.1385,7.45,6.630,0.024,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-04-23,0.1385,13.3,3.446,0.040,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-04-23,0.1385,16.0,2.843,0.034,0,VLA-C,2014ApJ...797....2K,error is image rms only
+2012-05-21,0.2152,13.3,2.049,0.034,0,VLA-CnB,2014ApJ...797....2K,error is image rms only
+2012-05-21,0.2152,16.0,1.662,0.032,0,VLA-CnB,2014ApJ...797....2K,error is image rms only
+2012-06-23,0.3053,13.3,1.079,0.049,0,VLA-B,2014ApJ...797....2K,error is image rms only
+2012-06-23,0.3053,16.0,0.797,0.050,0,VLA-B,2014ApJ...797....2K,error is image rms only
+2019-03-11,7.0185,3.0,4.5,0.3,0,VLA-B,2021ApJ...923L..24S,VLASS epoch 1 QuickLook 2-4 GHz; PyBDSF flux; MJD integer in source; late-time rebrightening
+2020-02-28,7.9877,4.93,5.2,0.6,0,EVN,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic
+2020-03-04,8.0014,22.24,2.2,0.5,0,EVN,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic; authors caution K-band VLBI flux low by factors 3-5 vs VLA
+2020-06-08,8.2642,22.24,2.2,0.5,0,EVN,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic; authors caution K-band VLBI flux low by factors 3-5 vs VLA
+2020-06-17,8.2888,4.93,5.3,0.6,0,EVN,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic
+2021-03-03,8.9979,4.93,4.7,0.5,0,EVN,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic
+2024-02-29,11.9904,4.93,3.3,0.4,0,EVN,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic
+2025-01-23,12.8912,23.57,1.4,0.3,0,VLBA,2026arXiv260106278L,VLBI; error includes 10pct (5 GHz) or 20pct (22/24 GHz) systematic; authors caution K-band VLBI flux low by factors 3-5 vs VLA

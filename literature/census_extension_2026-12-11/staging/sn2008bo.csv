@@ -1,0 +1,17 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2008-04-05,0.0246,22.46,0.234,0.070,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-05,0.0246,8.46,0.477,0.053,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-07,0.0301,8.46,0.225,0.075,1,VLA-C,2021ApJ...908...75B,3sigma; table lists 1sigma; value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper; day 7.10
+2008-04-18,0.0602,8.46,0.507,0.043,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-25,0.0794,8.46,0.361,0.053,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-25,0.0794,4.86,0.630,0.072,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-27,0.0849,22.46,0.186,0.062,1,VLA-C,2021ApJ...908...75B,3sigma; table lists 1sigma; value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-27,0.0849,8.46,0.224,0.037,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-04-27,0.0849,4.86,0.436,0.059,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-01,0.0958,22.46,0.318,0.106,1,VLA-C,2021ApJ...908...75B,3sigma; table lists 1sigma; value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-01,0.0958,8.46,0.183,0.059,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-01,0.0958,4.86,0.395,0.073,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-09,0.1177,8.46,0.138,0.046,1,VLA-C,2021ApJ...908...75B,3sigma; table lists 1sigma; value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-09,0.1177,4.86,0.365,0.059,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-15,0.1342,4.86,0.275,0.056,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper
+2008-05-24,0.1588,4.86,0.156,0.037,0,VLA-C,2021ApJ...908...75B,value from K. Weiler website per table comment; explosion date 2008-03-27 from Table 1 of the same paper

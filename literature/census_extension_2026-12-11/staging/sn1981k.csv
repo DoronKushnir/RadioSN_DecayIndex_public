@@ -1,0 +1,56 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+1981-05-15,-0.2108,4.885,1.3,,1,WSRT,1986ApJ...301..790W,pre-explosion limit; table gives only 1981 May (~-90 d from optical max); day 15 adopted; sigma level not stated; orig van der Hulst et al. 1983; WSRT 6 cm exact freq not stated
+1982-01-15,0.4600,1.465,5.5,0.5,0,VLA-C,1986ApJ...301..790W,table gives only 1982 Jan (~150 d after optical max); day 15 adopted; orig van der Hulst et al. 1983 and Hummel et al. 1983
+1982-08-15,1.0404,1.465,3.2,0.5,0,WSRT,1986ApJ...301..790W,table gives only 1982 Aug (~360 d); day 15 adopted; WSRT 21 cm listed in 20 cm column; orig van der Hulst et al. 1983
+1982-09-15,1.1253,1.465,2.8,0.5,0,WSRT,1986ApJ...301..790W,table gives only 1982 Sep (~390 d); day 15 adopted; WSRT 21 cm listed in 20 cm column; orig van der Hulst et al. 1983
+1982-10-15,1.2074,1.465,2.6,0.5,0,WSRT,1986ApJ...301..790W,table gives only 1982 Oct (~420 d); day 15 adopted; WSRT 21 cm listed in 20 cm column; orig van der Hulst et al. 1983
+1983-05-04,1.7577,1.465,1.8,0.4,0,VLA-C,1986ApJ...301..790W,day 627 after optical max
+1983-05-04,1.7577,4.885,0.5,0.1,0,VLA-C,1986ApJ...301..790W,day 627 after optical max
+1983-09-17,2.1300,1.465,1.49,0.11,0,VLA-A,1986ApJ...301..790W,table prints 1982 Sep 17 but day 763 and row order imply 1983 Sep 17 (typo in source)
+1983-09-17,2.1300,4.885,0.45,0.09,0,VLA-A,1986ApJ...301..790W,table prints 1982 Sep 17 but day 763 and row order imply 1983 Sep 17 (typo in source)
+1983-11-04,2.2615,1.465,1.43,0.08,0,VLA-A,1986ApJ...301..790W,table prints 1983 Nov 4 with day 821 (day count implies ~Nov 14; date kept as printed)
+1983-11-04,2.2615,4.885,0.5,0.1,0,VLA-A,1986ApJ...301..790W,table prints 1983 Nov 4 with day 821 (day count implies ~Nov 14; date kept as printed)
+1984-02-12,2.5352,1.465,1.6,0.1,0,VLA-B,1986ApJ...301..790W,
+1984-02-12,2.5352,4.885,0.53,0.07,0,VLA-B,1986ApJ...301..790W,
+1984-04-10,2.6940,1.465,1.6,0.25,0,VLA-C,1986ApJ...301..790W,
+1984-04-10,2.6940,4.885,0.60,0.06,0,VLA-C,1986ApJ...301..790W,
+1984-08-12,3.0335,4.885,0.68,0.09,0,VLA-D,1986ApJ...301..790W,
+1984-11-16,3.2964,1.465,1.4,0.1,0,VLA-A,1986ApJ...301..790W,
+1984-11-16,3.2964,4.885,0.47,0.07,0,VLA-A,1986ApJ...301..790W,
+1985-03-30,3.6632,1.490,1.10,0.15,0,VLA-A/B,1992ApJ...396..195V,
+1985-03-30,3.6632,4.860,0.41,0.08,0,VLA-A/B,1992ApJ...396..195V,
+1985-06-28,3.9097,1.490,1.23,0.27,0,VLA-B/C,1992ApJ...396..195V,Table 2 of same paper lists this epoch as Jun 29
+1985-06-28,3.9097,4.860,0.48,0.12,0,VLA-B/C,1992ApJ...396..195V,Table 2 of same paper lists this epoch as Jun 29
+1985-08-09,4.0246,1.490,1.30,0.12,0,VLA,1992ApJ...396..195V,Hummel and Krause 1987 private communication quoted in Table 3; configuration not given
+1985-08-22,4.0602,1.490,1.33,,1,VLA-C,1992ApJ...396..195V,3sigma; disc confusion in C config
+1985-08-22,4.0602,4.860,0.59,0.10,0,VLA-C,1992ApJ...396..195V,
+1985-12-14,4.3723,1.490,4.80,,1,VLA-D,1992ApJ...396..195V,3sigma; disc confusion in D config
+1985-12-14,4.3723,4.860,0.39,0.14,0,VLA-D,1992ApJ...396..195V,
+1986-03-28,4.6571,1.490,1.28,0.11,0,VLA-A,1992ApJ...396..195V,
+1986-03-28,4.6571,4.860,0.39,0.07,0,VLA-A,1992ApJ...396..195V,
+1986-06-16,4.8761,1.490,1.21,0.24,0,VLA-A/B,1992ApJ...396..195V,
+1986-06-16,4.8761,4.860,0.50,0.11,0,VLA-A/B,1992ApJ...396..195V,
+1986-09-25,5.1526,1.490,1.44,0.34,0,VLA-B/C,1992ApJ...396..195V,
+1986-09-25,5.1526,4.860,0.69,0.09,0,VLA-B/C,1992ApJ...396..195V,
+1986-12-15,5.3744,1.490,1.21,0.48,0,VLA-C,1992ApJ...396..195V,
+1986-12-15,5.3744,4.860,0.40,0.13,0,VLA-C,1992ApJ...396..195V,
+1987-03-05,5.5934,4.860,0.30,0.10,0,VLA-D,1992ApJ...396..195V,
+1987-06-24,5.8973,1.490,1.18,0.12,0,VLA-A,1992ApJ...396..195V,
+1987-06-24,5.8973,4.860,0.52,0.10,0,VLA-A,1992ApJ...396..195V,
+1987-09-18,6.1328,4.860,0.57,0.07,0,VLA-A,1992ApJ...396..195V,
+1987-12-20,6.3874,4.860,0.67,0.06,0,VLA-B,1992ApJ...396..195V,
+1988-03-31,6.6667,4.860,0.63,0.08,0,VLA-C,1992ApJ...396..195V,
+1988-09-16,7.1294,1.490,2.46,,1,VLA-D,1992ApJ...396..195V,3sigma
+1988-09-16,7.1294,4.860,0.33,0.13,0,VLA-D,1992ApJ...396..195V,
+1988-09-16,7.1294,14.94,0.60,,1,VLA-D,1992ApJ...396..195V,3sigma; 2 cm limit from Table 3 footnote b; exact 2 cm frequency not stated (14.94 GHz assumed)
+1988-12-29,7.4141,1.490,0.67,0.11,0,VLA-A,1992ApJ...396..195V,
+1988-12-29,7.4141,4.860,0.30,0.06,0,VLA-A,1992ApJ...396..195V,
+1988-12-29,7.4141,14.94,0.69,,1,VLA-A,1992ApJ...396..195V,3sigma; 2 cm limit from Table 3 footnote b; exact 2 cm frequency not stated (14.94 GHz assumed)
+1989-04-06,7.6824,1.490,0.70,0.15,0,VLA-B,1992ApJ...396..195V,
+1989-04-06,7.6824,4.860,0.42,0.07,0,VLA-B,1992ApJ...396..195V,
+1989-07-17,7.9617,1.490,1.16,,1,VLA-C,1992ApJ...396..195V,3sigma
+1989-07-17,7.9617,4.860,0.39,0.08,0,VLA-C,1992ApJ...396..195V,
+1989-12-21,8.3915,4.860,0.27,,1,VLA-D,1992ApJ...396..195V,3sigma
+1990-02-12,8.5366,4.860,0.33,0.06,0,VLA-D/A,1992ApJ...396..195V,
+1990-05-29,8.8268,1.490,0.69,0.10,0,VLA-A,1992ApJ...396..195V,
+1990-05-29,8.8268,4.860,0.41,0.05,0,VLA-A,1992ApJ...396..195V,

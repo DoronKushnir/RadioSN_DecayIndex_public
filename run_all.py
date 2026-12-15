@@ -30,6 +30,7 @@ ANALYSIS = [
     ('fossil_homology_checks.py', [], None),
     ('bound_test.py', [], 'run_output.txt'),
     ('robustness.py', [], 'robustness_output.txt'),
+    ('window_ledger.py', [], 'window_ledger_output.txt'),
     ('vlbi_test.py', [], 'vlbi_test_output.txt'),
     ('case_studies.py', [], 'case_studies_output.txt'),
     ('extensions.py', [], 'extensions_output.txt'),

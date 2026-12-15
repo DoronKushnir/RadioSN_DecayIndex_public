@@ -1,0 +1,99 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2014-01-15,0.0457,15.7,2.78,0.29,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56672.68 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-01-16,0.0483,15.7,1.68,0.22,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56673.63 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-01-17,0.0509,15.7,1.38,0.25,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56674.58 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-01-18,0.0536,15.7,2.23,0.26,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56675.58 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-01-19,0.0548,5.5,0.243,,1,e-MERLIN,2017MNRAS.466.3648A,3sigma; integer MJD of start
+2014-01-19,0.0562,15.7,1.52,0.33,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56676.53 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-01-20,0.0589,15.7,1.87,0.25,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56677.50 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-01-24,0.0700,15.7,2.11,0.31,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56681.57 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-02-01,0.0918,15.7,1.39,0.68,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56689.54 (time taken as 56656+dt column); duration 0.2 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-02-02,0.0945,15.7,1.86,0.32,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56690.50 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-02-07,0.1083,15.7,2.38,0.35,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56695.54 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-02-16,0.1330,15.7,3.59,0.28,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56704.58 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-02-22,0.1495,15.7,5.20,0.43,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56710.61 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-02-26,0.1603,15.7,5.27,0.35,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56714.54 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-03-05,0.1793,15.7,7.34,0.46,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56721.48 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-03-17,0.2120,15.7,6.39,0.47,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56733.42 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-03-23,0.2283,15.7,6.24,0.43,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56739.39 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-03-29,0.2447,15.7,6.66,0.46,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56745.39 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-04-05,0.2640,15.7,6.45,0.41,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56752.41 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-04-15,0.2912,15.7,5.50,0.50,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56762.38 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-04-27,0.3241,15.7,4.24,0.47,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56774.37 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-05-05,0.3462,15.7,5.90,0.41,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56782.45 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-05-13,0.3677,15.7,5.30,0.45,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56790.31 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-05-19,0.3841,15.7,5.40,0.40,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56796.28 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-05-30,0.4140,15.7,3.28,0.40,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56807.22 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-06-18,0.4660,15.7,5.62,0.56,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56826.20 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-07-04,0.5097,15.7,3.92,0.38,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56842.16 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-07-21,0.5563,15.7,4.56,0.58,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56859.19 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-07-27,0.5726,15.7,5.66,0.37,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56865.14 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-08-02,0.5889,15.7,6.87,0.45,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56871.11 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-08-07,0.6025,15.7,7.86,0.57,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56876.07 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-08-13,0.6188,15.7,9.78,0.59,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56882.03 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-08-18,0.6352,15.7,8.65,0.62,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56888.00 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-08-27,0.6571,15.7,9.88,0.62,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56896.01 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-09-04,0.6790,15.7,9.66,0.55,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56904.02 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-09-11,0.6982,15.7,11.42,0.70,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56911.00 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-09-13,0.7063,15.7,13.50,0.72,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56913.98 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-09-17,0.7172,15.7,12.81,0.81,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56917.95 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-09-24,0.7363,15.7,13.86,0.84,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56924.94 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-10-03,0.7608,15.7,13.26,0.81,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56933.88 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-10-10,0.7800,15.7,14.68,0.80,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56940.90 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-10-18,0.8022,15.7,15.33,0.82,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56948.99 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-10-26,0.8238,15.7,18.60,0.99,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56956.88 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-10-31,0.8373,15.7,19.18,1.06,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56961.81 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-11-06,0.8537,15.7,21.56,1.15,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56967.81 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-11-15,0.8782,15.7,21.71,1.15,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56976.78 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-11-25,0.9057,15.7,22.81,1.29,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56986.82 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-12-05,0.9330,15.7,22.45,1.21,0,AMI-LA,2017MNRAS.466.3648A,start MJD 56996.77 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-12-11,0.9494,15.7,23.94,1.25,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57002.77 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-12-17,0.9657,15.7,22.30,1.16,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57008.73 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-12-19,0.9709,15.7,21.46,1.17,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57010.64 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2014-12-25,0.9876,15.7,25.16,1.37,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57016.71 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-01-02,1.0093,15.7,25.00,1.29,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57024.64 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-01-06,1.0202,15.7,24.61,1.28,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57028.61 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-01-14,1.0422,15.7,24.40,1.29,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57036.67 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-01-17,1.0508,8.4,25.2,,0,VLBA+GB,2018MNRAS.475.1756B,VLBI total CLEANed flux density; no uncertainty quoted; MJD is midpoint
+2015-01-17,1.0508,22.1,17.8,,0,VLBA+GB,2018MNRAS.475.1756B,VLBI total CLEANed flux density; no uncertainty quoted; MJD is midpoint
+2015-01-18,1.0531,15.7,25.60,1.36,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57040.65 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-01-24,1.0691,15.7,25.01,1.31,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57046.50 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-02-06,1.1047,15.7,27.17,1.45,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57059.50 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-02-13,1.1239,15.7,25.55,1.35,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57066.51 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-02-15,1.1294,15.7,27.73,1.44,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57068.52 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-02-21,1.1457,15.7,26.23,1.42,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57074.47 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-03-05,1.1787,15.7,24.58,1.28,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57086.52 (time taken as 56656+dt column); duration 0.6 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-03-05,1.1788,15.7,24.28,1.31,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57086.55 (time taken as 56656+dt column); duration 0.2 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-03-09,1.1892,15.7,25.12,1.30,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57090.34 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-03-19,1.2169,15.7,24.62,1.31,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57100.48 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-04-01,1.2524,15.7,19.89,1.04,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57113.45 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-04-11,1.2793,15.7,22.44,1.20,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57123.27 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-04-16,1.2933,15.7,21.94,1.15,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57128.37 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-04-17,1.2950,5.1,16.03,0.05,0,e-MERLIN,2017MNRAS.466.3648A,1sigma statistical error; integer MJD of start; band-averaged flux
+2015-04-23,1.3120,15.7,21.07,1.17,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57135.21 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-02,1.3369,15.7,22.12,1.20,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57144.30 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-03,1.3388,1.5,3.21,0.06,0,e-MERLIN,2017MNRAS.466.3648A,1sigma statistical error; integer MJD of start; band-averaged flux
+2015-05-04,1.3421,15.7,21.25,1.13,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57146.20 (time taken as 56656+dt column); duration 4.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-05,1.3443,5.1,19.40,0.07,0,e-MERLIN,2017MNRAS.466.3648A,1sigma statistical error; integer MJD of start; band-averaged flux
+2015-05-05,1.3449,15.7,21.54,1.24,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57147.22 (time taken as 56656+dt column); duration 4.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-11,1.3614,15.7,23.16,1.19,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57153.27 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-17,1.3779,15.7,21.59,1.15,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57159.28 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-23,1.3943,15.7,20.01,1.10,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57165.27 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-05-29,1.4107,15.7,20.14,1.12,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57171.27 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-06-05,1.4300,15.7,17.61,1.18,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57178.31 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-06-12,1.4488,15.7,19.66,1.12,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57185.18 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-06-25,1.4847,15.7,21.07,1.19,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57198.29 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-07-11,1.5284,15.7,19.64,1.03,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57214.25 (time taken as 56656+dt column); duration 1.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-07-18,1.5472,15.7,18.56,0.99,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57221.10 (time taken as 56656+dt column); duration 3.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-07-20,1.5526,15.7,18.51,1.02,0,AMI-LA,2017MNRAS.466.3648A,start MJD 57223.09 (time taken as 56656+dt column); duration 3.0 h; error includes 5pct calibration; uv<45m excluded to remove host
+2015-10-06,1.7665,8.4,26.4,,0,VLBA+GB,2018MNRAS.475.1756B,VLBI total CLEANed flux density; no uncertainty quoted; MJD is midpoint; table prints date 2015-10-05 but MJD 57301.2 used
+2016-04-30,2.3340,8.4,23.0,,0,HSA(VLBA+GB+Y+EB),2018MNRAS.475.1756B,VLBI total CLEANed flux density; no uncertainty quoted; MJD is midpoint
+2016-11-21,2.8939,8.4,22.8,,0,HSA(VLBA+GB+Y+EB),2018MNRAS.475.1756B,VLBI total CLEANed flux density; no uncertainty quoted; MJD is midpoint; table prints date 2016-11-20 but MJD 57713.0 used
+2018-10-31,4.8350,8.4,15.8,,0,EVN,2021MNRAS.502.1694B,VLBI total CLEANed flux density from text; no uncertainty quoted; observed 2018 Oct 30 and 31; image dated Oct 31
+2019-06-08,5.4374,3.0,29.0,0.3,0,VLA-B,2021ApJ...923L..24S,VLASS epoch 1 QuickLook 2-4 GHz; PyBDSF flux; MJD integer in source
+2019-08-31,5.6674,9,14.81,0.02,0,VLA-A,2022ApJ...930...57T,total integrated flux from text; statistical error only; peak 14.37+/-0.02 mJy/beam; UT fraction not given
+2020-05-06,6.3491,3.0,27.9,1.4,0,VLA,2021MNRAS.502.1694B,error includes 5pct calibration; UT fraction not given; array configuration not stated
+2020-05-06,6.3491,6.0,20.9,1.1,0,VLA,2021MNRAS.502.1694B,error includes 5pct calibration; UT fraction not given; array configuration not stated
+2020-05-06,6.3491,10.0,14.3,0.7,0,VLA,2021MNRAS.502.1694B,error includes 5pct calibration; UT fraction not given; array configuration not stated
+2020-05-06,6.3491,15.1,11.6,0.6,0,VLA,2021MNRAS.502.1694B,error includes 5pct calibration; UT fraction not given; array configuration not stated
+2020-05-06,6.3491,22.4,9.8,0.5,0,VLA,2021MNRAS.502.1694B,error includes 5pct calibration; UT fraction not given; array configuration not stated

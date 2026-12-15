@@ -184,3 +184,51 @@ if __name__ == '__main__':
     with open('../data/vlbi_results.json', 'w') as f:
         json.dump(results, f, indent=1)
     print('wrote ../data/vlbi_results.json')
+
+    # -----------------------------------------------------------------------
+    # Second referee round: the m-informed margin of the three objects below
+    # the bound for the alternative selections of robustness.py. The quoted
+    # significance must not be read from the headline selection alone.
+    # -----------------------------------------------------------------------
+    import contextlib, io
+    from bound_test import fit_joint, read_table, select
+    import robustness as rb
+    VARIANTS = {
+        'sn1993j': [('nu >= 1.2 GHz (headline)', {}), ('nu >= 4.5 GHz', dict(nu_min=4.5)),
+                    ('nu >= 8 GHz', dict(nu_min=8.0)),
+                    ('later half, 10.5-13.6 yr', dict(t_min=10.5))],
+        'sn1986j': [('headline', {}), ('nu >= 1.2 GHz (without the 0.32 GHz flux)', dict(nu_min=1.2))],
+        'sn1996cr': [('headline', {}),
+                     ('one of the two same-day 2.1 GHz fluxes',
+                      dict(exclude_ids=('sn1996cr-103',), independent=())),
+                     ('with the two RACS catalogue fluxes', dict(exclude_refs=(), sources=None))],
+    }
+    MOF = {T['census'][0]: T for T in TESTS[:3]}
+    print()
+    print('='*88)
+    print('m-informed margin for alternative selections')
+    print('='*88)
+    variants = {}
+    for name, vs in VARIANTS.items():
+        with contextlib.redirect_stdout(io.StringIO()):
+            allrows = read_table(name)
+        T = MOF[name]
+        variants[name] = []
+        for lab, change in vs:
+            rows = select(allrows, **dict(rb.headline(name), **change))
+            p, V, chi2, dof = fit_joint(rows)
+            s = rb.summary(p, V, chi2, dof)
+            rho = float(V[1, 2]/np.sqrt(V[1, 1]*V[2, 2]))
+            with contextlib.redirect_stdout(io.StringIO()):
+                res = run_object(T['disp'], s['b'], s['eb'], s['alpha'], s['ea'],
+                                 T['m'], T['em'], label=lab, rho=rho)
+            v = dict(label=lab, N=len(rows), chi2=chi2, dof=dof, delta=s['delta'], ed=s['ed'],
+                     margin_m=float(res['margin_m']), em_lo=float(res['em_lo']),
+                     em_hi=float(res['em_hi']), sigma_m=-res['sigma_m'], P_m=float(res['P_m']))
+            variants[name].append(v)
+            print('%-9s %-44s N=%2d chi2/dof=%6.1f/%-2d  Delta=%+.2f+/-%.2f (%.1f sigma)  Delta_m=%+.2f (+%.2f/-%.2f)  %.1f sigma' % (
+                name, lab, v['N'], chi2, dof, v['delta'], v['ed'], -v['delta']/v['ed'],
+                v['margin_m'], v['em_hi'], v['em_lo'], v['sigma_m']))
+    with open('../data/vlbi_variants.json', 'w') as f:
+        json.dump(variants, f, indent=1)
+    print('wrote ../data/vlbi_variants.json')

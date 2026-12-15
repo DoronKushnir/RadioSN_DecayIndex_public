@@ -1,0 +1,21 @@
+date_iso,age_yr,freq_GHz,flux_mJy,err_mJy,limit_flag,instrument,reference,notes
+2016-06-03,0.0287,5.95,1.15,0.06,0,VLA,2019ApJ...883..147T,age 10.5 d from SED figure caption (table gives start date and 11 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-03,0.0287,9.80,3.4,0.2,0,VLA,2019ApJ...883..147T,age 10.5 d from SED figure caption (table gives start date and 11 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-03,0.0287,14.75,8.9,0.4,0,VLA,2019ApJ...883..147T,age 10.5 d from SED figure caption (table gives start date and 11 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-03,0.0287,21.85,21,1,0,VLA,2019ApJ...883..147T,age 10.5 d from SED figure caption (table gives start date and 11 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-13,0.0561,5.95,4.8,0.2,0,VLA,2019ApJ...883..147T,age 20.5 d from SED figure caption (table gives start date and 21 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-13,0.0561,9.80,11.3,0.6,0,VLA,2019ApJ...883..147T,age 20.5 d from SED figure caption (table gives start date and 21 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-13,0.0561,14.75,20,1,0,VLA,2019ApJ...883..147T,age 20.5 d from SED figure caption (table gives start date and 21 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-06-13,0.0561,21.85,24,1,0,VLA,2019ApJ...883..147T,age 20.5 d from SED figure caption (table gives start date and 21 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-07-08,0.1246,3.00,3.5,0.2,0,VLA,2019ApJ...883..147T,age 45.5 d from SED figure caption (table gives start date and 46 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-07-08,0.1246,5.95,12.9,0.6,0,VLA,2019ApJ...883..147T,age 45.5 d from SED figure caption (table gives start date and 46 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-07-08,0.1246,9.80,20,1,0,VLA,2019ApJ...883..147T,age 45.5 d from SED figure caption (table gives start date and 46 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-07-08,0.1246,21.85,16.7,0.8,0,VLA,2019ApJ...883..147T,age 45.5 d from SED figure caption (table gives start date and 46 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-09-07,0.2910,3.00,14.7,0.7,0,VLA,2019ApJ...883..147T,age 106.3 d from SED figure caption (table gives start date and 106 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-09-07,0.2910,5.95,13.5,0.7,0,VLA,2019ApJ...883..147T,age 106.3 d from SED figure caption (table gives start date and 106 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-09-07,0.2910,9.80,9.6,0.5,0,VLA,2019ApJ...883..147T,age 106.3 d from SED figure caption (table gives start date and 106 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2016-09-07,0.2910,21.85,5.3,0.3,0,VLA,2019ApJ...883..147T,age 106.3 d from SED figure caption (table gives start date and 106 d); bandwidth 2.048 GHz; project 16A-477; error includes 5pct calibration
+2017-02-17,0.7387,5.50,6.2,0.3,0,VLA,2019ApJ...883..147T,age 269.8 d from SED figure caption (table gives start date and 270 d); bandwidth 2.048 GHz; project 17A-167; error includes 5pct calibration
+2017-02-17,0.7387,9.00,3.7,0.2,0,VLA,2019ApJ...883..147T,age 269.8 d from SED figure caption (table gives start date and 270 d); bandwidth 2.048 GHz; project 17A-167; error includes 5pct calibration
+2017-02-25,0.7587,3.00,10.1,0.5,0,VLA,2019ApJ...883..147T,table gives start date and 278 d only; 0h UT assumed; bandwidth 2.048 GHz; project 17A-167; error includes 5pct calibration
+2019-05-01,2.9352,3.0,1.8,0.2,0,VLA-B,2021ApJ...923L..24S,VLASS epoch 1 QuickLook 2-4 GHz; PyBDSF flux; MJD integer in source

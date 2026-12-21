@@ -49,6 +49,14 @@ print('   equals m/(n-k)*[3-(p+5)(n-2)/4]:', sp.simplify(db_dk_n - claim) == 0,
       ' -> negative for all n>2+12/(p+5) (n>5 suffices for p>=0.4)')
 db_dn_k = sp.simplify(sp.diff(b_nk, n))
 print('   db/dn|_k has the sign of (3-k):', sp.factor(db_dn_k))
+# numerical sensitivities quoted in the paper (Section 2.2)
+ref = {n: 8, k: 2, p: sp.Rational(11, 5)}
+print('   at n=8, k=2, p=2.2: db/dk = %+.4f, db/dn = %+.4f, ratio %.1f'
+      % (db_dk_n.subs(ref), db_dn_k.subs(ref), abs(db_dk_n.subs(ref)/db_dn_k.subs(ref))))
+for nn, kk in [(8, 0), (8, sp.Rational(5, 2)), (6, 2), (12, 2), (6, 0)]:
+    pt = {n: nn, k: kk, p: sp.Rational(11, 5)}
+    print('   |db/dk|/|db/dn| at n=%d, k=%.1f, p=2.2: %.1f'
+          % (nn, kk, abs(db_dk_n.subs(pt)/db_dn_k.subs(pt))))
 print('   corner: lim_{k->3} m =', sp.limit(m_dw, k, 3), ' (independent of n)')
 print('   b(m=1,k=3) - floor =', sp.simplify(b_mk.subs([(m, 1), (k, 3)]) - floor))
 

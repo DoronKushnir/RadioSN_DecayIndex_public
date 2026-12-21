@@ -49,22 +49,22 @@ assert {x[0] for x in HEADLINE} == set(CASES)
 
 CAPTION_NOTES = {
     'sn1957d': r'The 20-cm band, alternative reductions, and stacked measurements are excluded.',
-    'sn1970g': r'The conditional fit describes the 2001--2011 drop; the earlier plateau is not fitted.',
+    'sn1970g': r'The conditional fit describes the 2001--2011 drop, and the earlier plateau is not fitted.',
     'sn1978k': r'Duplicate 1992 July reductions, unpublished survey points, and uncertain epochs are excluded.',
-    'sn1979c': r'The renewed late decline is fitted; the earlier flattening and the 146-MHz point are excluded.',
+    'sn1979c': r'The renewed late decline is fitted, and the earlier flattening and the 146-MHz point are excluded.',
     'sn1980k': r'This is an effective slope across a step, not a smooth physical power-law phase. Superseded reductions are excluded.',
-    'sn1986j': r'The low-frequency total flux isolates the shell over this interval; the central component is not fitted.',
+    'sn1986j': r'The low-frequency total flux isolates the shell over this interval, and the central component is not fitted.',
     'sn1988z': r'The late decline is fitted after the absorption-dominated rise.',
-    'sn1993j': r'Only the post-break decline is fitted; the earlier interacting phase is shown for context.',
+    'sn1993j': r'Only the post-break decline is fitted, and the earlier interacting phase is shown for context.',
     'sn1994i': r'The lower-frequency bands are excluded from this fit.',
-    'sn1996cr': r'Only the post-turnover decline is fitted; unpublished survey points are excluded.',
-    'sn2001gd': r'The post-break decline is fitted; early observations and upper limits remain visible for context.',
+    'sn1996cr': r'Only the post-turnover decline is fitted, and unpublished survey points are excluded.',
+    'sn2001gd': r'The post-break decline is fitted, and early observations and upper limits remain visible for context.',
     'sn2001ig': r'The selected early decline is separate from the much later rebrightening.',
     'sn2003l': r'The selected interval follows the radio maximum in the fitted bands.',
-    'sn2003bg': r'The final decline after the radio bumps is fitted; the low-frequency band is excluded.',
+    'sn2003bg': r'The final decline after the radio bumps is fitted, and the low-frequency band is excluded.',
     'sn2004c': r'The selected late interval is fitted jointly across the retained bands.',
-    'sn2006jd': r'These observations remain near the radio maximum and provide only a weak decline test.',
-    'sn2008iz': r'The confused low-frequency bands are excluded; residual structure remains in the selected interval.',
+    'sn2006jd': r'These observations remain near the radio maximum and provide only a weak test of decline.',
+    'sn2008iz': r'The confused low-frequency bands are excluded, and residual structure remains in the selected interval.',
     'sn2011dh': r'Low-frequency observations and rows with uncertain or approximate epochs are excluded.',
 }
 
@@ -196,9 +196,9 @@ def main():
         appendix[name]=(r'\begin{figure*}'+'\n'+r'\centering'+
                         '\n'+r'\includegraphics[width=\textwidth]{figures/'+filename+'}\n'+
                         r'\caption{'+title+'. '+CAPTION_NOTES[name]+
-                        (f" Fit selection: ${float(t.min()):.3g}\\leq t\\leq {float(t.max()):.3g}$~yr, each band from its own start age; "
+                        (f" The fit selection is ${float(t.min()):.3g}\\leq t\\leq {float(t.max()):.3g}$~yr, with each band starting at its own age, and the "
                          if 'bands' in selection else
-                         f" Fit selection: ${selection['t_min']:g}\\leq t\\leq {selection['t_max']:g}$~yr; ")+
+                         f" The fit selection is ${selection['t_min']:g}\\leq t\\leq {selection['t_max']:g}$~yr, and the ")+
                         f"retained frequencies span {min(freqs):g}--{max(freqs):g}~GHz. "+
                         'PANELS}'+
                         '\n'+r'\label{fig:lightcurve_'+name+'}\n'+

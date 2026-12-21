@@ -10,6 +10,12 @@
    db/dk|_n = -(n - 3)*(n*p + 5*n - 2*p - 22)/(4*(k - n)**2)
    equals m/(n-k)*[3-(p+5)(n-2)/4]: True  -> negative for all n>2+12/(p+5) (n>5 suffices for p>=0.4)
    db/dn|_k has the sign of (3-k): (k - 3)*(k*p + 5*k - 2*p - 22)/(4*(k - n)**2)
+   at n=8, k=2, p=2.2: db/dk = -1.0833, db/dn = +0.0833, ratio 13.0
+   |db/dk|/|db/dn| at n=8, k=0.0, p=2.2: 2.0
+   |db/dk|/|db/dn| at n=8, k=2.5, p=2.2: 37.1
+   |db/dk|/|db/dn| at n=6, k=2.0, p=2.2: 4.2
+   |db/dk|/|db/dn| at n=12, k=2.0, p=2.2: 45.0
+   |db/dk|/|db/dn| at n=6, k=0.0, p=2.2: 0.6
    corner: lim_{k->3} m = 1  (independent of n)
    b(m=1,k=3) - floor = 0
 
